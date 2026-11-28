@@ -1,0 +1,5 @@
+fastapi[standard]
+openai
+python-dotenv
+rich
+uvicorn
