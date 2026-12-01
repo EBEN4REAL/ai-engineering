@@ -1,5 +1,13 @@
-fastapi[standard]
+# Agent frameworks and model clients
+langgraph
+langgraph-checkpoint-sqlite
+langchain-openai
 openai
+
+# API server
+fastapi[standard]
+uvicorn[standard]
+
+# Utilities
 python-dotenv
 rich
-uvicorn
