@@ -18,3 +18,8 @@ __pycache__/
 .vscode/
 .idea/
 .DS_Store
+
+# LangGraph checkpoint database (runtime conversation state)
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
