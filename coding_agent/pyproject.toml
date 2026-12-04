@@ -1,0 +1,23 @@
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+# workspace/ is the agent's disposable practice codebase (with an intentional bug);
+# leave it untouched so the agent sees it exactly as authored.
+extend-exclude = ["workspace"]
+
+[tool.ruff.lint]
+select = [
+    "E",   # pycodestyle errors
+    "W",   # pycodestyle warnings
+    "F",   # pyflakes
+    "I",   # isort
+    "B",   # flake8-bugbear
+    "UP",  # pyupgrade
+    "SIM", # flake8-simplify
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["workspace_tools"]
+
+[tool.ruff.format]
+quote-style = "double"
