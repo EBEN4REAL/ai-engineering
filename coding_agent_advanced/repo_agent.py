@@ -147,8 +147,10 @@ def build_plan(task: str, inspector: RepoInspector, client=None) -> Implementati
             parallel_tool_calls=False,
             store=False,
         )
+        print("\nMODEL RESPONSE:", response.output_text[:800])
         conversation.extend(response.output)  # Preserve all items, including reasoning items.
         calls = [item for item in response.output if item.type == "function_call"]
+        print("CALLS FOUND:", calls, end="\n\n")
         if not calls:
             break
         if len(calls) != 1 or calls_used >= MAX_TOOLS:

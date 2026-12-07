@@ -148,6 +148,7 @@ class RepoInspector:
         package_parts = pkg.split(".")[:-1]
         imports = []
         symbols = []
+        print("AST TREE => ", ast.walk(tree))
         for node in ast.walk(tree):
             if isinstance(node, ast.Import):
                 for alias in node.names:
