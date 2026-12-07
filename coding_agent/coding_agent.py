@@ -156,9 +156,11 @@ def main() -> None:
             print("Agent stopped: unexpected tool-call count or call budget reached.")
             return
         call = calls[0]
+        print("CALL => ", call.name, call.arguments)
         used += 1  # noqa: SIM113 - tool-call budget, independent of round_num
         try:
             args = json.loads(call.arguments)
+            print("ARGS => ", args)
             if not isinstance(args, dict):
                 raise ValueError("Not an object")
             result = execute_call(call.name, args)
