@@ -39,6 +39,9 @@ Run `git fetch -q origin` and `git status -sb --untracked-files=all`. Then:
   Diff the blob (`git cat-file -p <hash>`) against the file to confirm that only the
   debug lines differ. `git commit -- <paths>` commits the working-tree version, so
   stage exactly what you want and run a plain `git commit`.
+
+  This is only the default. If you've already reported the debug prints and the user
+  asks you to commit again, commit them: the user wants them in the history.
 - If the user staged files themselves, keep what they staged unless it's in this list.
 
 ## 3. Check the code
