@@ -1,0 +1,23 @@
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+# workspace/ is the agent's practice codebase; leave it untouched so the agent
+# (and the line numbers it cites) see it exactly as authored.
+extend-exclude = ["workspace"]
+
+[tool.ruff.lint]
+select = [
+    "E",   # pycodestyle errors
+    "W",   # pycodestyle warnings
+    "F",   # pyflakes
+    "I",   # isort
+    "B",   # flake8-bugbear
+    "UP",  # pyupgrade
+    "SIM", # flake8-simplify
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["repo_agent", "repo_tools"]
+
+[tool.ruff.format]
+quote-style = "double"
