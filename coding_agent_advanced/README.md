@@ -2,6 +2,14 @@
 
 Upgrade to Lesson 22's coding agent. **Read-only exploration; no file edits, subprocess execution, Git operations, or network tools.**
 
+## Requirements
+
+- **Python 3.9+**: check with `python3 --version`.
+- **Git 2.x**: check with `git --version`. `git_editor.py` runs the `git` command, so Git must be
+  installed on your system; it can't be installed with pip. On macOS, run `xcode-select --install`
+  or `brew install git`.
+- **Python packages**: listed in `requirements.txt` and installed in the setup step below.
+
 ## Setup
 
 ```bash

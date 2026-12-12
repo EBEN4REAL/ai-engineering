@@ -1,3 +1,8 @@
+# Python packages, installed with: python -m pip install -r requirements.txt
+#
+# Also required, but NOT installable with pip (install them on your system):
+#   - Python 3.9+
+#   - Git 2.x  (git_editor.py runs the `git` command; check with: git --version)
 openai>=1.99.0
 pydantic>=2.10
 pytest>=8.0
