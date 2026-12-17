@@ -1,0 +1,892 @@
+{
+  "schema_version": 1,
+  "observed_at": "2026-12-11T12:37:54.538146+00:00",
+  "machine_os": "Darwin",
+  "os_version": "15.7.9",
+  "registry_version": "initial-audit-2026-12-11",
+  "registry_sha256": "8a5648aa0451f8f790e5729958dea7c3ece2c8bcb6f56b467b16667c6282dd7a",
+  "legal_clearance": false,
+  "local_media": [
+    {
+      "file": "assets/images/guilded-echo-image-1.jpeg",
+      "sha256": "7df6948cf26da3d5b6b9bae2764dde922329e784a49e7c622fd03f4a181ca447",
+      "bytes": 195350,
+      "source_url": null,
+      "creator": null,
+      "license": "UNKNOWN",
+      "commercial_approval_status": "pending_review",
+      "note": "No associated rights receipt inspected by this local-file inventory; do not infer rights from filename."
+    },
+    {
+      "file": "assets/images/roman_collapse.jpg",
+      "sha256": "0308197f8205250af9bfe0817cc6982db51214489d56b28c4bca5596edb30dad",
+      "bytes": 334851,
+      "source_url": null,
+      "creator": null,
+      "license": "UNKNOWN",
+      "commercial_approval_status": "pending_review",
+      "note": "No associated rights receipt inspected by this local-file inventory; do not infer rights from filename."
+    },
+    {
+      "file": "assets/images/roman_emperor.jpg",
+      "sha256": "0bea3baa1f986b66a8811824c83b6cddcb3e1a9b4d47acba13d59e67fa71e5b5",
+      "bytes": 374297,
+      "source_url": null,
+      "creator": null,
+      "license": "UNKNOWN",
+      "commercial_approval_status": "pending_review",
+      "note": "No associated rights receipt inspected by this local-file inventory; do not infer rights from filename."
+    },
+    {
+      "file": "assets/images/roman_map.jpg",
+      "sha256": "1918910f3eb708734d2c3ac397d28b044b617cdc5dd6f6064d0c9ca0ab36e9ac",
+      "bytes": 295867,
+      "source_url": null,
+      "creator": null,
+      "license": "UNKNOWN",
+      "commercial_approval_status": "pending_review",
+      "note": "No associated rights receipt inspected by this local-file inventory; do not infer rights from filename."
+    },
+    {
+      "file": "assets/images/rome.jpeg",
+      "sha256": "df5a68a97d85a07b97f67ad688422ec8776cb0524c1046d4b02021c5e107d418",
+      "bytes": 413127,
+      "source_url": null,
+      "creator": null,
+      "license": "UNKNOWN",
+      "commercial_approval_status": "pending_review",
+      "note": "No associated rights receipt inspected by this local-file inventory; do not infer rights from filename."
+    },
+    {
+      "file": "assets/images/rome.jpg",
+      "sha256": "188d86c04c889816d96a6e66d1d457b25dd5f8676e89f542ce7eca450e54eaa4",
+      "bytes": 458384,
+      "source_url": null,
+      "creator": null,
+      "license": "UNKNOWN",
+      "commercial_approval_status": "pending_review",
+      "note": "No associated rights receipt inspected by this local-file inventory; do not infer rights from filename."
+    },
+    {
+      "file": "assets/music/documentary.mp3",
+      "sha256": "49d4b10bf830753eb6468fb51207a9f7539f86e12ddc6ad69a466531af17e59c",
+      "bytes": 5347824,
+      "source_url": null,
+      "creator": null,
+      "license": "UNKNOWN",
+      "commercial_approval_status": "pending_review",
+      "note": "No associated rights receipt inspected by this local-file inventory; do not infer rights from filename."
+    }
+  ],
+  "chart_datasets": [
+    {
+      "file": "data/series/house_prices.csv",
+      "sha256": "c4c9f0c6ba642614975809e768bf21a4c9fbc6f1af896d7bdb5143c4c0e763fe",
+      "bytes": 2963,
+      "commercial_approval_status": "pending_review",
+      "note": "Dataset source/transformations require evidence; no historical retrieval date is inferred."
+    },
+    {
+      "file": "data/series/nokia_phone_share.csv",
+      "sha256": "f4add555ac87879e4ba7fdbb1a7045effe5852ac4e6223bd64b5f6c6bb5e78c1",
+      "bytes": 267,
+      "commercial_approval_status": "pending_review",
+      "note": "Dataset source/transformations require evidence; no historical retrieval date is inferred."
+    },
+    {
+      "file": "data/series/unemployment.csv",
+      "sha256": "f25f2277035c7d03f2abd40fc53e1e8278c6721d644a1ee76d7faa1c8618e6f2",
+      "bytes": 2509,
+      "commercial_approval_status": "pending_review",
+      "note": "Dataset source/transformations require evidence; no historical retrieval date is inferred."
+    }
+  ],
+  "scripts": [
+    {
+      "file": "scripts/2008-financial-crisis.json",
+      "sha256": "df4871fd45d7164673fd573e62800fc8706cd4cce5c9ae5fb72a5a1707ab1856",
+      "voice": "bm_george",
+      "procedural_score": true,
+      "imported_music": [],
+      "research_claim_count": 0
+    },
+    {
+      "file": "scripts/rise-and-fall-of-nokia.json",
+      "sha256": "019b0a178e66853caf26455d5e8ba3714da5a2af8963e358ccc58ef183441789",
+      "voice": "bm_george",
+      "procedural_score": true,
+      "imported_music": [],
+      "research_claim_count": 46
+    },
+    {
+      "file": "scripts/studio-test.json",
+      "sha256": "f15c33d521979d5db47b48d4cf098e059c9f959423a6159ea1ae9bc0f7020f7a",
+      "voice": "bm_george",
+      "procedural_score": false,
+      "imported_music": [
+        "assets/music/documentary.mp3"
+      ],
+      "research_claim_count": 0
+    }
+  ],
+  "research_references": [
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 1,
+      "name": "A. Troianovski and S. Grundberg, \"Nokia's Bad Call on Smartphones\", The Wall Street Journal",
+      "url": null,
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 2,
+      "name": "VentureBeat, Nokia had iPhone-like prototype in 2004 but killed it",
+      "url": "https://venturebeat.com/business/nokia-had-iphone-like-prototype-in-2004-but-killed-it",
+      "author_claimed_status": "qualified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 2,
+      "name": "SlashGear, Nokia's pre-emptive iPhone alternative axed in 2004",
+      "url": "https://www.slashgear.com/nokias-pre-emptive-iphone-alternative-axed-in-2004-claims-frustrated-ex-manager-27104366",
+      "author_claimed_status": "qualified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 3,
+      "name": "Gartner via PhoneArena: record 1 billion phones sold in 2007",
+      "url": "https://www.phonearena.com/news/Record-1-billion-cell-phones-sold-in-2007_id2512",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 4,
+      "name": "NokiaMob: Forbes in 2007, can anyone catch Nokia?",
+      "url": "https://nokiamob.net/2017/11/12/forbes-in-2007-can-anyone-catch-nokia/",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 5,
+      "name": "Microsoft: Microsoft to acquire Nokia's Devices & Services business",
+      "url": "https://news.microsoft.com/2013/09/03/microsoft-to-acquire-nokias-devices-services-business-license-nokias-patents-and-mapping-services/",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 6,
+      "name": "Nokia Corporation, Our history",
+      "url": "https://www.nokia.com/about-us/company/our-history/",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 6,
+      "name": "Wikipedia, Fredrik Idestam (secondary)",
+      "url": "https://en.wikipedia.org/wiki/Fredrik_Idestam",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 7,
+      "name": "Wikipedia, History of Nokia (secondary)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Nokia",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 8,
+      "name": "Wikipedia, Nokian Footwear (secondary)",
+      "url": "https://en.wikipedia.org/wiki/Nokian_Footwear",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 8,
+      "name": "Nokia Corporation, Our history",
+      "url": "https://www.nokia.com/about-us/company/our-history/",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 9,
+      "name": "Nokia Corporation, Our history",
+      "url": "https://www.nokia.com/about-us/company/our-history/",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 10,
+      "name": "Nokia Corporation, Our history",
+      "url": "https://www.nokia.com/about-us/company/our-history/",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 11,
+      "name": "Encyclopedia.com, Nokia Corporation company history",
+      "url": "https://encyclopedia.com/economics/encyclopedias-almanacs-transcripts-and-maps/nokia-corp",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 11,
+      "name": "Wikipedia, History of Nokia (secondary)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Nokia",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 12,
+      "name": "Ericsson history: The launch of NMT",
+      "url": "https://www.ericsson.com/en/about-us/history/changing-the-world/the-nordics-take-charge/the-launch-of-nmt",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 13,
+      "name": "Wikipedia, Mobira Cityman 900 (secondary)",
+      "url": "https://en.wikipedia.org/wiki/Mobira_Cityman_900",
+      "author_claimed_status": "qualified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 13,
+      "name": "Science Museum Group collection: Mobira",
+      "url": "https://collection.sciencemuseumgroup.org.uk/people/cp37675",
+      "author_claimed_status": "qualified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 13,
+      "name": "Statistics Finland, money value coefficients",
+      "url": "https://stat.fi/til/khi/2019/khi_2019_2020-01-16_tau_001.pdf",
+      "author_claimed_status": "qualified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 14,
+      "name": "Windows/Nokia Conversations blog: Nokia World 1987, the rise of the yuppie",
+      "url": "https://blogs.windows.com/devices/2011/10/13/nokia-world-1987-the-rise-of-the-yuppie/",
+      "author_claimed_status": "qualified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 14,
+      "name": "Wikipedia, Mobira Cityman 900 (secondary)",
+      "url": "https://en.wikipedia.org/wiki/Mobira_Cityman_900",
+      "author_claimed_status": "qualified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 15,
+      "name": "Wikipedia, Kari Kairamo (secondary)",
+      "url": "https://en.wikipedia.org/wiki/Kari_Kairamo",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 15,
+      "name": "Yle archive",
+      "url": "https://yle.fi/a/3-6182380",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 16,
+      "name": "Statistics Finland, labour force survey time series",
+      "url": "https://otos.stat.fi/bitstreams/059ef888-1ffb-4fc3-b9c6-d5e2cfe39655/download",
+      "author_claimed_status": "qualified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 16,
+      "name": "Wikipedia, Early 1990s depression in Finland (secondary)",
+      "url": "https://en.wikipedia.org/wiki/Early_1990s_depression_in_Finland",
+      "author_claimed_status": "qualified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 17,
+      "name": "Ericsson history: Nokia for sale",
+      "url": "https://www.ericsson.com/en/about-us/history/changing-the-world/world-leadership/nokia-for-sale",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 17,
+      "name": "Ericsson history: Too great a risk",
+      "url": "https://www.ericsson.com/en/about-us/history/changing-the-world/world-leadership/too-great-a-risk",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 18,
+      "name": "Ericsson history: Too great a risk",
+      "url": "https://www.ericsson.com/en/about-us/history/changing-the-world/world-leadership/too-great-a-risk",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 19,
+      "name": "Android Authority: the first 2G GSM phone call",
+      "url": "https://www.androidauthority.com/first-2g-gsm-phone-call-1637114/",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 19,
+      "name": "The Next Web: 20 years ago today the first GSM call was made",
+      "url": "https://thenextweb.com/mobile/2011/07/01/20-years-ago-today-the-first-gsm-phone-call-was-made/",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 20,
+      "name": "Encyclopedia.com, Ollila, Jorma 1950-",
+      "url": "https://encyclopedia.com/economics/news-wires-white-papers-and-books/ollila-jorma-1950",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 20,
+      "name": "Nokia Corporation, Our history",
+      "url": "https://www.nokia.com/about-us/company/our-history/",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 21,
+      "name": "Wikipedia, Nokia tune (secondary, citing Nokia)",
+      "url": "https://en.wikipedia.org/wiki/Nokia_tune",
+      "author_claimed_status": "qualified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 22,
+      "name": "It's Nice That: Taneli Armanto and the history of Snake",
+      "url": "https://itsnicethat.com/features/taneli-armanto-the-history-of-snake-design-legacies-230221",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 22,
+      "name": "Microsoft Devices blog: 10 facts about Snake",
+      "url": "https://blogs.windows.com/devices/2012/02/02/snake-charmed-10-fascinating-facts-about-the-worlds-most-popular-game/",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 23,
+      "name": "Computerworld: global mobile phone sales grew 65 percent in 1999 (Gartner/Dataquest)",
+      "url": "https://www2.computerworld.com.au/article/print/92126/global_mobile_phone_sales_grew_65_percent_99/",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 23,
+      "name": "Bloomberg: Samsung overtakes Nokia as world's biggest phone vendor",
+      "url": "https://www.bloomberg.com/news/articles/2012-04-27/samsung-overtakes-nokia-as-world-s-biggest-phone-vendor",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 24,
+      "name": "Guinness World Records: best-selling mobile phone",
+      "url": "https://www.guinnessworldrecords.com/world-records/106742-biggest-selling-mobile-phone",
+      "author_claimed_status": "qualified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 24,
+      "name": "Wikipedia, Nokia 3310 (secondary)",
+      "url": "https://en.wikipedia.org/wiki/Nokia_3310",
+      "author_claimed_status": "qualified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 25,
+      "name": "ITWeb: Nokia soars to become Europe's highest valued company",
+      "url": "https://itweb.co.za/article/nokia-soars-to-become-europes-highest-valued-company/8OKdWqDEeWGvbznQ",
+      "author_claimed_status": "qualified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 25,
+      "name": "Helsinki Times: Nokia continues rise on the stock market",
+      "url": "https://www.helsinkitimes.fi/business/3197-nokia-continues-rise-on-the-stock-market.html",
+      "author_claimed_status": "qualified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 26,
+      "name": "ETLA, Nokia and Finland in a Sea of Change (B244)",
+      "url": "https://www.etla.fi/wp-content/uploads/2012/09/B244.pdf",
+      "author_claimed_status": "qualified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 27,
+      "name": "Nokia Corporation, Our history",
+      "url": "https://www.nokia.com/about-us/company/our-history/",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 28,
+      "name": "Gartner smartphone vendor table, Q4 2008 release (2007 and 2008 shares)",
+      "url": "https://prwire.com.au/pr/12264/gartner-says-worldwide-smartphone-sales-reached-its-lowest-growth-rate-with-3-7-per-cent-increase-in-fourth-quarter-of-200",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 29,
+      "name": "Nokia Q4 and full-year 2007 results (SEC Form 6-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/924613/000110465908004275/a08-3602_16k.htm",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 30,
+      "name": "Fortune: iPhone sales grew 245% in 2008 (Gartner)",
+      "url": "https://fortune.com/2009/03/12/iphone-sales-grew-245-in-2008-gartner",
+      "author_claimed_status": "qualified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 31,
+      "name": "Computerworld: What Nokia was thinking when Apple introduced the iPhone (Aalto University Nokia Design Archive)",
+      "url": "https://www.computerworld.com/article/3803214/what-nokia-was-thinking-when-apple-introduced-iphone-in-2007.html",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 32,
+      "name": "GSMArena: a brief look at Nokia's history",
+      "url": "https://m.gsmarena.com/the_rise_dominance_and_epic_fall__a_brief_look_at_nokias_history-news-13460.php",
+      "author_claimed_status": "qualified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 33,
+      "name": "Softpedia: Nokia gets new President and CEO Stephen Elop",
+      "url": "https://news.softpedia.com/news/Nokia-Gets-New-President-and-CEO-Stephen-Elop-155828.shtml",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 34,
+      "name": "Stephen Elop, Burning Platform memo, full text via Engadget",
+      "url": "https://www.engadget.com/2011/02/08/nokia-ceo-stephen-elop-rallies-troops-in-brutally-honest-burnin/",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 35,
+      "name": "Bloomberg: Nokia joins forces with Microsoft",
+      "url": "https://www.bloomberg.com/news/2011-02-11/nokia-joins-forces-with-microsoft-to-challenge-dominance-of-apple-google.html",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 36,
+      "name": "GSMArena: Nokia Lumia 800 to hit the UK on November 16",
+      "url": "https://m.gsmarena.com/news.php3/nokia_lumia_800_to_hit_the_uk_on_november_16-news-3309.php",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 37,
+      "name": "Bloomberg: Nokia debt rating cut to junk at Fitch",
+      "url": "https://www.bloomberg.com/news/articles/2012-04-24/nokia-debt-rating-cut-to-junk-at-fitch",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 37,
+      "name": "Bloomberg: Nokia debt cut to junk by S&P",
+      "url": "https://www.bloomberg.com/news/articles/2012-04-27/nokia-debt-cut-to-junk-by-s-p-days-after-fitch-s-downgrade-1-",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 37,
+      "name": "BusinessTech: Moody's cuts Nokia rating to junk",
+      "url": "https://businesstech.co.za/news/general/15587/moodys-cuts-nokia-rating-to-junk/",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 38,
+      "name": "Computing: Nokia shares slump to lowest price since 1996",
+      "url": "https://www.computing.co.uk/news/2190090/nokia-shares-slump-lowest-price-1996",
+      "author_claimed_status": "qualified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 39,
+      "name": "Microsoft: officially welcomes the Nokia Devices and Services business",
+      "url": "https://news.microsoft.com/europe/2014/04/25/microsoft-officially-welcomes-the-nokia-devices-and-services-business/",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 39,
+      "name": "Fortune: Microsoft layoffs and Nokia write-down",
+      "url": "https://dc.fortune.com/2015/07/08/microsoft-layoffs",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 40,
+      "name": "Microsoft: Microsoft to acquire Nokia's Devices & Services business",
+      "url": "https://news.microsoft.com/2013/09/03/microsoft-to-acquire-nokias-devices-services-business-license-nokias-patents-and-mapping-services/",
+      "author_claimed_status": "disputed",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 41,
+      "name": "T. O. Vuori and Q. N. Huy, \"Distributed Attention and Shared Emotions in the Innovation Process: How Nokia Lost the Smartphone Battle\", Administrative Science Quarterly 61(1)",
+      "url": "https://mycourses.aalto.fi/pluginfile.php/898294/mod_folder/content/0/VuoriHuy.pdf",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 41,
+      "name": "Aalto University: Nokia analysis made it to top publication",
+      "url": "https://www.aalto.fi/en/news/nokia-analysis-made-it-to-top-publication-in-organisational-and-managerial-research",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 42,
+      "name": "T. O. Vuori and Q. N. Huy, \"Distributed Attention and Shared Emotions in the Innovation Process: How Nokia Lost the Smartphone Battle\", Administrative Science Quarterly 61(1)",
+      "url": "https://mycourses.aalto.fi/pluginfile.php/898294/mod_folder/content/0/VuoriHuy.pdf",
+      "author_claimed_status": "qualified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 42,
+      "name": "A. Troianovski and S. Grundberg, \"Nokia's Bad Call on Smartphones\", The Wall Street Journal",
+      "url": null,
+      "author_claimed_status": "qualified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 42,
+      "name": "Stephen Elop, Burning Platform memo, full text via Engadget",
+      "url": "https://www.engadget.com/2011/02/08/nokia-ceo-stephen-elop-rallies-troops-in-brutally-honest-burnin/",
+      "author_claimed_status": "qualified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 43,
+      "name": "Nokia press release: Nokia to fully acquire Siemens' stake in NSN",
+      "url": "https://nokia.com/about-us/news/releases/2013/07/01/nokia-to-fully-acquire-siemens-stake-in-nokia-siemens-networks",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 44,
+      "name": "Nokia FY2025 results (SEC Form 6-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/924613/000110465926024172/tm268130d1_ex99-1.htm",
+      "author_claimed_status": "qualified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 44,
+      "name": "TelecomLead: Huawei hikes share in global telecom equipment market in 1H 2025 (Dell'Oro)",
+      "url": "https://telecomlead.com/telecom-equipment/huawei-hikes-share-in-global-telecom-equipment-market-in-first-half-of-2025-delloro-122926",
+      "author_claimed_status": "qualified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 45,
+      "name": "GSMArena: Nvidia makes USD 1 billion investment in Nokia",
+      "url": "https://m.gsmarena.com/nvidia_nokia_usd_1_billion_investment-news-70072.php",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 45,
+      "name": "IEEE ComSoc Technology Blog: Nvidia pays $1 billion for a stake in Nokia",
+      "url": "https://techblog.comsoc.org/2025/10/28/nvidia-pays-1-billion-for-a-stake-in-nokia-to-collaborate-on-ai-networking-solutions/",
+      "author_claimed_status": "verified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 46,
+      "name": "Android Central: HMD Global",
+      "url": "https://androidcentral.com/phones/nokia-manufacturer-hmd-global-making-its-own-phones",
+      "author_claimed_status": "qualified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    },
+    {
+      "script": "rise-and-fall-of-nokia.json",
+      "claim": 46,
+      "name": "BGR: Nokia layoffs led to new companies",
+      "url": "https://www.bgr.com/general/nokia-layoffs-new-companies/",
+      "author_claimed_status": "qualified",
+      "citation_content_independently_verified": false,
+      "reuse_terms_status": "pending per-source review"
+    }
+  ],
+  "local_models": [
+    {
+      "tag": "gemma3:4b",
+      "digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+      "provider_id": "gemma3-4b",
+      "locally_embedded_license_header": [
+        "Gemma Terms of Use ",
+        "",
+        "Last modified: February 21, 2024"
+      ],
+      "locally_embedded_license_sha256": "dd084c7d92a3c1c14cc09ae77153b903fd2024b64a100a0cc8ec9316063d2dbc",
+      "registry_status": "restricted",
+      "upstream_terms_url": "https://ai.google.dev/gemma/terms",
+      "conflict": null
+    },
+    {
+      "tag": "qwen2.5vl:3b",
+      "digest": "fb90415cde1ef08aa669ae74b082d49b158729b6db1ab183c941417d507e71a1",
+      "provider_id": "qwen25vl-3b",
+      "locally_embedded_license_header": [
+        "Apache License",
+        "                           Version 2.0, January 2004",
+        "                        http://www.apache.org/licenses/"
+      ],
+      "locally_embedded_license_sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+      "registry_status": "prohibited",
+      "upstream_terms_url": "https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct/raw/main/LICENSE",
+      "conflict": "Local tag Apache text conflicts with inspected upstream research-only LICENSE"
+    },
+    {
+      "tag": "qwen3:8b",
+      "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "provider_id": "qwen3-8b",
+      "locally_embedded_license_header": [
+        "Apache License",
+        "                           Version 2.0, January 2004",
+        "                        http://www.apache.org/licenses/"
+      ],
+      "locally_embedded_license_sha256": "d18a5cc71b84bc4af394a31116bd3932b42241de70c77d2b76d69a314ec8aa12",
+      "registry_status": "restricted",
+      "upstream_terms_url": "https://huggingface.co/Qwen/Qwen3-8B/blob/main/LICENSE",
+      "conflict": null
+    }
+  ],
+  "model_inventory_status": "Read-only local Ollama metadata; no model inference performed",
+  "ffmpeg": {
+    "version": "ffmpeg version 9.1 Copyright (c) 2000-2026 the FFmpeg developers",
+    "sha256": "229f8194abd48274fe3bca2f083b7f7a76a9df64377e310f239844982faac50f",
+    "build_flags": [
+      "--enable-shared",
+      "--enable-pthreads",
+      "--enable-version3",
+      "--enable-ffplay",
+      "--enable-gnutls",
+      "--enable-gpl",
+      "--enable-libaom",
+      "--enable-libaribb24",
+      "--enable-libbluray",
+      "--enable-libdav1d",
+      "--enable-libharfbuzz",
+      "--enable-libjxl",
+      "--enable-libmp3lame",
+      "--enable-libopus",
+      "--enable-libplacebo",
+      "--enable-libqrencode",
+      "--enable-librav1e",
+      "--enable-librist",
+      "--enable-librubberband",
+      "--enable-libsnappy",
+      "--enable-libsrt",
+      "--enable-libssh",
+      "--enable-libsvtav1",
+      "--enable-libtesseract",
+      "--enable-libtheora",
+      "--enable-libvidstab",
+      "--enable-libvmaf",
+      "--enable-libvorbis",
+      "--enable-libvpx",
+      "--enable-libwebp",
+      "--enable-libx264",
+      "--enable-libx265",
+      "--enable-libxml2",
+      "--enable-libxvid",
+      "--enable-lzma",
+      "--enable-libfontconfig",
+      "--enable-libfreetype",
+      "--enable-frei0r",
+      "--enable-libass",
+      "--enable-libopencore-amrnb",
+      "--enable-libopencore-amrwb",
+      "--enable-libopenjpeg",
+      "--enable-libspeex",
+      "--enable-libsoxr",
+      "--enable-libzmq",
+      "--enable-libzimg",
+      "--enable-whisper",
+      "--disable-libjack",
+      "--disable-indev=jack",
+      "--enable-videotoolbox",
+      "--enable-audiotoolbox",
+      "--enable-neon"
+    ],
+    "observed_license_class": "GPL-3.0-or-later"
+  },
+  "optional_tools": [
+    {
+      "name": "ACE-Step-1.5",
+      "path": "tools/ACE-Step-1.5",
+      "revision": "ca1e85fe9430179831e6bc6be790c332190a3866",
+      "license_sha256": "05a6bce42a62636d2cfb24139cc008b6b899754e244175814bb5dd2f4a485357",
+      "active_engine_score_backend": false,
+      "environment_dependencies_and_all_weights_audited": false
+    }
+  ],
+  "limitations": [
+    "No research citation/fact truth or per-publisher reuse right is inferred from the supplied URL.",
+    "Local media filenames do not establish stock/library origin or customer sublicensing.",
+    "Runtime package SBOM, system components, model weights, voice consent and service agreements are separate reviews."
+  ]
+}

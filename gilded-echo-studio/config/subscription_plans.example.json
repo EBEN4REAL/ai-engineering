@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "version": "local-demonstration-only-v1",
+  "plans": {
+    "local_demo": {
+      "label": "Synthetic local test; not a commercial offer",
+      "intervals": ["monthly", "annual"],
+      "allowances": {"production_seconds": 1200, "premium_credits": 0},
+      "max_production_seconds": 1200,
+      "max_premium_credits_per_job": 0,
+      "max_stages": 20,
+      "max_concurrent_jobs": 1,
+      "budget_usd": "1.00"
+    }
+  }
+}

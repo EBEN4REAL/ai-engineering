@@ -1,0 +1,1510 @@
+[
+  {
+    "file": "benchmark.py",
+    "scope": "production/support",
+    "calls": [
+      {
+        "line": 63,
+        "function": "subprocess.run",
+        "expression": "subprocess.run(['sysctl', '-n', name], capture_output=True, text=True, timeout=5)"
+      },
+      {
+        "line": 66,
+        "function": "subprocess.run",
+        "expression": "subprocess.run([settings.get().ffmpeg, '-version'], capture_output=True, text=True, timeout=30)"
+      },
+      {
+        "line": 121,
+        "function": "subprocess.Popen",
+        "expression": "subprocess.Popen([sys.executable, str(ROOT / 'studio.py'), str(folder / 'script.json'), 'render'],\n                            cwd=ROOT, env=env, stdout=log, stderr=subprocess.STDOUT, start_new_session=True)"
+      },
+      {
+        "line": 171,
+        "function": "subprocess.run",
+        "expression": "subprocess.run([settings.get().ffprobe, '-v', 'error', '-print_format', 'json', *args, str(path)],\n                         capture_output=True, text=True, check=True, timeout=30)"
+      },
+      {
+        "line": 199,
+        "function": "subprocess.run",
+        "expression": "subprocess.run([settings.get().ffmpeg, '-v', 'error', '-threads', threads,\n                          '-nostats', '-progress', 'pipe:1', '-i', str(path),\n                          '-map', '0:v', '-f', 'null', '-'], capture_output=True, text=True, timeout=7200)"
+      },
+      {
+        "line": 228,
+        "function": "subprocess.run",
+        "expression": "subprocess.run([settings.get().ffmpeg, '-v', 'error', '-threads', str(threads), '-i', str(distorted),\n                    '-threads', str(threads), '-i', str(reference), '-filter_complex_threads', str(threads),\n                    '-lavfi', graph, '-f', 'null', '-'], check=True, cwd=folder, capture_output=True, timeout=7200)"
+      },
+      {
+        "line": 275,
+        "function": "subprocess.run",
+        "expression": "subprocess.run(['ps', '-A', '-o', 'rss=,command='], capture_output=True, text=True, timeout=10)"
+      },
+      {
+        "line": 306,
+        "function": "run",
+        "expression": "run(cold)"
+      },
+      {
+        "line": 317,
+        "function": "run",
+        "expression": "run(warm)"
+      }
+    ],
+    "references": [
+      {
+        "line": 66,
+        "text": "ffmpeg = subprocess.run([settings.get().ffmpeg, '-version'], capture_output=True, text=True, timeout=30).stdout.splitlines()"
+      },
+      {
+        "line": 71,
+        "text": "ffmpeg=ffmpeg[0] if ffmpeg else '')"
+      },
+      {
+        "line": 170,
+        "text": "def ffprobe_json(path: Path, *args) -> dict:"
+      },
+      {
+        "line": 171,
+        "text": "out = subprocess.run([settings.get().ffprobe, '-v', 'error', '-print_format', 'json', *args, str(path)],"
+      },
+      {
+        "line": 177,
+        "text": "data = ffprobe_json(path, '-show_streams', '-show_format')"
+      },
+      {
+        "line": 196,
+        "text": "# one multi-threaded decode reports both the errors and the decoded frame count (ffprobe -count_frames decodes"
+      },
+      {
+        "line": 199,
+        "text": "out = subprocess.run([settings.get().ffmpeg, '-v', 'error', '-threads', threads,"
+      },
+      {
+        "line": 228,
+        "text": "subprocess.run([settings.get().ffmpeg, '-v', 'error', '-threads', str(threads), '-i', str(distorted),"
+      },
+      {
+        "line": 341,
+        "text": "f\"{report['machine']['memory_gb']} GB), {report['machine']['ffmpeg']}.\", '',"
+      },
+      {
+        "line": 444,
+        "text": "doctor.require_ffmpeg()"
+      },
+      {
+        "line": 518,
+        "text": "run['quality_error'] = f'{type(exc).__name__}: quality measurement failed; inspect the local FFmpeg build'"
+      }
+    ]
+  },
+  {
+    "file": "cinematic_preview.py",
+    "scope": "legacy/helper",
+    "calls": [
+      {
+        "line": 27,
+        "function": "media_process.run",
+        "expression": "media_process.run(\n        command,\n        check=True,\n    )"
+      },
+      {
+        "line": 300,
+        "function": "run",
+        "expression": "run([\n        \"ffmpeg\",\n        \"-y\",\n        \"-i\", str(original / \"narration.wav\"),\n        \"-t\", str(actual_duration),\n        \"-c:a\", \"pcm_s16le\",\n        str(narration),\n    ])"
+      },
+      {
+        "line": 311,
+        "function": "run",
+        "expression": "run([\n        \"ffmpeg\",\n        \"-y\",\n        \"-i\", str(visuals),\n        \"-i\", str(narration),\n        \"-map\", \"0:v:0\",\n        \"-map\", \"1:a:0\",\n        \"-c:v\", \"copy\",\n        \"-c:a\", \"aac\",\n        \"-shortest\",\n        str(narrated),\n    ])"
+      },
+      {
+        "line": 354,
+        "function": "run",
+        "expression": "run([\n        \"ffmpeg\",\n        \"-y\",\n        \"-i\", str(source),\n        \"-i\", str(subtitles),\n        \"-map\", \"0:v:0\",\n        \"-map\", \"0:a:0\",\n        \"-map\", \"1:0\",\n        \"-c:v\", \"copy\",\n        \"-c:a\", \"copy\",\n        \"-c:s\", \"mov_text\",\n        \"-metadata:s:s:0\", \"language=eng\",\n        \"-movflags\", \"+faststart\",\n        str(final),\n    ])"
+      }
+    ],
+    "references": [
+      {
+        "line": 301,
+        "text": "\"ffmpeg\","
+      },
+      {
+        "line": 312,
+        "text": "\"ffmpeg\","
+      },
+      {
+        "line": 355,
+        "text": "\"ffmpeg\","
+      }
+    ]
+  },
+  {
+    "file": "cinematic_upgrade.py",
+    "scope": "legacy/helper",
+    "calls": [
+      {
+        "line": 16,
+        "function": "media_process.run",
+        "expression": "media_process.run([str(x) for x in args], cwd=cwd, check=True)"
+      },
+      {
+        "line": 20,
+        "function": "media_process.check_output",
+        "expression": "media_process.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'default=nw=1:nk=1', str(path)], text=True)"
+      },
+      {
+        "line": 34,
+        "function": "media_process.check_output",
+        "expression": "media_process.check_output(['ffmpeg', '-hide_banner', '-filters'], text=True, stderr=subprocess.STDOUT)"
+      },
+      {
+        "line": 62,
+        "function": "run",
+        "expression": "run('ffmpeg','-v','error','-y','-i','still.jpg','-vf',vf,'-frames:v',count,'-an','-c:v','libx264','-preset','fast','-crf','19',name,cwd=work)"
+      },
+      {
+        "line": 65,
+        "function": "run",
+        "expression": "run('ffmpeg','-v','error','-y','-f','concat','-safe','0','-i','concat.txt','-c','copy','visuals.mp4',cwd=work)"
+      },
+      {
+        "line": 67,
+        "function": "run",
+        "expression": "run('ffmpeg','-v','error','-y','-i','visuals.mp4','-i',source,'-map','0:v:0','-map','1:a:0','-vf',f\"subtitles=filename=captions.srt:force_style='{style}'\",'-t',f'{frames/FPS:.6f}','-c:v','libx264','-preset','fast','-crf','18','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart',output,cwd=work)"
+      }
+    ],
+    "references": [
+      {
+        "line": 20,
+        "text": "return float(media_process.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'default=nw=1:nk=1', str(path)], text=True).strip())"
+      },
+      {
+        "line": 34,
+        "text": "filters = media_process.check_output(['ffmpeg', '-hide_banner', '-filters'], text=True, stderr=subprocess.STDOUT)"
+      },
+      {
+        "line": 36,
+        "text": "raise SystemExit('FFmpeg needs the subtitles filter (libass). Install ffmpeg-full and update PATH.')"
+      },
+      {
+        "line": 62,
+        "text": "run('ffmpeg','-v','error','-y','-i','still.jpg','-vf',vf,'-frames:v',count,'-an','-c:v','libx264','-preset','fast','-crf','19',name,cwd=work)"
+      },
+      {
+        "line": 65,
+        "text": "run('ffmpeg','-v','error','-y','-f','concat','-safe','0','-i','concat.txt','-c','copy','visuals.mp4',cwd=work)"
+      },
+      {
+        "line": 67,
+        "text": "run('ffmpeg','-v','error','-y','-i','visuals.mp4','-i',source,'-map','0:v:0','-map','1:a:0','-vf',f\"subtitles=filename=captions.srt:force_style='{style}'\",'-t',f'{frames/FPS:.6f}','-c:v','libx264','-preset','fast','-crf','18','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart',output,cwd=work)"
+      }
+    ]
+  },
+  {
+    "file": "cinematic_v2.py",
+    "scope": "production/support",
+    "calls": [
+      {
+        "line": 32,
+        "function": "media_process.run",
+        "expression": "media_process.run(command, timeout=settings.ffmpeg_timeout(60), check=True, cwd=cwd)"
+      },
+      {
+        "line": 36,
+        "function": "media_process.check_output",
+        "expression": "media_process.check_output([settings.get().ffprobe,'-v','error','-show_entries','format=duration','-of','default=nw=1:nk=1',str(path)], text=True, timeout=30)"
+      },
+      {
+        "line": 144,
+        "function": "run",
+        "expression": "run(settings.get().ffmpeg,'-v','error','-y','-ss','1','-i',raw,'-frames:v','1','-vf','scale=960:-2',poster)"
+      },
+      {
+        "line": 394,
+        "function": "run",
+        "expression": "run('ffmpeg','-v','error','-y',*inputs,'-vf',vf,'-frames:v',frames,'-an','-c:v','libx264','-preset','fast','-crf','19','-threads','4',destination)"
+      },
+      {
+        "line": 423,
+        "function": "media_process.check_output",
+        "expression": "media_process.check_output(['ffmpeg','-hide_banner','-filters'],text=True,stderr=subprocess.STDOUT)"
+      },
+      {
+        "line": 467,
+        "function": "run",
+        "expression": "run('ffmpeg','-v','error','-y','-f','concat','-safe','0','-i','concat.txt','-c','copy','visuals.mp4',cwd=work)"
+      },
+      {
+        "line": 471,
+        "function": "run",
+        "expression": "run('ffmpeg','-v','error','-y','-i','visuals.mp4','-i',source,'-map','0:v:0','-map','1:a:0','-vf',f\"subtitles=filename=captions.srt:force_style='{style}'\",'-t',str(sum(s['frames'] for s in plan)/FPS),'-c:v','libx264','-preset','fast','-crf','18','-threads','4','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart',output,cwd=work)"
+      }
+    ],
+    "references": [
+      {
+        "line": 30,
+        "text": "if Path(command[0]).name == 'ffmpeg':"
+      },
+      {
+        "line": 31,
+        "text": "command[0] = settings.get().ffmpeg"
+      },
+      {
+        "line": 32,
+        "text": "media_process.run(command, timeout=settings.ffmpeg_timeout(60), check=True, cwd=cwd)"
+      },
+      {
+        "line": 36,
+        "text": "return float(media_process.check_output([settings.get().ffprobe,'-v','error','-show_entries','format=duration','-of','default=nw=1:nk=1',str(path)], text=True, timeout=30))"
+      },
+      {
+        "line": 144,
+        "text": "run(settings.get().ffmpeg,'-v','error','-y','-ss','1','-i',raw,'-frames:v','1','-vf','scale=960:-2',poster)"
+      },
+      {
+        "line": 394,
+        "text": "run('ffmpeg','-v','error','-y',*inputs,'-vf',vf,'-frames:v',frames,'-an','-c:v','libx264','-preset','fast','-crf','19','-threads','4',destination)"
+      },
+      {
+        "line": 423,
+        "text": "filters=media_process.check_output(['ffmpeg','-hide_banner','-filters'],text=True,stderr=subprocess.STDOUT)"
+      },
+      {
+        "line": 424,
+        "text": "if not any(' subtitles ' in line for line in filters.splitlines()): raise SystemExit('FFmpeg subtitles filter missing: install ffmpeg-full and update PATH')"
+      },
+      {
+        "line": 467,
+        "text": "run('ffmpeg','-v','error','-y','-f','concat','-safe','0','-i','concat.txt','-c','copy','visuals.mp4',cwd=work)"
+      },
+      {
+        "line": 471,
+        "text": "run('ffmpeg','-v','error','-y','-i','visuals.mp4','-i',source,'-map','0:v:0','-map','1:a:0','-vf',f\"subtitles=filename=captions.srt:force_style='{style}'\",'-t',str(sum(s['frames'] for s in plan)/FPS),'-c:v','libx264','-preset','fast','-crf','18','-threads','4','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart',output,cwd=work)"
+      }
+    ]
+  },
+  {
+    "file": "doctor.py",
+    "scope": "production/support",
+    "calls": [
+      {
+        "line": 49,
+        "function": "run",
+        "expression": "run([ffmpeg, '-hide_banner', flag], capture_output=True, text=True, check=True, timeout=30)"
+      },
+      {
+        "line": 61,
+        "function": "run",
+        "expression": "run([tool, '-version'], capture_output=True, text=True, check=True, timeout=30)"
+      },
+      {
+        "line": 184,
+        "function": "check_output",
+        "expression": "check_output(config.output_root)"
+      }
+    ],
+    "references": [
+      {
+        "line": 5,
+        "text": "Checks: Python version, ffmpeg/ffprobe and the filters and encoders the pipeline uses (the plain Homebrew ffmpeg lacks"
+      },
+      {
+        "line": 10,
+        "text": "render and shorts call require_ffmpeg() first, so a missing filter fails in seconds rather than at the final mux"
+      },
+      {
+        "line": 28,
+        "text": "# Every ffmpeg filter and encoder studio.py, graphics.py and qa.py invoke."
+      },
+      {
+        "line": 46,
+        "text": "def ffmpeg_capabilities(ffmpeg: str, run: Runner = subprocess.run) -> tuple[set[str], set[str]]:"
+      },
+      {
+        "line": 47,
+        "text": "\"\"\"(filters, encoders) the given ffmpeg build offers.\"\"\""
+      },
+      {
+        "line": 49,
+        "text": "out = run([ffmpeg, '-hide_banner', flag], capture_output=True, text=True, check=True, timeout=30).stdout"
+      },
+      {
+        "line": 57,
+        "text": "def check_ffmpeg(config: settings.Settings, run: Runner = subprocess.run) -> list[Check]:"
+      },
+      {
+        "line": 59,
+        "text": "for tool in (config.ffmpeg, config.ffprobe):"
+      },
+      {
+        "line": 65,
+        "text": "'Homebrew ffmpeg-full or set GILDED_ECHO_FFMPEG_DIR'))"
+      },
+      {
+        "line": 68,
+        "text": "filters, encoders = ffmpeg_capabilities(config.ffmpeg, run)"
+      },
+      {
+        "line": 71,
+        "text": "hint = ' (subtitles needs a build with libass: brew install ffmpeg-full)' if 'subtitles' in missing else ''"
+      },
+      {
+        "line": 72,
+        "text": "checks.append(Check('ffmpeg features', 'fail', f'missing: {\", \".join(missing)}{hint}'))"
+      },
+      {
+        "line": 74,
+        "text": "checks.append(Check('ffmpeg features', 'ok', f'{len(FILTERS)} filters and {len(ENCODERS)} encoders present'))"
+      },
+      {
+        "line": 79,
+        "text": "def _ffmpeg_ok(ffmpeg: str, ffprobe: str) -> str:"
+      },
+      {
+        "line": 81,
+        "text": "problems = [c.detail for c in check_ffmpeg(config) if c.status == 'fail']"
+      },
+      {
+        "line": 85,
+        "text": "def require_ffmpeg() -> None:"
+      },
+      {
+        "line": 86,
+        "text": "\"\"\"Raise before a render or Shorts step starts if ffmpeg cannot do everything that step needs.\"\"\""
+      },
+      {
+        "line": 88,
+        "text": "problem = _ffmpeg_ok(config.ffmpeg, config.ffprobe)"
+      },
+      {
+        "line": 90,
+        "text": "raise ProductionError(f'ffmpeg is not ready: {problem}. Run `python doctor.py` for details.')"
+      },
+      {
+        "line": 179,
+        "text": "ffmpeg_checks = check_ffmpeg(config)"
+      },
+      {
+        "line": 180,
+        "text": "checks += ffmpeg_checks"
+      },
+      {
+        "line": 181,
+        "text": "if all(c.status != 'fail' for c in ffmpeg_checks):"
+      }
+    ]
+  },
+  {
+    "file": "draft_preview.py",
+    "scope": "legacy/helper",
+    "calls": [
+      {
+        "line": 23,
+        "function": "media_process.run",
+        "expression": "media_process.run(['ffmpeg', '-v', 'error', '-y', *map(str, args)], check=True, cwd=cwd)"
+      },
+      {
+        "line": 28,
+        "function": "media_process.check_output",
+        "expression": "media_process.check_output(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets',\n                                       '-show_entries', 'stream=nb_read_packets', '-of', 'csv=p=0', str(path)],\n                                      text=True, stderr=subprocess.DEVNULL)"
+      },
+      {
+        "line": 41,
+        "function": "ffmpeg",
+        "expression": "ffmpeg('-f', 'lavfi', '-i', base, '-vf', vf + ',setsar=1,format=yuv420p', '-frames:v', frames,\n               '-c:v', 'libx264', '-preset', 'fast', '-crf', 19, path)"
+      },
+      {
+        "line": 44,
+        "function": "ffmpeg",
+        "expression": "ffmpeg('-f', 'lavfi', '-i', base, '-vf', 'setsar=1,format=yuv420p', '-frames:v', frames,\n               '-c:v', 'libx264', '-preset', 'fast', '-crf', 19, path)"
+      },
+      {
+        "line": 67,
+        "function": "ffmpeg",
+        "expression": "ffmpeg('-f', 'concat', '-safe', 0, '-i', 'concat.txt', '-c', 'copy', 'visuals.mp4', cwd=DRAFT)"
+      },
+      {
+        "line": 69,
+        "function": "ffmpeg",
+        "expression": "ffmpeg('-i', DRAFT / 'visuals.mp4', '-i', ROOT / 'mixed.mp4', '-i', ROOT / 'documentary.srt',\n           '-map', '0:v:0', '-map', '1:a:0', '-map', '2:s:0', '-c:v', 'copy', '-c:a', 'copy',\n           '-c:s', 'mov_text', '-metadata:s:s:0', 'language=eng', '-disposition:s:0', 'default',\n           '-movflags', '+faststart', output)"
+      }
+    ],
+    "references": [
+      {
+        "line": 22,
+        "text": "def ffmpeg(*args, cwd=None):"
+      },
+      {
+        "line": 23,
+        "text": "media_process.run(['ffmpeg', '-v', 'error', '-y', *map(str, args)], check=True, cwd=cwd)"
+      },
+      {
+        "line": 28,
+        "text": "out = media_process.check_output(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets',"
+      },
+      {
+        "line": 41,
+        "text": "ffmpeg('-f', 'lavfi', '-i', base, '-vf', vf + ',setsar=1,format=yuv420p', '-frames:v', frames,"
+      },
+      {
+        "line": 44,
+        "text": "ffmpeg('-f', 'lavfi', '-i', base, '-vf', 'setsar=1,format=yuv420p', '-frames:v', frames,"
+      },
+      {
+        "line": 67,
+        "text": "ffmpeg('-f', 'concat', '-safe', 0, '-i', 'concat.txt', '-c', 'copy', 'visuals.mp4', cwd=DRAFT)"
+      },
+      {
+        "line": 69,
+        "text": "ffmpeg('-i', DRAFT / 'visuals.mp4', '-i', ROOT / 'mixed.mp4', '-i', ROOT / 'documentary.srt',"
+      }
+    ]
+  },
+  {
+    "file": "encoding.py",
+    "scope": "production/support",
+    "calls": [
+      {
+        "line": 119,
+        "function": "subprocess.run",
+        "expression": "subprocess.run([ffmpeg, '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=640x360:rate=30', '-frames:v', '3',\n                        *Encoder(name, quality).args(), '-f', 'null', '-'], check=True, capture_output=True,\n                       timeout=30)"
+      },
+      {
+        "line": 198,
+        "function": "watchdog.start",
+        "expression": "watchdog.start()"
+      }
+    ],
+    "references": [
+      {
+        "line": 9,
+        "text": "exact settings succeeds on this machine: being listed by `ffmpeg -encoders` is not enough (an Intel Mac lists"
+      },
+      {
+        "line": 54,
+        "text": "name: str                       # ffmpeg encoder"
+      },
+      {
+        "line": 83,
+        "text": "filter_threads: int             # 0 lets ffmpeg decide"
+      },
+      {
+        "line": 105,
+        "text": "def listed_encoders(ffmpeg: str) -> frozenset[str]:"
+      },
+      {
+        "line": 108,
+        "text": "return frozenset(doctor.ffmpeg_capabilities(ffmpeg)[1])"
+      },
+      {
+        "line": 114,
+        "text": "def works(ffmpeg: str, name: str, quality: tuple[str, ...]) -> bool:"
+      },
+      {
+        "line": 116,
+        "text": "if name not in listed_encoders(ffmpeg):"
+      },
+      {
+        "line": 119,
+        "text": "subprocess.run([ffmpeg, '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=640x360:rate=30', '-frames:v', '3',"
+      },
+      {
+        "line": 127,
+        "text": "def hardware_family(ffmpeg: str, quality: str = 'professional', codec: str = 'hevc') -> str | None:"
+      },
+      {
+        "line": 132,
+        "text": "if (works(ffmpeg, HARDWARE[family]['hevc'], INTERMEDIATE[family]) and"
+      },
+      {
+        "line": 133,
+        "text": "works(ffmpeg, HARDWARE[family][codec], FINAL_QUALITY[quality][family])):"
+      },
+      {
+        "line": 149,
+        "text": "family = hardware_family(config.ffmpeg, config.export_quality, config.final_codec) if wants_hardware else None"
+      },
+      {
+        "line": 196,
+        "text": "watchdog = threading.Timer(settings.ffmpeg_timeout(count / 30), timeout_encoder)"
+      }
+    ]
+  },
+  {
+    "file": "graphics.py",
+    "scope": "production/support",
+    "calls": [
+      {
+        "line": 809,
+        "function": "lifecycle.start",
+        "expression": "lifecycle.start([settings.get().ffmpeg, '-v', 'error', '-y', *opts.get('filter_args', ()), '-f', 'rawvideo',\n                            '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-frames:v', str(frames),\n                            *encoder.args(), str(out)], stdin=subprocess.PIPE)"
+      }
+    ],
+    "references": [
+      {
+        "line": 800,
+        "text": "(drawing is deterministic: threaded frames are byte-identical) and ffmpeg filter-thread arguments.\"\"\""
+      },
+      {
+        "line": 809,
+        "text": "proc = lifecycle.start([settings.get().ffmpeg, '-v', 'error', '-y', *opts.get('filter_args', ()), '-f', 'rawvideo',"
+      },
+      {
+        "line": 814,
+        "text": "if lifecycle.finish(proc, settings.ffmpeg_timeout(seconds), f'encoding graphic {out}'):"
+      },
+      {
+        "line": 815,
+        "text": "raise RuntimeError(f'ffmpeg failed rendering graphic {out}')"
+      }
+    ]
+  },
+  {
+    "file": "lifecycle.py",
+    "scope": "production/support",
+    "calls": [
+      {
+        "line": 41,
+        "function": "subprocess.run",
+        "expression": "subprocess.run(['ps', '-o', 'lstart=', '-o', 'command=', '-p', str(pid)], capture_output=True,\n                             text=True, timeout=10)"
+      },
+      {
+        "line": 139,
+        "function": "subprocess.Popen",
+        "expression": "subprocess.Popen([str(c) for c in cmd], **kwargs)"
+      },
+      {
+        "line": 164,
+        "function": "start",
+        "expression": "start(cmd, cwd=cwd, stdout=subprocess.PIPE if capture else None,\n                 stderr=subprocess.PIPE if capture else None)"
+      }
+    ],
+    "references": [
+      {
+        "line": 4,
+        "text": "Only processes this application started are ever signalled. Every ffmpeg child is recorded in the production's"
+      }
+    ]
+  },
+  {
+    "file": "media_process.py",
+    "scope": "production/support",
+    "calls": [
+      {
+        "line": 54,
+        "function": "lifecycle.start",
+        "expression": "lifecycle.start(cmd, cwd=cwd, stdout=stdout, stderr=stderr, text=text)"
+      },
+      {
+        "line": 69,
+        "function": "run",
+        "expression": "run(command, stdout=subprocess.PIPE, stderr=stderr, text=text, cwd=cwd,\n               timeout=timeout, check=True)"
+      }
+    ],
+    "references": [
+      {
+        "line": 1,
+        "text": "\"\"\"Bounded FFmpeg execution for older CLI helpers."
+      },
+      {
+        "line": 17,
+        "text": "if tool not in ('ffmpeg', 'ffprobe'):"
+      },
+      {
+        "line": 20,
+        "text": "cmd[0] = config.ffmpeg if tool == 'ffmpeg' else config.ffprobe"
+      },
+      {
+        "line": 21,
+        "text": "if tool == 'ffprobe':"
+      },
+      {
+        "line": 49,
+        "text": "limit = timeout or (30 if Path(str(command[0])).name == 'ffprobe' else settings.ffmpeg_timeout(3600))"
+      }
+    ]
+  },
+  {
+    "file": "qa.py",
+    "scope": "production/support",
+    "calls": [
+      {
+        "line": 50,
+        "function": "subprocess.run",
+        "expression": "subprocess.run([settings.get().ffprobe, '-v', 'error', '-print_format', 'json', '-show_streams', '-show_format', str(path)],\n                         capture_output=True, text=True, check=True, timeout=30)"
+      },
+      {
+        "line": 64,
+        "function": "lifecycle.run",
+        "expression": "lifecycle.run([settings.get().ffmpeg, '-hide_banner', '-nostats', '-i', str(path), '-map', '0:a:0',\n                          '-af', 'ebur128=peak=true', '-f', 'null', '-'],\n                        timeout=settings.ffmpeg_timeout(3600), what='measuring loudness', capture=True)"
+      },
+      {
+        "line": 82,
+        "function": "lifecycle.run",
+        "expression": "lifecycle.run(cmd + ['-f', 'image2pipe', '-vcodec', 'png', '-threads', '1', '-'],\n                        timeout=60, what='grabbing QA frame', capture=True)"
+      }
+    ],
+    "references": [
+      {
+        "line": 50,
+        "text": "out = subprocess.run([settings.get().ffprobe, '-v', 'error', '-print_format', 'json', '-show_streams', '-show_format', str(path)],"
+      },
+      {
+        "line": 63,
+        "text": "\"\"\"Integrated loudness (LUFS) and true peak (dBTP) of the whole file, via ffmpeg's EBU R128 meter.\"\"\""
+      },
+      {
+        "line": 64,
+        "text": "err = lifecycle.run([settings.get().ffmpeg, '-hide_banner', '-nostats', '-i', str(path), '-map', '0:a:0',"
+      },
+      {
+        "line": 66,
+        "text": "timeout=settings.ffmpeg_timeout(3600), what='measuring loudness', capture=True).stderr.decode()"
+      },
+      {
+        "line": 78,
+        "text": "cmd = [settings.get().ffmpeg, '-v', 'error', '-threads', threads,"
+      },
+      {
+        "line": 311,
+        "text": "with ThreadPoolExecutor(max_workers=settings.resources().qa_workers) as pool:   # ffmpeg frame grabs"
+      }
+    ]
+  },
+  {
+    "file": "settings.py",
+    "scope": "legacy/helper",
+    "calls": [],
+    "references": [
+      {
+        "line": 16,
+        "text": "GILDED_ECHO_FFMPEG_TIMEOUT_FACTOR  an ffmpeg call may take this many times its media length (default 20) before"
+      },
+      {
+        "line": 20,
+        "text": "GILDED_ECHO_FFMPEG_DIR      folder holding ffmpeg and ffprobe  (default: Homebrew's ffmpeg-full if installed,"
+      },
+      {
+        "line": 49,
+        "text": "HOMEBREW_FFMPEG_FULL = Path('/opt/homebrew/opt/ffmpeg-full/bin')   # the build with libass (burned-in subtitles)"
+      },
+      {
+        "line": 89,
+        "text": "filter_threads: int        # -filter_threads / -filter_complex_threads (0: ffmpeg decides)"
+      },
+      {
+        "line": 103,
+        "text": "ffmpeg: str"
+      },
+      {
+        "line": 104,
+        "text": "ffprobe: str"
+      },
+      {
+        "line": 112,
+        "text": "ffmpeg_timeout_factor: float"
+      },
+      {
+        "line": 145,
+        "text": "\"\"\"Full path of ffmpeg/ffprobe. An explicit GILDED_ECHO_FFMPEG_DIR wins (even if wrong, so a typo is reported"
+      },
+      {
+        "line": 146,
+        "text": "by the doctor instead of silently using another build); then Homebrew's ffmpeg-full, which has the subtitles"
+      },
+      {
+        "line": 147,
+        "text": "filter the plain Homebrew ffmpeg lacks; then PATH.\"\"\""
+      },
+      {
+        "line": 148,
+        "text": "folder = environ.get('GILDED_ECHO_FFMPEG_DIR', '').strip()"
+      },
+      {
+        "line": 151,
+        "text": "full = HOMEBREW_FFMPEG_FULL / name"
+      },
+      {
+        "line": 166,
+        "text": "ffmpeg=find_tool('ffmpeg', environ),"
+      },
+      {
+        "line": 167,
+        "text": "ffprobe=find_tool('ffprobe', environ),"
+      },
+      {
+        "line": 175,
+        "text": "ffmpeg_timeout_factor=_number(environ, 'GILDED_ECHO_FFMPEG_TIMEOUT_FACTOR', float, 1) or 20.0,"
+      },
+      {
+        "line": 240,
+        "text": "def ffmpeg_timeout(media_seconds: float, config: Settings | None = None) -> float:"
+      },
+      {
+        "line": 241,
+        "text": "\"\"\"Longest an ffmpeg call may run before it is stopped as hung: a multiple of its media length, at least 10 min.\"\"\""
+      },
+      {
+        "line": 243,
+        "text": "return max(600.0, config.ffmpeg_timeout_factor * max(media_seconds, 0.0))"
+      }
+    ]
+  },
+  {
+    "file": "src/documentary.py",
+    "scope": "legacy/helper",
+    "calls": [
+      {
+        "line": 159,
+        "function": "media_process.run",
+        "expression": "media_process.run(\n            command,\n            check=True,\n        )"
+      }
+    ],
+    "references": [
+      {
+        "line": 143,
+        "text": "\"ffmpeg\","
+      }
+    ]
+  },
+  {
+    "file": "src/post_production.py",
+    "scope": "legacy/helper",
+    "calls": [
+      {
+        "line": 62,
+        "function": "media_process.run",
+        "expression": "media_process.run(\n            command,\n            check=True,\n        )"
+      }
+    ],
+    "references": [
+      {
+        "line": 44,
+        "text": "\"ffmpeg\","
+      }
+    ]
+  },
+  {
+    "file": "src/production_engine.py",
+    "scope": "legacy/helper",
+    "calls": [
+      {
+        "line": 66,
+        "function": "media_process.run",
+        "expression": "media_process.run(command, check=True)"
+      },
+      {
+        "line": 71,
+        "function": "media_process.run",
+        "expression": "media_process.run(\n            [\n                \"ffprobe\",\n                \"-v\", \"error\",\n                \"-show_entries\",\n                \"format=duration\",\n                \"-of\",\n                \"default=noprint_wrappers=1:nokey=1\",\n                str(media_path),\n            ],\n            capture_output=True,\n            text=True,\n            check=True,\n        )"
+      },
+      {
+        "line": 293,
+        "function": "self.run",
+        "expression": "self.run([\n            \"ffmpeg\",\n            \"-y\",\n            \"-hide_banner\",\n            \"-loglevel\", \"error\",\n\n            \"-i\", str(visuals),\n            \"-i\", str(narration_path),\n\n            \"-map\", \"0:v:0\",\n            \"-map\", \"1:a:0\",\n\n            \"-c:v\", \"copy\",\n\n            \"-c:a\", \"aac\",\n            \"-b:a\", \"192k\",\n\n            \"-shortest\",\n\n            \"-movflags\", \"+faststart\",\n\n            str(narrated_video),\n        ])"
+      },
+      {
+        "line": 380,
+        "function": "media_process.run",
+        "expression": "media_process.run(\n            [\n                \"ffmpeg\",\n                \"-y\",\n                \"-hide_banner\",\n                \"-loglevel\", \"error\",\n\n                \"-i\", str(source_video),\n\n                \"-vf\", subtitle_filter,\n\n                \"-c:v\", \"libx264\",\n                \"-preset\", \"fast\",\n                \"-crf\", \"20\",\n\n                \"-c:a\", \"copy\",\n\n                \"-movflags\", \"+faststart\",\n\n                str(final_path),\n            ],\n            cwd=self.output_dir,\n            check=True,\n        )"
+      }
+    ],
+    "references": [
+      {
+        "line": 73,
+        "text": "\"ffprobe\","
+      },
+      {
+        "line": 294,
+        "text": "\"ffmpeg\","
+      },
+      {
+        "line": 382,
+        "text": "\"ffmpeg\","
+      }
+    ]
+  },
+  {
+    "file": "src/scene_renderer.py",
+    "scope": "legacy/helper",
+    "calls": [
+      {
+        "line": 32,
+        "function": "media_process.run",
+        "expression": "media_process.run(\n            command,\n            capture_output=True,\n            text=True,\n            check=True,\n        )"
+      },
+      {
+        "line": 179,
+        "function": "media_process.run",
+        "expression": "media_process.run(\n            command,\n            check=True,\n        )"
+      }
+    ],
+    "references": [
+      {
+        "line": 25,
+        "text": "\"ffprobe\","
+      },
+      {
+        "line": 149,
+        "text": "\"ffmpeg\","
+      }
+    ]
+  },
+  {
+    "file": "src/shot_renderer.py",
+    "scope": "legacy/helper",
+    "calls": [
+      {
+        "line": 25,
+        "function": "media_process.run",
+        "expression": "media_process.run(\n            command,\n            check=True,\n        )"
+      },
+      {
+        "line": 124,
+        "function": "self.run",
+        "expression": "self.run(command)"
+      },
+      {
+        "line": 181,
+        "function": "self.run",
+        "expression": "self.run(command)"
+      }
+    ],
+    "references": [
+      {
+        "line": 98,
+        "text": "\"ffmpeg\","
+      },
+      {
+        "line": 164,
+        "text": "\"ffmpeg\","
+      }
+    ]
+  },
+  {
+    "file": "src/video_generator.py",
+    "scope": "legacy/helper",
+    "calls": [
+      {
+        "line": 68,
+        "function": "media_process.run",
+        "expression": "media_process.run(\n            command,\n            check=True,\n        )"
+      }
+    ],
+    "references": [
+      {
+        "line": 50,
+        "text": "\"ffmpeg\","
+      }
+    ]
+  },
+  {
+    "file": "studio.py",
+    "scope": "production/support",
+    "calls": [
+      {
+        "line": 98,
+        "function": "lifecycle.run",
+        "expression": "lifecycle.run([settings.get().ffmpeg, '-v', 'error', '-y', *encoding.plan().filter_args(), *map(str, args)], settings.ffmpeg_timeout(media),\n                  what, cwd=cwd)"
+      },
+      {
+        "line": 105,
+        "function": "subprocess.run",
+        "expression": "subprocess.run([settings.get().ffprobe, '-v', 'error', '-select_streams', 'v:0', '-show_entries',\n                             'stream=duration', '-of', 'csv=p=0', str(path)], capture_output=True, text=True, timeout=30)"
+      },
+      {
+        "line": 814,
+        "function": "lifecycle.start",
+        "expression": "lifecycle.start([settings.get().ffmpeg, '-v', 'error', '-y', *filter_args, '-f', 'rawvideo', '-pix_fmt',\n                            'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-frames:v', str(round(seconds * FPS)),\n                            *encoder.args(), str(out)], stdin=subprocess.PIPE)"
+      },
+      {
+        "line": 870,
+        "function": "frame_writer",
+        "expression": "frame_writer(out, seconds, opts.get('encoder'), opts.get('filter_args', ()))"
+      },
+      {
+        "line": 881,
+        "function": "ffmpeg",
+        "expression": "ffmpeg(*opts.get('filter_args', ()), *opts.get('decode', ()), '-stream_loop', -1, '-i', src, '-t', f'{seconds:.3f}',\n           '-vf', f'scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},setsar=1,format=yuv420p',\n           '-an', *encoder.args(), out, media=seconds, what=f'encoding {Path(out).name}')"
+      },
+      {
+        "line": 916,
+        "function": "lifecycle.run",
+        "expression": "lifecycle.run([settings.get().ffmpeg, '-v', 'error', '-i', str(track), '-f', 'f32le',\n                             '-ac', '2', '-ar', '48000', '-'], timeout=settings.ffmpeg_timeout(seconds),\n                            what='decoding music', capture=True)"
+      },
+      {
+        "line": 1130,
+        "function": "ffmpeg",
+        "expression": "ffmpeg(*plan.filter_args(), *inputs, '-filter_complex', ';'.join(filters), *outputs, cwd=work, media=length,\n           what=f'assembling {Path(clean or subtitled).name}')"
+      },
+      {
+        "line": 1222,
+        "function": "ffmpeg",
+        "expression": "ffmpeg('-f', 'concat', '-safe', 0, '-i', 'chapters.txt', '-c', 'copy', 'visuals.part.mp4', cwd=work, media=total)"
+      },
+      {
+        "line": 1275,
+        "function": "ffmpeg",
+        "expression": "ffmpeg('-f', 'concat', '-safe', 0, '-i', 'final_chapters.txt', '-i', root / 'narration.wav', *music_input,\n               '-filter_complex', audio, '-map', '0:v', '-map', '[a]', '-t', f'{total:.3f}', '-c:v', 'copy',\n               *(['-tag:v', 'hvc1'] if plan.final.codec == 'hevc' else []), '-c:a', 'aac', '-b:a', '256k',\n               '-ar', '48000', '-movflags', '+faststart', part, cwd=work, media=total, what='joining the final video')"
+      },
+      {
+        "line": 1281,
+        "function": "ffmpeg",
+        "expression": "ffmpeg('-i', 'visuals.mp4', '-i', root / 'narration.wav', *music_input,\n               '-filter_complex', f\"[0:v]subtitles=filename=captions.srt:force_style='{subtitle_style()}'[v];{audio}\",\n               '-map', '[v]', '-map', '[a]', '-t', f'{total:.3f}', *plan.final.args(), '-c:a', 'aac', '-b:a', '256k', '-ar', '48000', '-movflags', '+faststart', part,\n               cwd=work, media=total, what='encoding the final video')"
+      },
+      {
+        "line": 1677,
+        "function": "ffmpeg",
+        "expression": "ffmpeg(*plan.filter_args(), '-ss', f'{v0:.3f}', '-t', f'{v1 - v0:.3f}', '-i', visuals, '-i', f'{stem}_header.png',\n                   '-ss', f'{t0:.3f}', '-t', f'{seconds:.3f}', '-i', root / 'narration.wav', '-i', cta_wav.name,\n                   '-loop', '1', '-framerate', str(FPS), '-t', f'{seconds:.3f}', '-i', f'{stem}_end.png', *music_input,\n                   '-filter_complex', f'{video};{audio}', '-map', '[v]', '-map', '[a]', '-t', f'{seconds:.3f}',\n                   '-r', FPS, *plan.final.args(), '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart',\n                   f'{stem}.part.mp4', cwd=out_dir, media=seconds, what=f'encoding Short {stem}')"
+      },
+      {
+        "line": 1893,
+        "function": "qa.run",
+        "expression": "qa.run(script, root, shots, chapter_starts(timeline), visual_events(script, root, timeline, shots))"
+      }
+    ],
+    "references": [
+      {
+        "line": 29,
+        "text": "Paths, ffmpeg, fonts and the voice device come from settings.py (environment overrides); `python doctor.py` checks"
+      },
+      {
+        "line": 94,
+        "text": "def ffmpeg(*args, cwd=None, media=60.0, what='ffmpeg'):"
+      },
+      {
+        "line": 95,
+        "text": "\"\"\"Run ffmpeg, stopping it if it runs longer than a generous multiple of its media length (settings). The child is"
+      },
+      {
+        "line": 98,
+        "text": "lifecycle.run([settings.get().ffmpeg, '-v', 'error', '-y', *encoding.plan().filter_args(), *map(str, args)], settings.ffmpeg_timeout(media),"
+      },
+      {
+        "line": 105,
+        "text": "result = subprocess.run([settings.get().ffprobe, '-v', 'error', '-select_streams', 'v:0', '-show_entries',"
+      },
+      {
+        "line": 811,
+        "text": "\"\"\"An ffmpeg process that encodes raw RGB frames from stdin (the intermediate encoder; libx264 CRF 17 by default,"
+      },
+      {
+        "line": 814,
+        "text": "return lifecycle.start([settings.get().ffmpeg, '-v', 'error', '-y', *filter_args, '-f', 'rawvideo', '-pix_fmt',"
+      },
+      {
+        "line": 820,
+        "text": "if lifecycle.finish(proc, settings.ffmpeg_timeout(seconds), f'encoding {Path(out).name}'):"
+      },
+      {
+        "line": 821,
+        "text": "raise RuntimeError(f'ffmpeg failed rendering {out}')"
+      },
+      {
+        "line": 881,
+        "text": "ffmpeg(*opts.get('filter_args', ()), *opts.get('decode', ()), '-stream_loop', -1, '-i', src, '-t', f'{seconds:.3f}',"
+      },
+      {
+        "line": 916,
+        "text": "raw = lifecycle.run([settings.get().ffmpeg, '-v', 'error', '-i', str(track), '-f', 'f32le',"
+      },
+      {
+        "line": 917,
+        "text": "'-ac', '2', '-ar', '48000', '-'], timeout=settings.ffmpeg_timeout(seconds),"
+      },
+      {
+        "line": 1108,
+        "text": "\"\"\"Crossfade a chapter's clips in one ffmpeg pass. It can write the clean picture (for Shorts and QA), the"
+      },
+      {
+        "line": 1130,
+        "text": "ffmpeg(*plan.filter_args(), *inputs, '-filter_complex', ';'.join(filters), *outputs, cwd=work, media=length,"
+      },
+      {
+        "line": 1140,
+        "text": "doctor.require_ffmpeg()                                  # fail in seconds, not after an hour of rendering"
+      },
+      {
+        "line": 1158,
+        "text": "financial.cache_hit('ffmpeg','render_segment',{'rendered_video_seconds':sum(shot['clip_seconds'] for shot in reused),'segments':len(reused)})"
+      },
+      {
+        "line": 1222,
+        "text": "ffmpeg('-f', 'concat', '-safe', 0, '-i', 'chapters.txt', '-c', 'copy', 'visuals.part.mp4', cwd=work, media=total)"
+      },
+      {
+        "line": 1254,
+        "text": "financial.cache_hit('ffmpeg','final_export',{'rendered_video_seconds':total})"
+      },
+      {
+        "line": 1275,
+        "text": "ffmpeg('-f', 'concat', '-safe', 0, '-i', 'final_chapters.txt', '-i', root / 'narration.wav', *music_input,"
+      },
+      {
+        "line": 1281,
+        "text": "ffmpeg('-i', 'visuals.mp4', '-i', root / 'narration.wav', *music_input,"
+      },
+      {
+        "line": 1594,
+        "text": "doctor.require_ffmpeg()"
+      },
+      {
+        "line": 1674,
+        "text": "financial.cache_hit('ffmpeg','short_export',{'rendered_video_seconds':seconds})"
+      },
+      {
+        "line": 1677,
+        "text": "ffmpeg(*plan.filter_args(), '-ss', f'{v0:.3f}', '-t', f'{v1 - v0:.3f}', '-i', visuals, '-i', f'{stem}_header.png',"
+      },
+      {
+        "line": 1779,
+        "text": "raise SystemExit(f'{step} cancelled; stopped {len(stopped)} ffmpeg processes, removed '"
+      }
+    ]
+  },
+  {
+    "file": "tests/test_manifests_qa.py",
+    "scope": "test",
+    "calls": [
+      {
+        "line": 241,
+        "function": "subprocess.run",
+        "expression": "subprocess.run(['ffmpeg', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=1920x1080:rate=30:duration=3',\n                    '-f', 'lavfi', '-i', 'sine=frequency=440:duration=3',\n                    '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-shortest', str(clip)], check=True)"
+      },
+      {
+        "line": 257,
+        "function": "subprocess.run",
+        "expression": "subprocess.run(['ffmpeg', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x180:rate=30:duration=1',\n                    '-f', 'lavfi', '-i', 'sine=frequency=440:duration=3',\n                    '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-c:a', 'aac', str(clip)], check=True)"
+      }
+    ],
+    "references": [
+      {
+        "line": 3,
+        "text": "All deterministic and offline: no provider APIs are called. The ffmpeg-based test generates its own"
+      },
+      {
+        "line": 4,
+        "text": "tiny clip and is skipped when ffmpeg is not installed."
+      },
+      {
+        "line": 237,
+        "text": "@pytest.mark.skipif(shutil.which('ffmpeg') is None or shutil.which('ffprobe') is None, reason='needs ffmpeg')"
+      },
+      {
+        "line": 239,
+        "text": "\"\"\"Integration test with real ffmpeg (local only): a 3 s 1920x1080 clip with a tone.\"\"\""
+      },
+      {
+        "line": 241,
+        "text": "subprocess.run(['ffmpeg', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=1920x1080:rate=30:duration=3',"
+      },
+      {
+        "line": 247,
+        "text": "assert loud['lufs'] is not None and -24 < loud['lufs'] < -19   # ffmpeg's default sine: about -21.8 LUFS"
+      },
+      {
+        "line": 252,
+        "text": "@pytest.mark.skipif(shutil.which('ffmpeg') is None or shutil.which('ffprobe') is None, reason='needs ffmpeg')"
+      },
+      {
+        "line": 254,
+        "text": "\"\"\"Integration test with real ffmpeg (local only). Reproduces the Nokia render fault: a truncated clip ended"
+      },
+      {
+        "line": 257,
+        "text": "subprocess.run(['ffmpeg', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x180:rate=30:duration=1',"
+      }
+    ]
+  },
+  {
+    "file": "tests/test_optimization_hardening.py",
+    "scope": "test",
+    "calls": [
+      {
+        "line": 49,
+        "function": "lifecycle.start",
+        "expression": "lifecycle.start([sys.executable, '-c', 'import time; time.sleep(30)'], stdin=subprocess.PIPE)"
+      }
+    ],
+    "references": [
+      {
+        "line": 26,
+        "text": "monkeypatch.setattr(encoding, 'works', lambda ffmpeg, name, quality: name == 'hevc_videotoolbox')"
+      },
+      {
+        "line": 48,
+        "text": "monkeypatch.setattr(settings, 'ffmpeg_timeout', lambda seconds: 0.1)"
+      },
+      {
+        "line": 106,
+        "text": "command = media_process.prepare(['ffmpeg', '-i', 'input.mp4', '-c', 'copy', 'output.mp4'])"
+      }
+    ]
+  },
+  {
+    "file": "tests/test_performance.py",
+    "scope": "test",
+    "calls": [
+      {
+        "line": 85,
+        "function": "studio.frame_writer",
+        "expression": "studio.frame_writer('out.mp4', 2.0)"
+      },
+      {
+        "line": 253,
+        "function": "lifecycle.start",
+        "expression": "lifecycle.start(['sleep', '5'])"
+      },
+      {
+        "line": 263,
+        "function": "lifecycle.run",
+        "expression": "lifecycle.run(['sleep', '30'], timeout=0.5, what='sleeping')"
+      },
+      {
+        "line": 270,
+        "function": "lifecycle.run",
+        "expression": "lifecycle.run([sys.executable, '-c', 'raise SystemExit(3)'], timeout=30, what='failing')"
+      },
+      {
+        "line": 271,
+        "function": "lifecycle.run",
+        "expression": "lifecycle.run([sys.executable, '-c', 'print(42)'], timeout=30, what='ok', capture=True)"
+      },
+      {
+        "line": 276,
+        "function": "lifecycle.start",
+        "expression": "lifecycle.start(['sleep', '30'])"
+      },
+      {
+        "line": 277,
+        "function": "subprocess.Popen",
+        "expression": "subprocess.Popen(['sleep', '30'])"
+      },
+      {
+        "line": 312,
+        "function": "subprocess.Popen",
+        "expression": "subprocess.Popen(['true'])"
+      },
+      {
+        "line": 326,
+        "function": "subprocess.Popen",
+        "expression": "subprocess.Popen(['sleep', '30'])"
+      },
+      {
+        "line": 354,
+        "function": "subprocess.run",
+        "expression": "subprocess.run([sys.executable, '-c', code], capture_output=True, text=True, timeout=30,\n                         cwd=Path(__file__).resolve().parents[1])"
+      },
+      {
+        "line": 362,
+        "function": "subprocess.Popen",
+        "expression": "subprocess.Popen(['sleep', '5'])"
+      }
+    ],
+    "references": [
+      {
+        "line": 69,
+        "text": "def test_ffmpeg_timeout_scales_with_media_length():"
+      },
+      {
+        "line": 71,
+        "text": "assert settings.ffmpeg_timeout(5, config) == 600                # never less than ten minutes"
+      },
+      {
+        "line": 72,
+        "text": "assert settings.ffmpeg_timeout(300, config) == 300 * config.ffmpeg_timeout_factor"
+      },
+      {
+        "line": 86,
+        "text": "old = [settings.get().ffmpeg, '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '1920x1080',"
+      },
+      {
+        "line": 105,
+        "text": "monkeypatch.setattr(encoding, 'works', lambda ffmpeg, name, quality: state['works'])"
+      },
+      {
+        "line": 152,
+        "text": "monkeypatch.setattr(encoding, 'works', lambda ffmpeg, name, quality: tried.append(name) or False)"
+      },
+      {
+        "line": 153,
+        "text": "assert encoding.hardware_family('ffmpeg') is None"
+      },
+      {
+        "line": 527,
+        "text": "machine=dict(cpu='Apple M4 Pro', cores=14, memory_gb=24, ffmpeg='ffmpeg version 8'),"
+      }
+    ]
+  },
+  {
+    "file": "tests/test_platform.py",
+    "scope": "test",
+    "calls": [],
+    "references": [
+      {
+        "line": 3,
+        "text": "All offline and deterministic. External programs (ffmpeg) are replaced by fakes, except one test that runs the real"
+      },
+      {
+        "line": 4,
+        "text": "render plan against a tiny synthetic production with no ffmpeg involved."
+      },
+      {
+        "line": 33,
+        "text": "'GILDED_ECHO_WORKERS': '3', 'GILDED_ECHO_FFMPEG_DIR': str(tmp_path / 'bin'),"
+      },
+      {
+        "line": 39,
+        "text": "assert config.ffmpeg == str(tmp_path / 'bin' / 'ffmpeg') and config.ffprobe == str(tmp_path / 'bin' / 'ffprobe')"
+      },
+      {
+        "line": 92,
+        "text": "def fake_ffmpeg(filters=FILTER_LIST, encoders=ENCODER_LIST, broken=()):"
+      },
+      {
+        "line": 96,
+        "text": "out = {'-filters': filters, '-encoders': encoders}.get(cmd[-1], 'ffmpeg version test')"
+      },
+      {
+        "line": 101,
+        "text": "def test_doctor_accepts_a_complete_ffmpeg():"
+      },
+      {
+        "line": 102,
+        "text": "checks = doctor.check_ffmpeg(settings.load({'GILDED_ECHO_FFMPEG_DIR': '/x'}), fake_ffmpeg())"
+      },
+      {
+        "line": 107,
+        "text": "\"\"\"The plain Homebrew ffmpeg has no libass: the burned-in captions would fail at the very end of a render.\"\"\""
+      },
+      {
+        "line": 109,
+        "text": "checks = doctor.check_ffmpeg(settings.load({'GILDED_ECHO_FFMPEG_DIR': '/x'}), fake_ffmpeg(filters=without))"
+      },
+      {
+        "line": 111,
+        "text": "assert 'subtitles' in checks[-1].detail and 'ffmpeg-full' in checks[-1].detail"
+      },
+      {
+        "line": 114,
+        "text": "def test_doctor_reports_an_ffmpeg_that_cannot_run():"
+      },
+      {
+        "line": 115,
+        "text": "checks = doctor.check_ffmpeg(settings.load({'GILDED_ECHO_FFMPEG_DIR': '/x'}), fake_ffmpeg(broken={'ffprobe'}))"
+      },
+      {
+        "line": 116,
+        "text": "assert [(c.name, c.status) for c in checks] == [('ffmpeg', 'ok'), ('ffprobe', 'fail')]"
+      },
+      {
+        "line": 119,
+        "text": "def test_require_ffmpeg_stops_a_step_before_it_starts(monkeypatch):"
+      },
+      {
+        "line": 120,
+        "text": "monkeypatch.setattr(doctor, '_ffmpeg_ok', lambda *a: 'missing: subtitles')"
+      },
+      {
+        "line": 122,
+        "text": "doctor.require_ffmpeg()"
+      }
+    ]
+  },
+  {
+    "file": "text.py",
+    "scope": "legacy/helper",
+    "calls": [],
+    "references": [
+      {
+        "line": 3,
+        "text": "FFmpeg => \tVideo creation, editing and audio processing"
+      }
+    ]
+  },
+  {
+    "file": "tools/ACE-Step-1.5/acestep/acestep_v15_pipeline.py",
+    "scope": "vendor (not called by production)",
+    "calls": [],
+    "references": [
+      {
+        "line": 41,
+        "text": "# Force torchaudio to use ffmpeg backend (torchcodec not available on XPU/Windows)"
+      },
+      {
+        "line": 42,
+        "text": "os.environ[\"TORCHAUDIO_USE_BACKEND\"] = \"ffmpeg\""
+      }
+    ]
+  },
+  {
+    "file": "tools/ACE-Step-1.5/acestep/audio_utils.py",
+    "scope": "vendor (not called by production)",
+    "calls": [
+      {
+        "line": 182,
+        "function": "subprocess.run",
+        "expression": "subprocess.run(cmd, check=True, capture_output=True, timeout=120)"
+      }
+    ],
+    "references": [
+      {
+        "line": 142,
+        "text": "\"\"\"Save MP3 with explicit ffmpeg settings and 128k/48k defaults.\"\"\""
+      },
+      {
+        "line": 175,
+        "text": "'ffmpeg', '-y', '-hide_banner', '-loglevel', 'error',"
+      },
+      {
+        "line": 185,
+        "text": "raise RuntimeError(\"ffmpeg executable not found. Install ffmpeg or add it to PATH to export MP3 files.\") from e"
+      },
+      {
+        "line": 187,
+        "text": "raise RuntimeError(\"ffmpeg MP3 export timed out after 120 seconds.\") from e"
+      },
+      {
+        "line": 190,
+        "text": "raise RuntimeError(f\"ffmpeg MP3 export failed: {stderr}\") from e"
+      },
+      {
+        "line": 276,
+        "text": "# Opus and AAC use ffmpeg backend"
+      },
+      {
+        "line": 282,
+        "text": "backend='ffmpeg',"
+      }
+    ]
+  },
+  {
+    "file": "tools/ACE-Step-1.5/acestep/audio_utils_test.py",
+    "scope": "vendor (not called by production)",
+    "calls": [],
+    "references": [
+      {
+        "line": 63,
+        "text": "# Verify torchaudio.save was called with ffmpeg backend"
+      },
+      {
+        "line": 66,
+        "text": "self.assertEqual(call_kwargs.get('backend'), 'ffmpeg')"
+      },
+      {
+        "line": 83,
+        "text": "# Verify torchaudio.save was called with ffmpeg backend"
+      },
+      {
+        "line": 86,
+        "text": "self.assertEqual(call_kwargs.get('backend'), 'ffmpeg')"
+      },
+      {
+        "line": 91,
+        "text": "\"\"\"MP3 should use the dedicated export path, not torchaudio ffmpeg backend directly.\"\"\""
+      },
+      {
+        "line": 179,
+        "text": "def test_save_audio_opus_uses_ffmpeg_backend(self):"
+      },
+      {
+        "line": 180,
+        "text": "\"\"\"Opus format should use ffmpeg backend like MP3.\"\"\""
+      },
+      {
+        "line": 192,
+        "text": "# Check that ffmpeg backend was used"
+      },
+      {
+        "line": 194,
+        "text": "self.assertEqual(call_kwargs['backend'], 'ffmpeg')"
+      },
+      {
+        "line": 196,
+        "text": "def test_save_audio_aac_uses_ffmpeg_backend(self):"
+      },
+      {
+        "line": 197,
+        "text": "\"\"\"AAC format should use ffmpeg backend like MP3.\"\"\""
+      },
+      {
+        "line": 209,
+        "text": "# Check that ffmpeg backend was used"
+      },
+      {
+        "line": 211,
+        "text": "self.assertEqual(call_kwargs['backend'], 'ffmpeg')"
+      }
+    ]
+  },
+  {
+    "file": "tools/ACE-Step-1.5/acestep/core/generation/handler/io_audio.py",
+    "scope": "vendor (not called by production)",
+    "calls": [],
+    "references": [
+      {
+        "line": 18,
+        "text": "and can handle virtually any format via FFmpeg."
+      },
+      {
+        "line": 30,
+        "text": "# Fast path: try soundfile directly (no torchcodec/FFmpeg overhead)"
+      },
+      {
+        "line": 42,
+        "text": "# Slow path: torchaudio (uses torchcodec -> FFmpeg under the hood)"
+      }
+    ]
+  },
+  {
+    "file": "tools/ACE-Step-1.5/acestep/core/generation/handler/io_audio_test.py",
+    "scope": "vendor (not called by production)",
+    "calls": [],
+    "references": [
+      {
+        "line": 143,
+        "text": "\"\"\"Integration test with real AAC file (requires ffmpeg on system).\"\"\""
+      }
+    ]
+  },
+  {
+    "file": "tools/ACE-Step-1.5/acestep/training/dataset_builder_modules/audio_io.py",
+    "scope": "vendor (not called by production)",
+    "calls": [],
+    "references": [
+      {
+        "line": 91,
+        "text": "# Primary: torchcodec (ships with torchaudio >=2.9, supports all ffmpeg formats)"
+      }
+    ]
+  },
+  {
+    "file": "tools/audit_ffmpeg.py",
+    "scope": "legacy/helper",
+    "calls": [],
+    "references": [
+      {
+        "line": 1,
+        "text": "\"\"\"Inventory FFmpeg references and subprocess boundaries, including the vendored music tool."
+      },
+      {
+        "line": 3,
+        "text": "Run from the project root: .venv/bin/python tools/audit_ffmpeg.py"
+      },
+      {
+        "line": 23,
+        "text": "if 'ffmpeg' not in source.lower() and 'ffprobe' not in source.lower():"
+      },
+      {
+        "line": 34,
+        "text": "if function.split('.')[-1] in {'run', 'Popen', 'check_output', 'start', 'ffmpeg', 'frame_writer'}:"
+      },
+      {
+        "line": 39,
+        "text": "if 'ffmpeg' in line.lower() or 'ffprobe' in line.lower()]))"
+      },
+      {
+        "line": 45,
+        "text": "target = ROOT / 'docs' / 'ffmpeg_inventory.json'"
+      }
+    ]
+  }
+]

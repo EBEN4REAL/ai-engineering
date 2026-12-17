@@ -1,0 +1,1349 @@
+{
+  "slug": "2008-the-year-the-world-almost-went-bankrupt",
+  "title": "2008: The Year the World Almost Went Bankrupt",
+  "voice": "bm_george",
+  "speed": 0.95,
+  "lexicon": {
+    "Lehman": "lˈiːmən",
+    "Bernanke": "bənˈaŋki",
+    "Geithner": "ɡˈItnə",
+    "Stearns": "stˈɜːnz",
+    "Paribas": "pˌaɹɪbˈɑː",
+    "Boehner": "bˈAnə"
+  },
+  "topic_terms": "\\b2008|financ|bank|wall street|crisis|mortgage|foreclos|stock|lehman|bailout",
+  "score": {
+    "moods": [
+      "hook",
+      "curious",
+      "build",
+      "crisis",
+      "struggle",
+      "somber",
+      "resolve"
+    ],
+    "tempo": 76,
+    "seed": 8
+  },
+  "music_volume": 0.3,
+  "music_credit": "Original score composed for Gilded Echo",
+  "disclosure": "Narration voiced with AI text-to-speech. Charts drawn from official U.S. government data (BLS, FHFA). Quotes are as reported by the sources listed below.",
+  "titles": [
+    "2008: The Year the World Almost Went Bankrupt",
+    "The Week Wall Street Broke: How 2008 Almost Ended the World Economy",
+    "12 of 13 Banks Were on the Brink: The Untold Story of 2008",
+    "How a Dream of Owning a Home Nearly Bankrupted the World (2008 Explained)"
+  ],
+  "tags": [
+    "2008 financial crisis",
+    "great recession",
+    "lehman brothers",
+    "financial crisis explained",
+    "subprime mortgage crisis",
+    "wall street",
+    "bailout",
+    "TARP",
+    "ben bernanke",
+    "henry paulson",
+    "housing bubble",
+    "stock market crash 2008",
+    "history documentary",
+    "economic history",
+    "AIG",
+    "bear stearns",
+    "too big to fail",
+    "gilded echo"
+  ],
+  "summary": "In September 2008, the chairman of the Federal Reserve warned America's leaders that without immediate action there might be no economy by Monday. Twelve of the thirteen most important financial institutions in the United States were at risk of failure. This is the story of how a housing boom built on cheap money and hidden risk became the worst financial crisis since the Great Depression: from subprime mortgages and Northern Rock to the collapse of Lehman Brothers, the $700 billion bailout, Iceland's bank failures and the Great Recession that followed.",
+  "cta": "Subscribe to Gilded Echo for more of the moments that shaped our world.",
+  "hashtags": [
+    "#History",
+    "#2008FinancialCrisis",
+    "#Documentary"
+  ],
+  "sources": [
+    "Financial Crisis Inquiry Commission, Final Report (2011) and Bernanke interview (2009)",
+    "Federal Reserve, Financial Accounts of the United States (Z.1), March 2009",
+    "U.S. Bureau of Labor Statistics, unemployment rate LNS14000000",
+    "FHFA House Price Index, purchase-only, seasonally adjusted",
+    "RealtyTrac, 2008 year-end foreclosure report",
+    "The New York Times, reporting on the September 25, 2008 White House meeting",
+    "Nancy Pelosi, recollection of the September 18, 2008 meeting (USA Today, 2013)",
+    "U.S. Treasury, draft Troubled Asset legislation (September 20, 2008) and TARP reports",
+    "Eichengreen and O'Rourke, A Tale of Two Depressions (VoxEU, 2009)"
+  ],
+  "chapters": [
+    {
+      "title": "The Warning",
+      "card": false,
+      "beats": [
+        {
+          "text": "On the evening of September 18th, 2008, the most powerful people in Washington crowded into a conference room at the U.S. Capitol.",
+          "visual": {
+            "commons": [
+              "File:U.S. Capitol at Night - April 6, 2016 (26719281772).jpg"
+            ],
+            "motion": "zoom_in"
+          }
+        },
+        {
+          "text": "The chairman of the Federal Reserve, Ben Bernanke, had come to deliver a warning.",
+          "visual": {
+            "commons": [
+              "File:Ben Bernanke official portrait.jpg"
+            ],
+            "people": true
+          }
+        },
+        {
+          "text": "According to House Speaker Nancy Pelosi, who was in the room, his words were chilling.",
+          "visual": {
+            "commons": [
+              "File:Nancy Pelosi, official photo portrait, 111th Congress.jpg"
+            ],
+            "people": true
+          }
+        },
+        {
+          "text": "If we do not act immediately, we will not have an economy by Monday.",
+          "visual": {
+            "graphic": {
+              "type": "quote",
+              "text": "If we do not act immediately, we will not have an economy by Monday.",
+              "who": "Ben Bernanke, as recalled by Nancy Pelosi",
+              "when": "U.S. Capitol, September 18, 2008"
+            }
+          }
+        },
+        {
+          "text": "Bernanke later told investigators that of the 13 most important financial institutions in America, 12 were at risk of failure within a week or two.",
+          "visual": {
+            "graphic": {
+              "type": "icons",
+              "count": 13,
+              "marked": 12,
+              "title": "America's 13 most important financial institutions",
+              "label": "12 were at risk of failure within a week or two",
+              "sync": [
+                "13",
+                "12"
+              ]
+            }
+          }
+        },
+        {
+          "text": "He called it the worst financial crisis in global history, including the Great Depression.",
+          "visual": {
+            "pixabay": [
+              "video:33805"
+            ]
+          }
+        },
+        {
+          "text": "This is the story of how the world's richest economy came within days of collapse,",
+          "visual": {
+            "pixabay": [
+              "video:7260"
+            ]
+          }
+        },
+        {
+          "text": "how the simple dream of owning a home was turned into a time bomb,",
+          "visual": {
+            "pixabay": [
+              "video:32849"
+            ]
+          }
+        },
+        {
+          "text": "and how one week in September changed the world we still live in today.",
+          "visual": {
+            "pixabay": [
+              "video:173335"
+            ]
+          }
+        },
+        {
+          "text": "This is 2008: the year the world almost went bankrupt.",
+          "visual": {
+            "graphic": {
+              "type": "title",
+              "text": "2008",
+              "sub": "THE YEAR THE WORLD ALMOST WENT BANKRUPT"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": "A House of Cards",
+      "beats": [
+        {
+          "text": "To understand 2008, we have to go back a few years, to a time when everything seemed to be going right.",
+          "visual": {
+            "pixabay": [
+              "video:64750"
+            ]
+          }
+        },
+        {
+          "text": "After the dot-com crash and the attacks of September 11th, the Federal Reserve cut interest rates to just 1 percent, the lowest in more than 40 years.",
+          "visual": {
+            "commons": [
+              "File:Eccles Building (26088200676).jpg"
+            ],
+            "motion": "zoom_in"
+          }
+        },
+        {
+          "text": "Money became cheap. And Americans used it to buy the one thing everyone agreed could never lose its value: a house.",
+          "visual": {
+            "pixabay": [
+              "video:215303"
+            ]
+          }
+        },
+        {
+          "text": "Between 2000 and the spring of 2007, American home prices rose by more than 60 percent.",
+          "visual": {
+            "graphic": {
+              "type": "chart",
+              "series": "house_prices",
+              "from": "2000-01",
+              "to": "2007-04",
+              "rebase": "2000-01",
+              "kicker": "THE BOOM",
+              "title": "U.S. home prices (2000 = 100)",
+              "color": "gold",
+              "ymin": 90,
+              "ymax": 180,
+              "yticks": [
+                100,
+                120,
+                140,
+                160,
+                180
+              ],
+              "source": "Source: FHFA House Price Index, purchase-only, seasonally adjusted",
+              "annotations": [
+                {
+                  "date": "2007-04",
+                  "label": "+64%"
+                }
+              ],
+              "sync": [
+                "60"
+              ]
+            }
+          }
+        },
+        {
+          "text": "Builders could barely keep up. Whole new suburbs sprang up almost overnight, in places like Las Vegas, Phoenix and Florida.",
+          "visual": {
+            "pixabay": [
+              "video:49692"
+            ]
+          }
+        },
+        {
+          "text": "But behind the boom was a quiet change in who was getting loans, and why.",
+          "visual": {
+            "pixabay": [
+              "video:107240"
+            ]
+          }
+        },
+        {
+          "text": "Lenders began offering so-called subprime mortgages to borrowers with weak credit, often with low teaser rates that would jump after two or three years.",
+          "visual": {
+            "pixabay": [
+              "video:2340"
+            ]
+          }
+        },
+        {
+          "text": "Some loans required no proof of income at all. Others earned a darkly comic nickname: NINJA loans. No income, no job, no assets.",
+          "visual": {
+            "graphic": {
+              "type": "statement",
+              "lines": [
+                "NINJA LOANS",
+                "No income. No job. No assets."
+              ],
+              "big": 0,
+              "sync": [
+                "NINJA",
+                "No"
+              ]
+            }
+          }
+        },
+        {
+          "text": "Why would anyone lend money to people who might never pay it back? Because the lender didn't plan to keep the loan.",
+          "visual": {
+            "pixabay": [
+              "video:50628"
+            ]
+          }
+        },
+        {
+          "text": "Here's how it worked. A homebuyer took out a mortgage. The lender sold that loan to a Wall Street bank, which bundled thousands of mortgages together into bonds.",
+          "visual": {
+            "graphic": {
+              "type": "flow",
+              "title": "HOW A MORTGAGE BECAME A BOND",
+              "nodes": [
+                {
+                  "label": "Homebuyer",
+                  "sub": "takes out a mortgage"
+                },
+                {
+                  "label": "Lender",
+                  "sub": "sells the loan on"
+                },
+                {
+                  "label": "Wall Street bank",
+                  "sub": "bundles thousands of loans into bonds"
+                },
+                {
+                  "label": "Rating agency",
+                  "sub": "stamps many of them AAA"
+                },
+                {
+                  "label": "Investors worldwide",
+                  "sub": "pension funds, banks, even towns"
+                }
+              ],
+              "highlight": 3,
+              "sync": [
+                "homebuyer",
+                "lender",
+                "Wall",
+                "Rating",
+                "investors"
+              ]
+            }
+          }
+        },
+        {
+          "text": "Rating agencies stamped many of those bonds triple-A, the safest grade there is.",
+          "hold": true
+        },
+        {
+          "text": "Then they were sold to investors all over the world: pension funds, insurers, banks, even small towns in Norway.",
+          "hold": true
+        },
+        {
+          "text": "Everyone got paid. Homebuyers got houses. Lenders got fees. Wall Street got enormous bonuses.",
+          "visual": {
+            "pixabay": [
+              "video:120177"
+            ]
+          }
+        },
+        {
+          "text": "And the risk? It seemed to vanish. In reality, it was spreading into every corner of the global financial system.",
+          "visual": {
+            "pixabay": [
+              "video:204306"
+            ]
+          }
+        },
+        {
+          "text": "Banks also borrowed heavily to buy more. By 2007, Lehman Brothers was borrowing around 30 dollars for every 1 dollar of its own money.",
+          "visual": {
+            "graphic": {
+              "type": "bars",
+              "kicker": "LEHMAN BROTHERS, 2007",
+              "title": "For every dollar of its own money",
+              "items": [
+                {
+                  "label": "Borrowed money",
+                  "value": 30,
+                  "display": "$30",
+                  "color": "red"
+                },
+                {
+                  "label": "Its own money",
+                  "value": 1,
+                  "display": "$1"
+                }
+              ],
+              "sync": [
+                "30",
+                "1"
+              ]
+            }
+          }
+        },
+        {
+          "text": "At that level, a fall of just over 3 percent in the value of everything it owned could wipe out the entire firm.",
+          "visual": {
+            "pixabay": [
+              "video:166289"
+            ]
+          }
+        },
+        {
+          "text": "It was a house of cards. And in 2006, the first card began to slip.",
+          "visual": {
+            "commons": [
+              "File:Foreclosure Deserted House.jpeg"
+            ],
+            "motion": "zoom_in"
+          }
+        }
+      ]
+    },
+    {
+      "title": "The First Cracks",
+      "beats": [
+        {
+          "text": "In 2006, American home prices stopped rising. Then, for the first time in a generation, they began to fall.",
+          "visual": {
+            "graphic": {
+              "type": "chart",
+              "series": "house_prices",
+              "from": "2000-01",
+              "to": "2011-12",
+              "pre": "2006-01",
+              "rebase": "2000-01",
+              "kicker": "THE BUST",
+              "title": "U.S. home prices (2000 = 100)",
+              "color": "gold",
+              "ymin": 90,
+              "ymax": 180,
+              "yticks": [
+                100,
+                120,
+                140,
+                160,
+                180
+              ],
+              "source": "Source: FHFA House Price Index, purchase-only, seasonally adjusted",
+              "annotations": [
+                {
+                  "date": "2007-04",
+                  "label": "Peak: April 2007"
+                },
+                {
+                  "date": "2011-05",
+                  "label": "−21%",
+                  "position": "below"
+                }
+              ],
+              "sync": [
+                "fall"
+              ]
+            }
+          }
+        },
+        {
+          "text": "Millions of borrowers had been told they could always refinance. Now they couldn't. Their teaser rates reset, their payments jumped, and they began to fall behind.",
+          "visual": {
+            "pixabay": [
+              "video:272633"
+            ]
+          }
+        },
+        {
+          "text": "Suddenly, the triple-A bonds built from those mortgages were worth far less than anyone had thought. And nobody knew exactly who was holding them.",
+          "visual": {
+            "pixabay": [
+              "video:338956"
+            ]
+          }
+        },
+        {
+          "text": "In April 2007, New Century Financial, one of America's biggest subprime lenders, filed for bankruptcy.",
+          "visual": {
+            "graphic": {
+              "type": "date",
+              "kicker": "APRIL 2007",
+              "text": "NEW CENTURY FINANCIAL",
+              "sub": "One of America's biggest subprime lenders goes bankrupt"
+            }
+          }
+        },
+        {
+          "text": "That summer, two hedge funds run by the investment bank Bear Stearns collapsed.",
+          "visual": {
+            "commons": [
+              "File:383 Madison Avenue 008.jpg"
+            ],
+            "motion": "tilt_up"
+          }
+        },
+        {
+          "text": "And on August 9th, the French bank BNP Paribas froze three of its funds, blaming, in its own words, the complete evaporation of liquidity.",
+          "visual": {
+            "graphic": {
+              "type": "quote",
+              "text": "the complete evaporation of liquidity",
+              "who": "BNP Paribas",
+              "when": "August 9, 2007",
+              "size": 78
+            }
+          }
+        },
+        {
+          "text": "Banks stopped trusting each other. Many economists mark that day as the true beginning of the crisis.",
+          "visual": {
+            "pixabay": [
+              "video:1044"
+            ]
+          }
+        },
+        {
+          "text": "Five weeks later, the panic became visible. Customers of the British bank Northern Rock lined up outside its branches to pull out their savings.",
+          "visual": {
+            "commons": [
+              "File:Northern Rock Queue.jpg"
+            ],
+            "people": true,
+            "motion": "pan_right"
+          }
+        },
+        {
+          "text": "It was the first run on a British bank in more than a century.",
+          "hold": true
+        },
+        {
+          "text": "Then, in March 2008, Bear Stearns, America's fifth-largest investment bank, ran out of cash in a matter of days.",
+          "visual": {
+            "commons": [
+              "File:383 Madison Avenue 012.jpg",
+              "File:383 Madison Avenue 003.jpg"
+            ],
+            "motion": "tilt_down"
+          }
+        },
+        {
+          "text": "Little more than a year earlier, its shares had traded above $170. Now, in a rescue backed by the Federal Reserve, JPMorgan Chase agreed to buy it for just $2 a share.",
+          "visual": {
+            "graphic": {
+              "type": "counter",
+              "from": 172,
+              "to": 2,
+              "prefix": "$",
+              "color": "red",
+              "arrow": "down",
+              "kicker": "BEAR STEARNS SHARE PRICE",
+              "label": "January 2007 high, then JPMorgan's first offer in March 2008",
+              "sync": [
+                "2"
+              ]
+            }
+          }
+        },
+        {
+          "text": "Wall Street breathed a sigh of relief. The worst, many believed, was over.",
+          "visual": {
+            "commons": [
+              "File:NYSE127.jpg"
+            ],
+            "people": true,
+            "motion": "pan_left"
+          }
+        },
+        {
+          "text": "They were wrong. The worst was six months away.",
+          "visual": {
+            "pixabay": [
+              "video:373945"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "The Week That Broke Wall Street",
+      "beats": [
+        {
+          "text": "Sunday, September 7th, 2008. The U.S. government seized control of Fannie Mae and Freddie Mac, the two giants standing behind nearly half of all American mortgages.",
+          "visual": {
+            "graphic": {
+              "type": "date",
+              "kicker": "SUNDAY",
+              "text": "SEPTEMBER 7, 2008",
+              "sub": "Washington takes over Fannie Mae and Freddie Mac",
+              "backdrop": "File:Federal National Mortgage Association, or \"Fannie Mae,\" headquarters building in Washington, D.C LCCN2011632166.tif"
+            }
+          }
+        },
+        {
+          "text": "It was one of the biggest government interventions in financial history. And it wasn't enough.",
+          "visual": {
+            "commons": [
+              "File:Us-treasury-building.jpg"
+            ],
+            "motion": "zoom_out"
+          }
+        },
+        {
+          "text": "All eyes turned to Lehman Brothers, a Wall Street firm that had survived the Civil War, two world wars and the Great Depression.",
+          "visual": {
+            "commons": [
+              "File:Wall Street Sign Close-up with American Flags (50849584006).jpg"
+            ],
+            "motion": "pan_right"
+          }
+        },
+        {
+          "text": "That weekend, Treasury Secretary Henry Paulson and New York Fed president Timothy Geithner summoned the heads of Wall Street's biggest banks to the Federal Reserve Bank of New York.",
+          "visual": {
+            "commons": [
+              "File:Henry Paulson official Treasury photo, 2006.jpg"
+            ],
+            "people": true
+          }
+        },
+        {
+          "text": "Their mission: find someone to buy Lehman before the markets opened on Monday.",
+          "visual": {
+            "commons": [
+              "File:Federal Reserve Bank of New York Building 003.jpg"
+            ],
+            "motion": "zoom_in"
+          }
+        },
+        {
+          "text": "Two buyers emerged: Bank of America and the British bank Barclays.",
+          "visual": {
+            "pixabay": [
+              "video:390146"
+            ]
+          }
+        },
+        {
+          "text": "But Bank of America walked away to buy Merrill Lynch instead, and British regulators refused to approve a Barclays deal in time.",
+          "visual": {
+            "pixabay": [
+              "video:26115"
+            ]
+          }
+        },
+        {
+          "text": "Washington refused to put up taxpayer money. Lehman was on its own.",
+          "visual": {
+            "pixabay": [
+              "video:129"
+            ]
+          }
+        },
+        {
+          "text": "In the early hours of Monday, September 15th, Lehman Brothers filed for bankruptcy.",
+          "visual": {
+            "graphic": {
+              "type": "date",
+              "kicker": "MONDAY",
+              "text": "SEPTEMBER 15, 2008",
+              "sub": "Lehman Brothers files for bankruptcy",
+              "backdrop": "File:Lehman Brothers-20080915.jpg"
+            }
+          }
+        },
+        {
+          "text": "With $639 billion in assets, it was, and still is, the largest bankruptcy in American history.",
+          "visual": {
+            "graphic": {
+              "type": "counter",
+              "to": 639,
+              "prefix": "$",
+              "suffix": " BILLION",
+              "kicker": "LEHMAN BROTHERS",
+              "label": "The largest bankruptcy in U.S. history",
+              "sync": [
+                "639"
+              ]
+            }
+          }
+        },
+        {
+          "text": "That day, staff walked out carrying their careers in cardboard boxes, past crowds of reporters and cameras. Around 25,000 employees watched their firm collapse.",
+          "visual": {
+            "commons": [
+              "File:Lehman Brothers-NYC-20080915.jpg"
+            ],
+            "people": true,
+            "motion": "pan_left"
+          }
+        },
+        {
+          "text": "The Dow fell more than 500 points, its biggest drop since the attacks of September 11th.",
+          "visual": {
+            "graphic": {
+              "type": "counter",
+              "to": 504.48,
+              "decimals": 2,
+              "prefix": "−",
+              "color": "red",
+              "arrow": "down",
+              "kicker": "DOW JONES  ·  SEPTEMBER 15, 2008",
+              "label": "Its biggest one-day fall since the September 11 attacks",
+              "sync": [
+                "500"
+              ]
+            }
+          }
+        },
+        {
+          "text": "But the real danger was still hidden from view.",
+          "visual": {
+            "pixabay": [
+              "video:16399"
+            ]
+          }
+        },
+        {
+          "text": "The next day, the insurance giant AIG was on the brink. It had sold hundreds of billions of dollars of insurance-like contracts, called credit default swaps, protecting banks against exactly this kind of disaster.",
+          "visual": {
+            "graphic": {
+              "type": "statement",
+              "lines": [
+                "AIG",
+                "Hundreds of billions in credit default swaps",
+                "Insurance for banks against exactly this disaster"
+              ],
+              "big": 0,
+              "color": "red",
+              "sync": [
+                "AIG",
+                "hundreds",
+                "protecting"
+              ]
+            }
+          }
+        },
+        {
+          "text": "If AIG failed, those protections would vanish, and banks everywhere would face huge losses at the same moment. So on September 16th, the Federal Reserve agreed to lend AIG $85 billion.",
+          "visual": {
+            "commons": [
+              "File:US Federal Reserve Eccles Building 1937.jpg"
+            ],
+            "motion": "zoom_in"
+          }
+        },
+        {
+          "text": "The same day, a giant money market fund, the Reserve Primary Fund, broke the buck. Its shares, meant to be as safe as cash, fell below $1 because of losses on Lehman debt.",
+          "visual": {
+            "graphic": {
+              "type": "counter",
+              "from": 1,
+              "to": 0.97,
+              "decimals": 2,
+              "prefix": "$",
+              "color": "red",
+              "arrow": "down",
+              "kicker": "RESERVE PRIMARY FUND  ·  SEPTEMBER 16, 2008",
+              "label": "A fund meant to be as safe as cash breaks the buck",
+              "sync": [
+                "below"
+              ]
+            }
+          }
+        },
+        {
+          "text": "Panicked investors pulled hundreds of billions of dollars out of money funds within days. The short-term lending that companies rely on to pay their workers began to freeze.",
+          "visual": {
+            "pixabay": [
+              "video:36510"
+            ]
+          }
+        },
+        {
+          "text": "On September 19th, President Bush stood in the Rose Garden with Paulson and Bernanke at his side, and called for urgent action.",
+          "visual": {
+            "commons": [
+              "File:President Bush Discusses Economy 2008-9-19.jpg"
+            ],
+            "people": true,
+            "motion": "print"
+          }
+        },
+        {
+          "text": "Washington had only days to write a plan to save the financial system.",
+          "visual": {
+            "commons": [
+              "File:Flickr - USCapitol - The U.S. Capitol Dome (2).jpg",
+              "File:U.S. Capitol - May 24, 2015 (18213224054).jpg"
+            ],
+            "motion": "zoom_in"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Saving the System",
+      "beats": [
+        {
+          "text": "Paulson's first plan was just three pages long. It asked Congress for $700 billion to buy up the toxic assets poisoning the banks.",
+          "visual": {
+            "graphic": {
+              "type": "counter",
+              "to": 700,
+              "prefix": "$",
+              "suffix": " BILLION",
+              "kicker": "THE PAULSON PLAN  ·  SEPTEMBER 20, 2008",
+              "label": "Requested from Congress in a three-page draft",
+              "sync": [
+                "700"
+              ]
+            }
+          }
+        },
+        {
+          "text": "And one line in it alarmed lawmakers. Decisions by the Secretary may not be reviewed by any court of law or any administrative agency.",
+          "visual": {
+            "graphic": {
+              "type": "quote",
+              "text": "Decisions by the Secretary … may not be reviewed by any court of law or any administrative agency.",
+              "who": "Section 8, Treasury's draft bailout bill",
+              "when": "September 20, 2008",
+              "size": 60
+            }
+          }
+        },
+        {
+          "text": "Lawmakers were furious. Why, voters asked, should taxpayers rescue the bankers who caused this mess?",
+          "visual": {
+            "commons": [
+              "File:Day 8 Occupy Wall Street September 24 2011 Shankbone 25.JPG"
+            ],
+            "people": true,
+            "motion": "zoom_in"
+          }
+        },
+        {
+          "text": "On September 25th, President Bush brought both presidential candidates, John McCain and Barack Obama, to the White House to meet congressional leaders.",
+          "visual": {
+            "commons": [
+              "File:President George W. Bush at White House Meeting with Members of Congress Including Senator John McCain, House Minority Leader John Boehner, Speaker of the House Nancy Pelosi, Senate - DPLA - c8e4e32b8cb12d7ab5d5027dc0b5080e.jpg"
+            ],
+            "people": true,
+            "motion": "pan_right"
+          }
+        },
+        {
+          "text": "The meeting descended into chaos. According to The New York Times, Bush warned: if money isn't loosened up, this sucker could go down.",
+          "visual": {
+            "commons": [
+              "File:President George W. Bush at White House Meeting with Members of Congress Including Senator John McCain, House Minority Leader John Boehner, Speaker of the House Nancy Pelosi, Senate - DPLA - a40d77df5c663391dda913989046663b.jpg"
+            ],
+            "people": true,
+            "motion": "zoom_in"
+          }
+        },
+        {
+          "text": "Afterwards, Paulson reportedly went down on one knee before Speaker Pelosi, begging her not to blow up the deal.",
+          "visual": {
+            "commons": [
+              "File:Henry Paulson official Treasury photo, 2006 (cropped).jpg"
+            ],
+            "people": true,
+            "motion": "zoom_in"
+          }
+        },
+        {
+          "text": "Pelosi's reply: I didn't know you were Catholic.",
+          "visual": {
+            "graphic": {
+              "type": "quote",
+              "text": "I didn't know you were Catholic.",
+              "who": "Nancy Pelosi, to Henry Paulson",
+              "when": "As reported by The New York Times, September 2008",
+              "size": 76
+            }
+          }
+        },
+        {
+          "text": "On Monday, September 29th, the House voted on the bailout. It failed, 228 votes to 205.",
+          "visual": {
+            "graphic": {
+              "type": "statement",
+              "lines": [
+                "228 – 205",
+                "The House of Representatives rejects the bailout"
+              ],
+              "big": 0,
+              "color": "red",
+              "sync": [
+                "228",
+                "205"
+              ]
+            }
+          }
+        },
+        {
+          "text": "As the vote collapsed, the Dow plunged nearly 778 points, the biggest one-day point drop in its history at the time.",
+          "visual": {
+            "graphic": {
+              "type": "counter",
+              "to": 777.68,
+              "decimals": 2,
+              "prefix": "−",
+              "color": "red",
+              "arrow": "down",
+              "kicker": "DOW JONES  ·  SEPTEMBER 29, 2008",
+              "label": "The largest one-day point drop in its history at the time",
+              "sync": [
+                "778"
+              ]
+            }
+          }
+        },
+        {
+          "text": "Congress tried again. On October 3rd, a revised bailout passed, and President Bush signed it into law within hours.",
+          "visual": {
+            "commons": [
+              "File:President George W. Bush signs the Emergency Economic Stabilization Act of 2008 in the Oval Office.jpg"
+            ],
+            "people": true,
+            "motion": "print"
+          }
+        },
+        {
+          "text": "It didn't stop the panic. In the week of October 6th, the Dow lost 18 percent, the worst week in its history.",
+          "visual": {
+            "graphic": {
+              "type": "counter",
+              "to": 18,
+              "prefix": "−",
+              "suffix": "%",
+              "color": "red",
+              "arrow": "down",
+              "kicker": "DOW JONES  ·  OCTOBER 6–10, 2008",
+              "label": "The worst week in its history",
+              "sync": [
+                "18"
+              ]
+            }
+          }
+        },
+        {
+          "text": "By now the crisis had gone global. In Iceland, all three of the country's major banks collapsed within a single week.",
+          "visual": {
+            "pixabay": [
+              "video:91362"
+            ]
+          }
+        },
+        {
+          "text": "Together, they had grown to around 10 times the size of Iceland's entire economy.",
+          "visual": {
+            "graphic": {
+              "type": "bars",
+              "kicker": "ICELAND, 2008",
+              "title": "A country smaller than its banks",
+              "items": [
+                {
+                  "label": "Assets of its three biggest banks",
+                  "value": 10,
+                  "display": "≈10×",
+                  "color": "red"
+                },
+                {
+                  "label": "Iceland's entire economy (GDP)",
+                  "value": 1,
+                  "display": "1×"
+                }
+              ],
+              "sync": [
+                "10",
+                "economy"
+              ]
+            }
+          }
+        },
+        {
+          "text": "Furious Icelanders gathered outside their parliament banging pots and pans, and eventually brought down their government.",
+          "visual": {
+            "commons": [
+              "File:Demonstration utanfor althingi i Reykjavik 2009-01-26.jpg",
+              "File:Althingi IMF protest.jpg"
+            ],
+            "people": true,
+            "motion": "zoom_in"
+          }
+        },
+        {
+          "text": "On October 8th, central banks around the world, including the Federal Reserve, the European Central Bank and the Bank of England, cut interest rates together in an unprecedented coordinated move.",
+          "visual": {
+            "commons": [
+              "File:G7 Finance ministers.jpg"
+            ],
+            "people": true,
+            "motion": "zoom_in"
+          }
+        },
+        {
+          "text": "And on October 13th, Paulson summoned the heads of nine of America's largest banks to the Treasury and told them the government would buy stakes in their firms, whether they liked it or not.",
+          "visual": {
+            "pixabay": [
+              "video:50625"
+            ]
+          }
+        },
+        {
+          "text": "In a single afternoon, the government committed $125 billion.",
+          "visual": {
+            "graphic": {
+              "type": "counter",
+              "to": 125,
+              "prefix": "$",
+              "suffix": " BILLION",
+              "kicker": "OCTOBER 13, 2008",
+              "label": "Put into nine of America's biggest banks",
+              "sync": [
+                "125"
+              ]
+            }
+          }
+        },
+        {
+          "text": "The system had been pulled back from the edge. But for millions of ordinary people, the real damage was only beginning.",
+          "visual": {
+            "pixabay": [
+              "video:107264"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "The Great Recession",
+      "beats": [
+        {
+          "text": "The panic on Wall Street became a recession on Main Street.",
+          "visual": {
+            "pixabay": [
+              "video:173333"
+            ]
+          }
+        },
+        {
+          "text": "In the last three months of 2008, the U.S. economy shrank at an annual rate of more than 8 percent.",
+          "visual": {
+            "pixabay": [
+              "video:23008"
+            ]
+          }
+        },
+        {
+          "text": "Employers cut nearly 9 million jobs. Unemployment more than doubled, reaching 10 percent by October 2009.",
+          "visual": {
+            "graphic": {
+              "type": "chart",
+              "series": "unemployment",
+              "from": "2006-01",
+              "to": "2010-12",
+              "kicker": "THE HUMAN COST",
+              "title": "U.S. unemployment rate",
+              "unit": "%",
+              "decimals": 1,
+              "ymin": 4,
+              "ymax": 11,
+              "yticks": [
+                4,
+                6,
+                8,
+                10
+              ],
+              "source": "Source: U.S. Bureau of Labor Statistics, seasonally adjusted",
+              "annotations": [
+                {
+                  "date": "2008-09",
+                  "label": "Lehman collapses"
+                },
+                {
+                  "date": "2009-10",
+                  "label": "Peak: 10.0%"
+                }
+              ],
+              "sync": [
+                "10"
+              ]
+            }
+          }
+        },
+        {
+          "text": "Behind every number was a family.",
+          "visual": {
+            "pixabay": [
+              "video:83875"
+            ]
+          }
+        },
+        {
+          "text": "A factory worker in Ohio. A real estate agent in Las Vegas. A graduate who couldn't find work at all.",
+          "visual": {
+            "pixabay": [
+              "video:215751"
+            ]
+          }
+        },
+        {
+          "text": "In 2008 alone, more than 2.3 million American homes received a foreclosure filing, about 1 in every 54 homes in the country.",
+          "visual": {
+            "graphic": {
+              "type": "counter",
+              "to": 2.3,
+              "decimals": 1,
+              "suffix": " MILLION",
+              "kicker": "FORECLOSURE FILINGS, 2008",
+              "label": "About 1 in every 54 U.S. housing units",
+              "sync": [
+                "2.3"
+              ]
+            }
+          }
+        },
+        {
+          "text": "In some neighborhoods, whole streets stood empty.",
+          "visual": {
+            "commons": [
+              "File:Sign of the Times-Foreclosure.jpg"
+            ],
+            "motion": "zoom_in"
+          }
+        },
+        {
+          "text": "Thieves broke into abandoned houses and stripped out the copper pipes.",
+          "visual": {
+            "commons": [
+              "File:Foreclosure copper pipes cut out.jpeg"
+            ],
+            "motion": "zoom_in"
+          }
+        },
+        {
+          "text": "Families watched their homes sold at auction on courthouse steps.",
+          "visual": {
+            "commons": [
+              "File:Foreclosure auction.jpeg"
+            ],
+            "people": true,
+            "motion": "pan_right"
+          }
+        },
+        {
+          "text": "Across America, household wealth fell by $11.2 trillion in 2008, the largest annual loss on record.",
+          "visual": {
+            "graphic": {
+              "type": "counter",
+              "to": 11.2,
+              "decimals": 1,
+              "prefix": "$",
+              "suffix": " TRILLION",
+              "color": "red",
+              "kicker": "U.S. HOUSEHOLD WEALTH, 2008",
+              "label": "Lost in a single year, about 18 percent",
+              "sync": [
+                "11.2"
+              ]
+            }
+          }
+        },
+        {
+          "text": "From its peak in October 2007, the stock market lost more than half its value before finally hitting bottom in March 2009.",
+          "visual": {
+            "pixabay": [
+              "video:91260"
+            ]
+          }
+        },
+        {
+          "text": "The pain spread around the world. Global trade collapsed even faster than it had at the start of the Great Depression.",
+          "visual": {
+            "pixabay": [
+              "video:29021"
+            ]
+          }
+        },
+        {
+          "text": "And in Greece, Ireland, Spain and beyond, the crisis soon turned into a debt crisis that would last for years.",
+          "visual": {
+            "pixabay": [
+              "video:87174"
+            ]
+          }
+        },
+        {
+          "text": "So who paid for it all? And did anyone learn anything?",
+          "visual": {
+            "commons": [
+              "File:Sign of the New York Stock Exchange, Broad Street.jpg"
+            ],
+            "motion": "zoom_in"
+          }
+        }
+      ]
+    },
+    {
+      "title": "The Reckoning",
+      "beats": [
+        {
+          "text": "In February 2009, the new president, Barack Obama, signed a stimulus package worth nearly $800 billion.",
+          "visual": {
+            "commons": [
+              "File:Barack Obama signs American Recovery and Reinvestment Act of 2009 on February 17.jpg"
+            ],
+            "people": true,
+            "motion": "print"
+          }
+        },
+        {
+          "text": "The Federal Reserve cut interest rates to almost zero, and began buying trillions of dollars of bonds, a policy known as quantitative easing.",
+          "visual": {
+            "pixabay": [
+              "video:173613"
+            ]
+          }
+        },
+        {
+          "text": "In July 2010, Congress passed the Dodd-Frank Act, the biggest overhaul of financial rules since the Great Depression.",
+          "visual": {
+            "commons": [
+              "File:President Obama Signs the Dodd-Frank Wall Street Reform and Consumer Protection Act (4816864266).jpg"
+            ],
+            "people": true,
+            "motion": "zoom_in"
+          }
+        },
+        {
+          "text": "Banks were forced to hold more capital, and to prove in regular stress tests that they could survive another crash.",
+          "visual": {
+            "commons": [
+              "File:Federal Reserve Bank of New York Building 004.jpg",
+              "File:Federal Reserve Bank of New York Building 005.jpg"
+            ],
+            "motion": "pan_left"
+          }
+        },
+        {
+          "text": "Most of the bailout money was eventually paid back, and the Treasury says it recovered more from the banks than it put in.",
+          "visual": {
+            "pixabay": [
+              "video:153460"
+            ]
+          }
+        },
+        {
+          "text": "But trust was harder to repay. In 2011, protesters occupied a park near Wall Street, angry that almost no senior banker had gone to prison.",
+          "visual": {
+            "commons": [
+              "File:Day 3 Occupy Wall Street 2011 Shankbone 12.JPG"
+            ],
+            "people": true,
+            "motion": "pan_right"
+          }
+        },
+        {
+          "text": "The anger of 2008 still echoes through our politics today, on the left and on the right.",
+          "visual": {
+            "commons": [
+              "File:U.S. Capitol at Night - April 6, 2016 (26812507535).jpg",
+              "File:Flickr - USCapitol - United States Capitol at Dusk.jpg"
+            ],
+            "motion": "zoom_out"
+          }
+        },
+        {
+          "text": "And the lesson? When risk is hidden, sliced up and sold around the world, it doesn't disappear. It waits.",
+          "visual": {
+            "pixabay": [
+              "video:10866"
+            ]
+          }
+        },
+        {
+          "text": "In the autumn of 2008, the world came within days of financial collapse. The question is not whether another crisis will come. It's whether, next time, we'll see it coming.",
+          "visual": {
+            "pixabay": [
+              "video:336755"
+            ]
+          }
+        },
+        {
+          "text": "If you enjoyed this story, subscribe to Gilded Echo for more of the moments that shaped our world. Thanks for watching.",
+          "visual": {
+            "graphic": {
+              "type": "title",
+              "text": "GILDED ECHO",
+              "sub": "SUBSCRIBE FOR MORE HISTORY"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "short_kicker": "Gilded Echo · 2008",
+  "shorts": [
+    {
+      "slug": "no-economy-by-monday",
+      "beats": [
+        0,
+        5
+      ],
+      "headline": "12 of 13 banks\nwere about to fail",
+      "title": "“We Will Not Have an Economy by Monday”",
+      "description": "September 18th, 2008: the chairman of the Federal Reserve delivers a chilling warning to America's leaders.",
+      "cta": "But that's only the beginning of the story. Watch the full documentary, linked below, to discover how it all unfolded."
+    },
+    {
+      "slug": "this-sucker-could-go-down",
+      "beats": [
+        62,
+        65
+      ],
+      "headline": "“This sucker\ncould go down”",
+      "title": "The 2008 Bailout Meeting That Fell Apart",
+      "description": "September 25th, 2008: a White House meeting to save the economy descends into chaos, and the Treasury Secretary goes down on one knee.",
+      "cta": "What happened four days later shocked Wall Street. Watch the full documentary, linked below, to see how it all unfolded."
+    },
+    {
+      "slug": "ninja-loans",
+      "beats": [
+        16,
+        18
+      ],
+      "headline": "The loans that\nbroke the world",
+      "title": "NINJA Loans: No Income, No Job, No Assets",
+      "description": "How lenders handed mortgages to people who might never pay them back, and why they didn't care.",
+      "cta": "And that was just the start. Watch the full documentary, linked below, to see how those loans brought down some of the world's biggest banks."
+    },
+    {
+      "slug": "the-day-lehman-died",
+      "beats": [
+        47,
+        51
+      ],
+      "headline": "The largest bankruptcy\nin U.S. history",
+      "title": "The Day Lehman Brothers Died",
+      "description": "September 15th, 2008: a 158-year-old Wall Street firm files for bankruptcy with $639 billion in assets.",
+      "cta": "To find out what happened next, watch the full documentary, linked below."
+    },
+    {
+      "slug": "thirty-to-one",
+      "beats": [
+        24,
+        26
+      ],
+      "headline": "$30 borrowed\nfor every $1",
+      "title": "How Lehman Brothers Built a House of Cards",
+      "description": "By 2007, Lehman Brothers was borrowing around $30 for every $1 of its own money. A fall of just over 3 percent could wipe it out.",
+      "cta": "When the first cards slipped, the whole house came down. Watch the full documentary, linked below, for the whole story."
+    },
+    {
+      "slug": "smaller-than-its-banks",
+      "beats": [
+        70,
+        72
+      ],
+      "headline": "A country smaller\nthan its banks",
+      "title": "The Country That Was Smaller Than Its Banks",
+      "description": "October 2008: all three of Iceland's major banks collapse in a single week, and furious citizens bring down their government.",
+      "cta": "Iceland was only one casualty. Watch the full documentary, linked below, to see how the crisis swept the world."
+    }
+  ]
+}

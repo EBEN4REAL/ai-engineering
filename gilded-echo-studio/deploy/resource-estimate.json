@@ -1,0 +1,11 @@
+{
+  "status": "unpriced sizing assumptions; no infrastructure provisioned",
+  "standard_package": {"documentary_minutes":15,"shorts_count":5,"short_minutes_each":1},
+  "cpu_worker": {"vcpus":4,"memory_gb":8,"temporary_disk_gb":30,"max_jobs_per_worker_invocation":1},
+  "optional_gpu_worker": {"vcpus":4,"memory_gb":16,"gpu_count":1,"gpu_memory_gb_assumption":16,"enabled":false},
+  "worker_hour_price_usd":null,
+  "storage_gb_month_price_usd":null,
+  "egress_gb_price_usd":null,
+  "verified_cloud_package_cost_usd":null,
+  "assumptions": ["Render at professional 1080p30; software encoding on Linux by default.","GPU sizing depends on a selected and licensed model; benchmark before procurement.","No Mac benchmark is treated as measured Linux/cloud throughput.","Use costs.Registry quotes and actual invoice reconciliation; do not hardcode market prices."]
+}

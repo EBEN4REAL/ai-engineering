@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-11",
+  "timezone": "Africa/Lagos",
+  "scope": "Local single-authority SaaS foundations, not a public deployment or commercial cost benchmark",
+  "tests": {
+    "command": ".venv/bin/python -m pytest -q",
+    "passed": 380,
+    "failed": 0,
+    "duration_seconds": 21.94,
+    "new_saas_test_cases": 60,
+    "cloud_subscription_required": false
+  },
+  "checks": {
+    "compileall_exit_code": 0,
+    "combined_compose_configuration_exit_code": 0,
+    "container_builds": {
+      "api_linux_arm64": 0,
+      "core_linux_arm64": 0,
+      "worker_linux_arm64": 0
+    },
+    "native_kokoro_import": "passed"
+  },
+  "native_saas_render": {
+    "scope": "Original six-second synthetic media, real native renderer and SaaS worker; no paid API/model request",
+    "job_id": "dbada5551485434ea1641221537f68f0",
+    "state": "completed",
+    "workspace_id": "a5c43a1eb8774a47b62db54f6b8e32c7",
+    "requested_by": "local-test",
+    "artifact_count": 25,
+    "usage_before_final_review": {
+      "tenant": "smoke",
+      "credits": {
+        "premium_credits": {
+          "unexpired_balance": 0,
+          "reserved": 0,
+          "available": 0
+        },
+        "production_seconds": {
+          "unexpired_balance": 1194,
+          "reserved": 4,
+          "available": 1190
+        }
+      },
+      "generated_seconds": 6,
+      "completed_seconds": 0,
+      "generated_minutes": 0.1,
+      "completed_minutes": 0.0
+    },
+    "usage_after_final_review": {
+      "tenant": "smoke",
+      "credits": {
+        "premium_credits": {
+          "unexpired_balance": 0,
+          "reserved": 0,
+          "available": 0
+        },
+        "production_seconds": {
+          "unexpired_balance": 1194,
+          "reserved": 0,
+          "available": 1194
+        }
+      },
+      "generated_seconds": 6,
+      "completed_seconds": 6,
+      "generated_minutes": 0.1,
+      "completed_minutes": 0.1
+    },
+    "output_probe": {
+      "streams": [
+        {
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "30/1",
+          "nb_read_frames": "180"
+        }
+      ],
+      "format": {
+        "duration": "6.000000"
+      }
+    },
+    "commercial_package_benchmark": false
+  },
+  "docker_arm64_saas_render": {
+    "job_id": "9ee49a54794144eba2de3cc2291d5d6d",
+    "state": "awaiting_approval",
+    "progress": 1.0,
+    "artifacts": 25,
+    "error": null,
+    "subscription_usage": {
+      "tenant": "smoke",
+      "credits": {
+        "premium_credits": {
+          "unexpired_balance": 0,
+          "reserved": 0,
+          "available": 0
+        },
+        "production_seconds": {
+          "unexpired_balance": 1194,
+          "reserved": 4,
+          "available": 1190
+        }
+      },
+      "generated_seconds": 6,
+      "completed_seconds": 0,
+      "generated_minutes": 0.1,
+      "completed_minutes": 0.0
+    },
+    "output_probe": {
+      "programs": [],
+      "streams": [
+        {
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "30/1",
+          "nb_read_frames": "180"
+        }
+      ],
+      "format": {
+        "duration": "6.000000"
+      }
+    },
+    "container_state": "exited"
+  },
+  "http_api_worker_regression": {
+    "scope": "Real local HTTP API with separate bounded Docker worker; no paid requests",
+    "api_container": "gilded-control-validation-7d55a704",
+    "state_volume": "gilded-control-validation-7d55a704-state",
+    "date": "2026-12-11",
+    "job_id": "15cfe2e9d61a49dfab2cf2c21fd54c31",
+    "worker_result": {
+      "jobs_processed": 1
+    },
+    "pre_review_state": "awaiting_approval",
+    "state": "completed",
+    "progress": 1.0,
+    "customer_artifact_count": 2,
+    "cost_report_available": true,
+    "signed_descriptor_verified": true,
+    "http_authentication_verified": true,
+    "container_state": "exited"
+  },
+  "dependency_audit": {
+    "command": ".security-venv/bin/python security_audit.py --inventory-python .venv/bin/python --output output/security/dependency_audit_after.json",
+    "before": {
+      "affected_packages": [
+        {
+          "name": "setuptools",
+          "version": "79.0.1",
+          "unique_advisory_ids": [
+            "GHSA-xmj3-9gf7-h52w",
+            "PYSEC-2026-3447"
+          ]
+        }
+      ]
+    },
+    "remediation": {
+      "package": "setuptools",
+      "installed_and_pinned_version": "84.2.1"
+    },
+    "after": {
+      "complete": false,
+      "wrapper_exit_code": 2,
+      "auditor_exit_code": 0,
+      "known_findings_in_audited_packages": 0,
+      "unverified": [
+        {
+          "name": "en-core-web-sm",
+          "reason": "Dependency not found on PyPI and could not be audited: en-core-web-sm (3.8.0)"
+        }
+      ]
+    },
+    "exclusions": [
+      "OS packages",
+      "model weights/provenance",
+      "dependencies installed only in other images/environments"
+    ]
+  },
+  "limitations": [
+    "Native and Docker tests use original six-second synthetic media, not a paid standard documentary package.",
+    "The first guarded render failed because modern FFmpeg stdin used fd; the allowlist was corrected and a regression test plus real renders passed.",
+    "Only the local sandbox billing adapter was tested; no processor account or live checkout exists.",
+    "One non-PyPI spaCy model cannot be checked by the advisory scanner. The scan intentionally remains incomplete.",
+    "SQLite/PID authority remains single-host. No remote worker fleet, paid infrastructure or public customer API was deployed."
+  ]
+}

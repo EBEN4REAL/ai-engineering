@@ -1,0 +1,6 @@
+# Optional HTTP adapter only; core control/worker tests do not require FastAPI.
+setuptools==84.2.1
+fastapi==0.167.0
+uvicorn==0.56.0
+httpx==0.29.0
+pydantic==2.14.4

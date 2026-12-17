@@ -1,0 +1,25 @@
+name: gilded-echo-local
+services:
+  worker:
+    build:
+      context: .
+      target: worker
+    image: gilded-echo:worker
+    user: "10001:10001"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    cpus: 4
+    mem_limit: 8g
+    pids_limit: 256
+    tmpfs:
+      - /tmp:size=1073741824,mode=1777
+    volumes:
+      - studio-state:/state
+    environment:
+      GILDED_ECHO_PROFILE: balanced
+      GILDED_ECHO_ENCODER: software
+      GILDED_ECHO_TTS_DEVICE: cpu
+    restart: "no"
+volumes:
+  studio-state:

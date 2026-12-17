@@ -1,0 +1,88 @@
+{
+  "label": "linux-arm64",
+  "scope": "Original six-second engineering fixture; not the third documentary or full commercial benchmark",
+  "job_id": "d16dd2a5bfb4495da0e505377866d3f6",
+  "state": "awaiting_approval",
+  "profile": "eco",
+  "stages": [
+    {
+      "name": "render",
+      "status": "completed",
+      "attempts": 1,
+      "usage": {
+        "seconds": 55.3,
+        "cpu_seconds": 138.2,
+        "peak_rss_mb": 1210,
+        "profile": "eco"
+      }
+    },
+    {
+      "name": "package",
+      "status": "completed",
+      "attempts": 1,
+      "usage": {
+        "seconds": 0.8,
+        "cpu_seconds": 1.1,
+        "peak_rss_mb": 58,
+        "profile": "eco"
+      }
+    }
+  ],
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "seconds": 6.0,
+    "audio_video_start_offset_ms": 0.0,
+    "decode_exit_code": 0
+  },
+  "reports": {
+    "production_manifest.json": {
+      "available": true,
+      "sha256": "2058e5d7381bb3652f0deb7dfefe68055981780cc631ac950e1f1b2dbe3eb765",
+      "status": "reports_complete"
+    },
+    "performance_report.json": {
+      "available": true,
+      "sha256": "e22cbe151e0a23fb2f1fc3b77b49bddf0d22a13dc2d3228c0e728e57ac7d378c",
+      "status": "observed_stage_history"
+    },
+    "cost_report.json": {
+      "available": true,
+      "sha256": "949d65428a308ab8e7c66355cead5e556dfbbe85c8c77d1745cd89309c9f6877",
+      "status": "ready"
+    },
+    "quality_report.json": {
+      "available": true,
+      "sha256": "33f8191f2b506f8c6c3f0e371fb601371ed17d736e6069155c76e67a7522d9fe",
+      "status": "NOT_EVALUATED"
+    },
+    "compliance_report.json": {
+      "available": true,
+      "sha256": "3bea1706dd6de87cd8ac8ef57613d499ee98919f8adc0271f7360a2a0219ff76",
+      "status": "BLOCKED"
+    },
+    "publishing_manifest.json": {
+      "available": true,
+      "sha256": "6f31f80f9d244b3773ec85af2d02c46a9b863de0585a07cbb50b18be23401275",
+      "status": null
+    }
+  },
+  "cost": {
+    "total_production_cost_usd": null,
+    "coverage_complete": false,
+    "estimated_cloud_execution_usd": null
+  },
+  "critical_controls": {
+    "delivery_blocked": true,
+    "publishing_package_blocked": true,
+    "completion_blocked": true,
+    "diagnostic_reports_accessible": true
+  },
+  "model_inference_exercised": false,
+  "historical_accuracy_validated": false,
+  "human_editorial_approval": false,
+  "paid_infrastructure_provisioned": false,
+  "published": false
+}

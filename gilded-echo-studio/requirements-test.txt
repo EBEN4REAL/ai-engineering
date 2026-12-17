@@ -1,0 +1,4 @@
+# Lean offline test dependencies; no Torch/CUDA/Kokoro model installation required.
+-r requirements-worker.txt
+-r requirements-api.txt
+pytest==9.2.0

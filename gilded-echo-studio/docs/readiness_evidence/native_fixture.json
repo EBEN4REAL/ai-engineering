@@ -1,0 +1,88 @@
+{
+  "label": "native-macos",
+  "scope": "Original six-second engineering fixture; not the third documentary or full commercial benchmark",
+  "job_id": "7f5333e75f4647548fea1b79724bf536",
+  "state": "awaiting_approval",
+  "profile": "eco",
+  "stages": [
+    {
+      "name": "render",
+      "status": "completed",
+      "attempts": 1,
+      "usage": {
+        "seconds": 47.0,
+        "cpu_seconds": 129.4,
+        "peak_rss_mb": 911,
+        "profile": "eco"
+      }
+    },
+    {
+      "name": "package",
+      "status": "completed",
+      "attempts": 1,
+      "usage": {
+        "seconds": 0.6,
+        "cpu_seconds": 0.9,
+        "peak_rss_mb": 47,
+        "profile": "eco"
+      }
+    }
+  ],
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "seconds": 6.0,
+    "audio_video_start_offset_ms": 0.0,
+    "decode_exit_code": 0
+  },
+  "reports": {
+    "production_manifest.json": {
+      "available": true,
+      "sha256": "04f401fecc8325daac7d159dffe2fc762c0937931be09f3ccd72821d14a195f1",
+      "status": "reports_complete"
+    },
+    "performance_report.json": {
+      "available": true,
+      "sha256": "fdb22feaad3ec5022dbc3040fc5636fbaf383d42a7af369ffb007062d297abc7",
+      "status": "observed_stage_history"
+    },
+    "cost_report.json": {
+      "available": true,
+      "sha256": "cdf26299ee51c6cbd007f64fd575d26e4e375d82c2eee4841e25b84054bb490a",
+      "status": "ready"
+    },
+    "quality_report.json": {
+      "available": true,
+      "sha256": "502795de90682554a23f246f3185e41c0bfb0b29d212cea901574203949506f9",
+      "status": "NOT_EVALUATED"
+    },
+    "compliance_report.json": {
+      "available": true,
+      "sha256": "a8c11b94f424bb269c0bde125c3e1ba23a5b1cc327e80d80fe2fbe957fd096b6",
+      "status": "BLOCKED"
+    },
+    "publishing_manifest.json": {
+      "available": true,
+      "sha256": "ba32b9144724def51295f3f287df05b1a044d91de79e74383c31cdf6123bea20",
+      "status": null
+    }
+  },
+  "cost": {
+    "total_production_cost_usd": null,
+    "coverage_complete": false,
+    "estimated_cloud_execution_usd": null
+  },
+  "critical_controls": {
+    "delivery_blocked": true,
+    "publishing_package_blocked": true,
+    "completion_blocked": true,
+    "diagnostic_reports_accessible": true
+  },
+  "model_inference_exercised": false,
+  "historical_accuracy_validated": false,
+  "human_editorial_approval": false,
+  "paid_infrastructure_provisioned": false,
+  "published": false
+}

@@ -1,0 +1,444 @@
+{
+  "schema_version": 1,
+  "assessment_date": "2026-12-11",
+  "timezone": "Africa/Lagos",
+  "collected_at": "2026-12-11T23:56:01.050715+01:00",
+  "classification": "Internal production ready",
+  "classification_scope": "Restricted trusted-operator local production with authorized inputs and human review; no full commercial documentary certification.",
+  "private_beta_ready": false,
+  "public_commercial_launch_ready": false,
+  "paid_cloud_fleet_validated": false,
+  "automated_tests": {
+    "command": ".venv/bin/python -m pytest -q",
+    "exit_code": 0,
+    "passed": 508,
+    "failed": 0,
+    "seconds": 29.45,
+    "log": "tests.log",
+    "baseline": {
+      "passed": 465,
+      "seconds": 23.63
+    },
+    "added_cases": 43,
+    "scope": "Offline tests; synthetic tariff/rights fixtures are not real invoices or legal grants."
+  },
+  "dependency_compatibility": {
+    "native": {
+      "exit_code": 0,
+      "log": "native-pip.log"
+    },
+    "core": {
+      "exit_code": 0,
+      "log": "core-pip.log"
+    },
+    "worker": {
+      "exit_code": 0,
+      "log": "worker-pip.log"
+    },
+    "api": {
+      "exit_code": 0,
+      "log": "api-pip.log"
+    }
+  },
+  "compilation": {
+    "command": ".venv/bin/python -m compileall -q preflight.py production_benchmark.py production costs compliance content studio.py tools/validate_readiness_fixture.py",
+    "exit_code": 0
+  },
+  "advisory_audit": {
+    "command": ".security-venv/bin/python security_audit.py --inventory-python .venv/bin/python --output docs/readiness_evidence/dependency_audit.json",
+    "exit_code": 2,
+    "auditor_exit_code": 0,
+    "complete": false,
+    "inventory_count": 113,
+    "dependencies_with_advisory_results": 112,
+    "returned_advisories": 0,
+    "skipped": [
+      {
+        "name": "en-core-web-sm",
+        "skip_reason": "Dependency not found on PyPI and could not be audited: en-core-web-sm (3.8.0)"
+      }
+    ],
+    "not_a_clean_security_certification": true,
+    "evidence": "dependency_audit.json"
+  },
+  "preflight": {
+    "native": {
+      "status": "ENVIRONMENT_CHECKED",
+      "failed_checks": [],
+      "can_start_production": false,
+      "evidence": "environment_preflight.json"
+    },
+    "docker": {
+      "status": "ENVIRONMENT_CHECKED",
+      "failed_checks": [],
+      "can_start_production": false,
+      "evidence": "docker_environment_preflight.json"
+    },
+    "expected_negative": {
+      "status": "correctly_refused",
+      "reason": "Default output under read-only /app; explicit writable /state root passes.",
+      "failed_checks": [
+        "output.capacity"
+      ],
+      "evidence": "docker_readonly_preflight.json"
+    }
+  },
+  "containers": {
+    "builds": [
+      {
+        "tags": [
+          "gilded-echo:core"
+        ],
+        "id": "sha256:537a9794cce7ea8698423026817b9cb769fc422ce2215725126bdb252cf12a24",
+        "os": "linux",
+        "architecture": "arm64",
+        "size_bytes": 273633983,
+        "created": "2026-12-11T22:54:15.238334972Z"
+      },
+      {
+        "tags": [
+          "gilded-echo:worker"
+        ],
+        "id": "sha256:53e4b658af6a7ac274fc3dddc6bf76a65bd2e66003e8dec948a69a5c58ffe9d3",
+        "os": "linux",
+        "architecture": "arm64",
+        "size_bytes": 607960338,
+        "created": "2026-12-11T22:54:15.844988833Z"
+      },
+      {
+        "tags": [
+          "gilded-echo:api"
+        ],
+        "id": "sha256:325f1f7b259e3ab24b87937ad48168c0c80aa31dc86e51d46c25cf25a3a4a4ea",
+        "os": "linux",
+        "architecture": "arm64",
+        "size_bytes": 75766043,
+        "created": "2026-12-11T22:54:15.010357805Z"
+      }
+    ],
+    "build_exit_codes": {
+      "core": 0,
+      "worker": 0,
+      "api": 0
+    },
+    "build_logs": [
+      "core-build.log",
+      "worker-build.log",
+      "api-build.log"
+    ],
+    "compose_checks": [
+      {
+        "command": "docker compose -f compose.yaml config --quiet",
+        "exit_code": 0
+      },
+      {
+        "command": "docker compose -f compose.yaml -f compose.api.yaml config --quiet",
+        "exit_code": 0
+      }
+    ],
+    "api_override_is_not_standalone": true,
+    "x86_64_executed": false,
+    "gpu_worker_executed": false,
+    "final_core_subprocess_regression_check": {
+      "exit_code": 0,
+      "evidence": "docker-execution.log"
+    },
+    "final_core_fixture_decode_and_access_verification": {
+      "exit_code": 0,
+      "evidence": "docker-validation.log"
+    },
+    "scope": "Original fixture renders occurred during review; final images were rebuilt after admission/executor fixes and rechecked for decode, access and subprocess execution."
+  },
+  "fixtures": {
+    "native": {
+      "evidence": "native_fixture.json",
+      "label": "native-macos",
+      "scope": "Original six-second engineering fixture; not the third documentary or full commercial benchmark",
+      "job_id": "7f5333e75f4647548fea1b79724bf536",
+      "state": "awaiting_approval",
+      "profile": "eco",
+      "stages": [
+        {
+          "name": "render",
+          "status": "completed",
+          "attempts": 1,
+          "usage": {
+            "seconds": 47.0,
+            "cpu_seconds": 129.4,
+            "peak_rss_mb": 911,
+            "profile": "eco"
+          }
+        },
+        {
+          "name": "package",
+          "status": "completed",
+          "attempts": 1,
+          "usage": {
+            "seconds": 0.6,
+            "cpu_seconds": 0.9,
+            "peak_rss_mb": 47,
+            "profile": "eco"
+          }
+        }
+      ],
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "seconds": 6.0,
+        "audio_video_start_offset_ms": 0.0,
+        "decode_exit_code": 0
+      },
+      "reports": {
+        "production_manifest.json": {
+          "available": true,
+          "sha256": "04f401fecc8325daac7d159dffe2fc762c0937931be09f3ccd72821d14a195f1",
+          "status": "reports_complete"
+        },
+        "performance_report.json": {
+          "available": true,
+          "sha256": "fdb22feaad3ec5022dbc3040fc5636fbaf383d42a7af369ffb007062d297abc7",
+          "status": "observed_stage_history"
+        },
+        "cost_report.json": {
+          "available": true,
+          "sha256": "cdf26299ee51c6cbd007f64fd575d26e4e375d82c2eee4841e25b84054bb490a",
+          "status": "ready"
+        },
+        "quality_report.json": {
+          "available": true,
+          "sha256": "502795de90682554a23f246f3185e41c0bfb0b29d212cea901574203949506f9",
+          "status": "NOT_EVALUATED"
+        },
+        "compliance_report.json": {
+          "available": true,
+          "sha256": "a8c11b94f424bb269c0bde125c3e1ba23a5b1cc327e80d80fe2fbe957fd096b6",
+          "status": "BLOCKED"
+        },
+        "publishing_manifest.json": {
+          "available": true,
+          "sha256": "ba32b9144724def51295f3f287df05b1a044d91de79e74383c31cdf6123bea20",
+          "status": null
+        }
+      },
+      "cost": {
+        "total_production_cost_usd": null,
+        "coverage_complete": false,
+        "estimated_cloud_execution_usd": null
+      },
+      "critical_controls": {
+        "delivery_blocked": true,
+        "publishing_package_blocked": true,
+        "completion_blocked": true,
+        "diagnostic_reports_accessible": true
+      },
+      "model_inference_exercised": false,
+      "historical_accuracy_validated": false,
+      "human_editorial_approval": false,
+      "paid_infrastructure_provisioned": false,
+      "published": false
+    },
+    "docker": {
+      "evidence": "docker_fixture.json",
+      "label": "linux-arm64",
+      "scope": "Original six-second engineering fixture; not the third documentary or full commercial benchmark",
+      "job_id": "d16dd2a5bfb4495da0e505377866d3f6",
+      "state": "awaiting_approval",
+      "profile": "eco",
+      "stages": [
+        {
+          "name": "render",
+          "status": "completed",
+          "attempts": 1,
+          "usage": {
+            "seconds": 55.3,
+            "cpu_seconds": 138.2,
+            "peak_rss_mb": 1210,
+            "profile": "eco"
+          }
+        },
+        {
+          "name": "package",
+          "status": "completed",
+          "attempts": 1,
+          "usage": {
+            "seconds": 0.8,
+            "cpu_seconds": 1.1,
+            "peak_rss_mb": 58,
+            "profile": "eco"
+          }
+        }
+      ],
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "seconds": 6.0,
+        "audio_video_start_offset_ms": 0.0,
+        "decode_exit_code": 0
+      },
+      "reports": {
+        "production_manifest.json": {
+          "available": true,
+          "sha256": "2058e5d7381bb3652f0deb7dfefe68055981780cc631ac950e1f1b2dbe3eb765",
+          "status": "reports_complete"
+        },
+        "performance_report.json": {
+          "available": true,
+          "sha256": "e22cbe151e0a23fb2f1fc3b77b49bddf0d22a13dc2d3228c0e728e57ac7d378c",
+          "status": "observed_stage_history"
+        },
+        "cost_report.json": {
+          "available": true,
+          "sha256": "949d65428a308ab8e7c66355cead5e556dfbbe85c8c77d1745cd89309c9f6877",
+          "status": "ready"
+        },
+        "quality_report.json": {
+          "available": true,
+          "sha256": "33f8191f2b506f8c6c3f0e371fb601371ed17d736e6069155c76e67a7522d9fe",
+          "status": "NOT_EVALUATED"
+        },
+        "compliance_report.json": {
+          "available": true,
+          "sha256": "3bea1706dd6de87cd8ac8ef57613d499ee98919f8adc0271f7360a2a0219ff76",
+          "status": "BLOCKED"
+        },
+        "publishing_manifest.json": {
+          "available": true,
+          "sha256": "6f31f80f9d244b3773ec85af2d02c46a9b863de0585a07cbb50b18be23401275",
+          "status": null
+        }
+      },
+      "cost": {
+        "total_production_cost_usd": null,
+        "coverage_complete": false,
+        "estimated_cloud_execution_usd": null
+      },
+      "critical_controls": {
+        "delivery_blocked": true,
+        "publishing_package_blocked": true,
+        "completion_blocked": true,
+        "diagnostic_reports_accessible": true
+      },
+      "model_inference_exercised": false,
+      "historical_accuracy_validated": false,
+      "human_editorial_approval": false,
+      "paid_infrastructure_provisioned": false,
+      "published": false
+    }
+  },
+  "fixed_findings": [
+    {
+      "finding": "Invalid configuration could mask an exhausted production-start allowance.",
+      "resolution": "Read-only budget evaluation and financial block/checkpoint on preflight refusal.",
+      "retained_failure": "preflight_regression_test_failure.log"
+    },
+    {
+      "finding": "Legacy visual cache entries without spec/local_path raised exceptions.",
+      "resolution": "Treat incomplete entries as cache misses; preserve available picks and stop on unresolved visuals."
+    },
+    {
+      "finding": "Controlled runner passed no launch observer; executor invoked it before cleanup protection.",
+      "resolution": "Optional observer inside protected execution; real subprocess tests verify completion and owned-child termination."
+    },
+    {
+      "finding": "Malformed nested configuration or timeline values could fail outside normal diagnostics.",
+      "resolution": "Structured critical configuration/timeline failure before model or encoding work."
+    },
+    {
+      "finding": "Fixture verifier incorrectly expected publishing-package retrieval through a failed rights gate.",
+      "resolution": "Verified diagnostic reports remain accessible and both media and publishing packages remain blocked; gate unchanged."
+    }
+  ],
+  "third_documentary": {
+    "status": "awaiting_user_configuration",
+    "topic_selected": false,
+    "started": false,
+    "configuration_supplied": false,
+    "explicit_budget_supplied": false,
+    "default_profile": "balanced",
+    "full_benchmark_completed": false,
+    "required_documentary_reports_fabricated": false,
+    "reason": "The user instructed use of their exact topic/configuration; none has been supplied for the third documentary."
+  },
+  "commercial_costs": {
+    "standard_package_below_1_usd_verified": false,
+    "contribution_margin_70_percent_verified": false,
+    "pricing_registry": "config/pricing.v1.json",
+    "pricing_registry_sha256": "9e197ad6efea0e07e4045a31816c868617d3a4b229475aeeeba689a4db992708",
+    "provider_rates_populated": false,
+    "cloud_worker_quote_verified": false,
+    "full_production_cost_usd": null,
+    "note": "Fixture local usage is measured. Unknown full costs are null; no service invoice or full-package cloud forecast is fabricated."
+  },
+  "performance_comparison": {
+    "new_identical_documentary_baseline_available": false,
+    "historical_renderer_evidence": "../performance_report.json",
+    "historical_fixture_seconds": 20.35,
+    "historical_legacy_wall_seconds": 69.8,
+    "historical_balanced_wall_seconds": 16.5,
+    "scope": "Existing renderer-only evidence, separate code/cache conditions; not a new full-film comparison or cloud cost result."
+  },
+  "security_and_licensing": {
+    "legal_clearance": false,
+    "model_voice_provider_asset_rights_unresolved": true,
+    "dependency_audit_incomplete": true,
+    "full_authentication_billing_and_deployed_tenant_boundaries_validated": false
+  },
+  "side_effects": {
+    "paid_cloud_resources_provisioned": false,
+    "content_published": false,
+    "new_historical_documentary_started": false,
+    "live_billing_activated": false
+  },
+  "files": {
+    "created": [
+      "preflight.py",
+      "production/preflight.py",
+      "production/reporting.py",
+      "production_benchmark.py",
+      "config/preflight.v1.json",
+      "tests/test_readiness.py",
+      "tools/validate_readiness_fixture.py",
+      "docs/COMMERCIAL_READINESS_REPORT.md",
+      "docs/PRIVATE_BETA_READINESS.md",
+      "docs/KNOWN_LIMITATIONS.md",
+      "docs/readiness_evidence/"
+    ],
+    "modified": [
+      "studio.py",
+      "costs/runtime.py",
+      "production/providers.py",
+      "production/worker.py",
+      "production/execution.py",
+      "content/packages.py",
+      "Dockerfile"
+    ],
+    "sha256": {
+      "preflight.py": "3f88438e3de33fbca49d8b82e9529ccf7a14d637d72fc4c84ae0fa7b3ef3ee05",
+      "production/preflight.py": "0a5a30b53e9a4b41be4babd5ca9babbdb9cba34712fe874810b5bfbb01050379",
+      "production/reporting.py": "83f5e1e714fb3393d2ceb788310bce43ef334c366a0e4ee27178ddc349743972",
+      "production_benchmark.py": "af6716e999c69c50b90ef418194a4028d452462c22af3c3ec3ca3075dd6c77cf",
+      "config/preflight.v1.json": "47f5106dd281ed6afbc9be6e75a777152bb4ee95ae975e6ad837753d865ecce8",
+      "tests/test_readiness.py": "20e33d5cdb947f95e5f22bbc97ba36c2e1ca5ae71c45df103fd67c7b1d6ad074",
+      "tools/validate_readiness_fixture.py": "f5b6b81415fdbbb49d5f3c300f077b5fbabee5a87f72b50f06a6410babd6f0bb",
+      "docs/COMMERCIAL_READINESS_REPORT.md": "dd49b95ca9e22c8d8a9ed215f163fda3f2736c5342e4546ecac1e8854f2a57da",
+      "docs/PRIVATE_BETA_READINESS.md": "7658e8606f76b9855b07c8d22b6594682a73614d954200c475fe27a2176e79e1",
+      "docs/KNOWN_LIMITATIONS.md": "73cbecbb371d16431f5ad66d7ed3cde50e0a8ac55de26a6c38142010eba84ca1",
+      "studio.py": "927acacc8240894bd54ce2ac935e5bfefa90907d66aa341319133e8c491021ad",
+      "costs/runtime.py": "9d3720617a9ee86db0dca15cd6e7a2c1874b70de7cdee5cae38b88ab6df78653",
+      "production/providers.py": "117d40ea41dc84339e46552a07b065d858c84625e875440dc3b09e410799d090",
+      "production/worker.py": "291b482f8efd938784a8163790cbe07bf1b8cf1be11325b757a6dda61b904299",
+      "production/execution.py": "560f17576c07abb01a78cff352e971ece78e0927e4cfb32e457cc9c71db638ed",
+      "content/packages.py": "284d714bbb0daeb121312b20aa05b3c6aca23d8584948f849ef69995ce61435f",
+      "Dockerfile": "7bbfdd8a5ae952a566c1a07ffb0ffc88cb74c1759a04856919270e67d897c256"
+    }
+  },
+  "reproduction": {
+    "native_fixture": ".venv/bin/python -m production.smoke --state output/readiness-native-20261211 --saas --package",
+    "fixture_verifier": ".venv/bin/python tools/validate_readiness_fixture.py --state output/readiness-native-20261211 --out docs/readiness_evidence/native_fixture.json --label native-macos",
+    "notice": "Use a new isolated state directory for a fresh smoke run. Fixture policy and noncash credits must never replace real commercial financial authority."
+  }
+}

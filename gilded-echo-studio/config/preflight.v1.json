@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "version": "readiness-2026-12-11",
+  "minimum_disk_gib": 1,
+  "disk_headroom_gib": 2,
+  "disk_gib_per_output_minute": 1.5,
+  "minimum_available_memory_gib": 1,
+  "render_memory_gib_per_job": 2,
+  "voice_memory_gib": 3,
+  "vision_memory_gib": 5,
+  "expected_words_per_second": 2.5,
+  "target_shorts": 5,
+  "notes": "Conservative admission assumptions, not measured requirements or production-time/cost predictions. Override using GILDED_ECHO_PREFLIGHT_POLICY after controlled measurements."
+}

@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-15",
+  "automated_tests": {
+    "command": ".venv/bin/python -m pytest -q",
+    "passed": 599,
+    "failed": 0,
+    "seconds": 34.02
+  },
+  "focused_finance_and_pace": {
+    "command": ".venv/bin/python -m pytest -q tests/test_finance.py tests/test_narration_pace.py",
+    "passed": 71,
+    "seconds": 4.24
+  },
+  "verified_behaviors": [
+    "Cached source voice WAVs and metadata remain unchanged during presentation retiming.",
+    "Real FFmpeg atempo test preserves a 440 Hz source pitch while meeting the requested duration.",
+    "Captions, intra-beat cuts, graphic synchronization and Shorts read presentation-scaled token times.",
+    "Duration admission uses decimal subtraction and microsecond floor bounds without increasing any quota.",
+    "Fractional production and daily duration reservations respect their original limits."
+  ],
+  "file_sha256": {
+    "studio.py": "0ee2e0d54b92499515ee1d7b8e1d06e54c0ba261f664db61ebfe984a30c29c2b",
+    "production/preflight.py": "e64c2e2c88ab1057f134c43a4c7694e756c34af820e8d30cd2f7de6422b16821",
+    "costs/ledger.py": "38e0d7c193f43f7d5b59618277d3d8616c0bf02884cb86455ea8981d98d4ed85",
+    "tests/test_narration_pace.py": "15ee2e5cf8b5aa424006a79ab8328bd6ffd398a33d87456bede2fb8b943ccc4f",
+    "tests/test_finance.py": "6a075c1fc0f21b38db85d3666e1f0a1b150c52b1c2ef1e6bbdcf404c4627a685"
+  },
+  "licensing_or_human_editorial_approval": false
+}

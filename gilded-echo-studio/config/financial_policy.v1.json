@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "production_budget_usd": "1.00",
+  "daily_budget_usd": "5.00",
+  "monthly_budget_usd": "20.00",
+  "max_execution_seconds": 7200,
+  "max_stage_seconds": 7200,
+  "max_retries": 3,
+  "max_concurrent_jobs": 1,
+  "global_max_concurrent_jobs": 1,
+  "premium_generation_enabled": false,
+  "operation_limits": {
+    "input_tokens": 200000,
+    "output_tokens": 30000,
+    "image_generation_requests": 0,
+    "video_generation_requests": 0,
+    "api_requests": 1500,
+    "vision_requests": 250,
+    "retries": 100,
+    "download_bytes": 2000000000,
+    "wall_seconds": 7200,
+    "production_starts": 1,
+    "llm_requests": 100
+  },
+  "daily_limits": {
+    "input_tokens": 500000,
+    "output_tokens": 100000,
+    "image_generation_requests": 0,
+    "video_generation_requests": 0,
+    "api_requests": 5000,
+    "vision_requests": 500,
+    "retries": 250,
+    "download_bytes": 5000000000,
+    "wall_seconds": 14400,
+    "production_starts": 2,
+    "llm_requests": 200
+  },
+  "monthly_limits": {
+    "input_tokens": 3000000,
+    "output_tokens": 500000,
+    "image_generation_requests": 0,
+    "video_generation_requests": 0,
+    "api_requests": 30000,
+    "vision_requests": 3000,
+    "retries": 1000,
+    "download_bytes": 20000000000,
+    "wall_seconds": 28800,
+    "production_starts": 4,
+    "llm_requests": 1000
+  },
+  "alert_fraction": 0.8
+}

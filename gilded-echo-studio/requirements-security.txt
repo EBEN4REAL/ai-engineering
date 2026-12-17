@@ -1,0 +1,3 @@
+# Optional development/release check. Not part of production worker images.
+pip-audit==2.10.1
+setuptools==84.2.1

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "version": "unpriced-2026-12-10.2",
+  "currency": "USD",
+  "effective_date": "2026-12-10",
+  "source": "Engineering registry template; fill from commercial agreements or dated provider quotes. No market prices assumed.",
+  "rates": [],
+  "cloud_worker": {
+    "provider": "unconfigured",
+    "usd_per_hour": null,
+    "effective_date": "2026-12-10",
+    "source": "No worker offer selected",
+    "billing_quantum_seconds": 1,
+    "minimum_billable_seconds": 0,
+    "billing_terms_verified": false
+  },
+  "fixed_monthly": [],
+  "commercial_licensing_verified": false
+}

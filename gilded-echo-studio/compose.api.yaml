@@ -1,0 +1,29 @@
+# Local-only optional API. Initialize a strong token in the shared state volume first.
+services:
+  api:
+    build:
+      context: .
+      target: api
+    image: gilded-echo:api
+    user: "10001:10001"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    cpus: 1
+    mem_limit: 512m
+    pids_limit: 128
+    ports: ["127.0.0.1:8080:8080"]
+    volumes: ["studio-state:/state"]
+    tmpfs: ["/tmp:size=67108864,mode=1777"]
+    environment:
+      GILDED_ECHO_API_TOKEN_FILE: /state/.secrets/api-token
+      GILDED_ECHO_DOWNLOAD_SIGNING_KEY_FILE: /state/.secrets/download-key
+      GILDED_ECHO_CONTROL_STATE: /state
+      GILDED_ECHO_FINANCE_DB: /state/finance/ledger.sqlite3
+      GILDED_ECHO_WORKER_NODE_ID: local-compose-realm
+    restart: "no"
+  worker:
+    pid: "service:api"
+    depends_on: [api]
+    environment:
+      GILDED_ECHO_WORKER_NODE_ID: local-compose-realm

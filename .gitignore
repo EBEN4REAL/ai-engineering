@@ -1,0 +1,25 @@
+# macOS metadata and workspace-local editor state
+.DS_Store
+.vscode/settings.json
+**/.vscode/settings.json
+.vscode/changelists.json
+
+# Python environments and generated caches
+.venv/
+venv/
+.security-venv/
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.py[cod]
+
+# Local secrets and runtime databases/logs
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite-*
+*.db
+*.log

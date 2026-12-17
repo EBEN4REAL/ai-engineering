@@ -1,0 +1,3 @@
+# Tests and tooling (not needed to produce videos)
+-r requirements.txt
+pytest==9.2.0

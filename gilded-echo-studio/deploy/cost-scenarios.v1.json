@@ -1,0 +1,13 @@
+{
+  "schema": "illustrative-sensitivity-only",
+  "version": "2026-12-10.1",
+  "currency": "USD",
+  "planning_only": true,
+  "source": "Synthetic engineering assumptions, NOT provider quotes or measured production costs. This file is not a valid financial pricing registry.",
+  "scenarios": [
+    {"name":"CPU sensitivity A","worker_hours_assumption":"1","usd_per_worker_hour_assumption":"0.10","retained_gb_assumption":"5","retention_days_assumption":7,"usd_per_gb_month_assumption":"0.02","egress_gb_assumption":"2","usd_per_egress_gb_assumption":"0.05","compute_estimate_usd":"0.10","storage_estimate_usd":"0.0233333333","egress_estimate_usd":"0.10","subtotal_estimate_usd":"0.2233333333"},
+    {"name":"CPU sensitivity B","worker_hours_assumption":"3","usd_per_worker_hour_assumption":"0.25","retained_gb_assumption":"10","retention_days_assumption":30,"usd_per_gb_month_assumption":"0.02","egress_gb_assumption":"3","usd_per_egress_gb_assumption":"0.08","compute_estimate_usd":"0.75","storage_estimate_usd":"0.20","egress_estimate_usd":"0.24","subtotal_estimate_usd":"1.19"}
+  ],
+  "exclusions": ["AI model/API usage, commercial licences and media fees", "Payment fees, taxes, support and allocated fixed infrastructure", "Provider minimum billing, cold starts, checkpoints and failed attempts unless included in the supplied worker-hour assumption", "Idle cloud resources; no resource was launched"],
+  "verified_cloud_package_cost_usd": null
+}

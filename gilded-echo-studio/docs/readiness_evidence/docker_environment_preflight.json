@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-11T22:50:07.602191+00:00",
+  "status": "ENVIRONMENT_CHECKED",
+  "can_start_production": false,
+  "environment_only": true,
+  "benchmark": false,
+  "script_sha256": null,
+  "profile": "balanced",
+  "export_quality": "professional",
+  "stages": [
+    "render",
+    "package"
+  ],
+  "resource_limits": {
+    "profile": "balanced",
+    "render_jobs": 1,
+    "frame_threads": 4,
+    "encoder_threads": 4,
+    "filter_threads": 4,
+    "chapter_jobs": 1,
+    "qa_workers": 4,
+    "hardware": true,
+    "nice": 0,
+    "min_free_memory_gb": 2.0,
+    "vision_keep_alive": "5m"
+  },
+  "estimated_media_seconds": null,
+  "resource_estimate_basis": "Policy assumptions and word count; existing timeline when available. Not a processing-time prediction.",
+  "production_budget_usd": "1.00",
+  "checks": [
+    {
+      "id": "python",
+      "status": "PASS",
+      "detail": "Python 3.10 or newer required.",
+      "measurements": {
+        "version": "3.11.18"
+      }
+    },
+    {
+      "id": "stages",
+      "status": "PASS",
+      "detail": "Requested stages must have implemented interfaces.",
+      "measurements": {
+        "requested": [
+          "render",
+          "package"
+        ]
+      }
+    },
+    {
+      "id": "documentary.selection",
+      "status": "WARN",
+      "detail": "No user-authorized documentary configuration provided. Environment checks cannot authorize production.",
+      "measurements": {}
+    },
+    {
+      "id": "dependency.PIL",
+      "status": "PASS",
+      "detail": "Required module is installed.",
+      "measurements": {}
+    },
+    {
+      "id": "dependency.numpy",
+      "status": "PASS",
+      "detail": "Required module is installed.",
+      "measurements": {}
+    },
+    {
+      "id": "dependency.pydantic",
+      "status": "PASS",
+      "detail": "Required module is installed.",
+      "measurements": {}
+    },
+    {
+      "id": "dependency.soundfile",
+      "status": "PASS",
+      "detail": "Required module is installed.",
+      "measurements": {}
+    },
+    {
+      "id": "ffmpeg.ffmpeg",
+      "status": "PASS",
+      "detail": "/usr/bin/ffmpeg",
+      "measurements": {}
+    },
+    {
+      "id": "ffmpeg.ffprobe",
+      "status": "PASS",
+      "detail": "/usr/bin/ffprobe",
+      "measurements": {}
+    },
+    {
+      "id": "ffmpeg.ffmpeg features",
+      "status": "PASS",
+      "detail": "25 filters and 2 encoders present",
+      "measurements": {}
+    },
+    {
+      "id": "encoder.probe",
+      "status": "PASS",
+      "detail": "Actual bounded encoder probe completed; hardware is not assumed faster or higher quality.",
+      "measurements": {
+        "final_encoder": "libx264",
+        "hardware": false,
+        "plan": "intermediate libx264:-preset medium -crf 17, final libx264:-preset medium -crf 18, software decode, final pass by chapters"
+      }
+    },
+    {
+      "id": "fonts",
+      "status": "PASS",
+      "detail": "13 fonts (replacements from /opt/gilded-fonts where present)",
+      "measurements": {}
+    },
+    {
+      "id": "memory.capacity",
+      "status": "PASS",
+      "detail": "Available memory checked against conservative stage requirements; models are not loaded.",
+      "measurements": {
+        "total_gib": 7.747650146484375,
+        "available_gib": 2.38,
+        "cpu_cores": 14,
+        "estimated_required_gib": 2
+      }
+    },
+    {
+      "id": "disk.capacity",
+      "status": "PASS",
+      "detail": "Free disk must cover the conservative scratch/output allowance.",
+      "measurements": {
+        "free_gib": 823.39,
+        "estimated_required_gib": 2.0
+      }
+    },
+    {
+      "id": "output.write",
+      "status": "PASS",
+      "detail": "Output ancestor is writable; no existing file was overwritten.",
+      "measurements": {}
+    },
+    {
+      "id": "budget.configuration",
+      "status": "PASS",
+      "detail": "Requested budget must be positive and within the configured production cap.",
+      "measurements": {
+        "requested_usd": "1.00",
+        "policy_cap_usd": "1.00"
+      }
+    },
+    {
+      "id": "pricing.cloud",
+      "status": "WARN",
+      "detail": "Cloud price projection is unavailable without a verified dated worker quote.",
+      "measurements": {
+        "estimate_for_policy_max_duration_usd": null,
+        "pricing_version": "unpriced-2026-12-10.2",
+        "pricing_sha256": "9e197ad6efea0e07e4045a31816c868617d3a4b229475aeeeba689a4db992708"
+      }
+    },
+    {
+      "id": "budget.administrative_controls",
+      "status": "PASS",
+      "detail": "Administrative suspension, kill and production-block controls checked.",
+      "measurements": {}
+    },
+    {
+      "id": "budget.production_starts",
+      "status": "PASS",
+      "detail": "New production starts must have a nonzero allowance.",
+      "measurements": {}
+    },
+    {
+      "id": "budget.daily",
+      "status": "PASS",
+      "detail": "Exposure includes concurrent pending and uncertain reservations; admission remains transactional.",
+      "measurements": {
+        "exposure_usd": "0",
+        "limit_usd": "5",
+        "exhausted_metrics": []
+      }
+    },
+    {
+      "id": "budget.monthly",
+      "status": "PASS",
+      "detail": "Exposure includes concurrent pending and uncertain reservations; admission remains transactional.",
+      "measurements": {
+        "exposure_usd": "0",
+        "limit_usd": "20",
+        "exhausted_metrics": []
+      }
+    },
+    {
+      "id": "budget.production",
+      "status": "PASS",
+      "detail": "Exposure includes concurrent pending and uncertain reservations; admission remains transactional.",
+      "measurements": {
+        "exposure_usd": "0",
+        "limit_usd": "1",
+        "exhausted_metrics": []
+      }
+    },
+    {
+      "id": "budget.reconciliation",
+      "status": "PASS",
+      "detail": "Unresolved in-flight/uncertain operations require reconciliation before resume.",
+      "measurements": {
+        "outstanding_operations": 0
+      }
+    }
+  ],
+  "failed_checks": [],
+  "notice": "Preflight is a point-in-time engineering check, not legal clearance, factual/editorial approval or a spending reservation. Atomic operation admission still applies."
+}

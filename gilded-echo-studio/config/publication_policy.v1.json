@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "version": "commercial-gates-2026-12-11",
+  "context": "commercial_saas",
+  "max_provider_review_age_days": 180,
+  "require_asset_review": true,
+  "require_research_review": true,
+  "require_runtime_rights_review": true,
+  "require_disclosure_review": true,
+  "block_unknown_representation": true,
+  "allow_raw_media_distribution": false
+}

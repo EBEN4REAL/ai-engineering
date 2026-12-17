@@ -1,0 +1,71 @@
+{
+  "scope": "isolated real production Short; no original deliverables changed",
+  "profile": "eco",
+  "stages": [
+    {
+      "step": "shorts",
+      "status": "ok",
+      "seconds": 36.1,
+      "cpu_seconds": 88.3,
+      "peak_rss_mb": 541,
+      "finished": "2026-12-10T19:52:53",
+      "machine": "Darwin arm64, 14 cores, 24 GB",
+      "profile": "eco"
+    },
+    {
+      "step": "shorts",
+      "status": "ok",
+      "seconds": 1.2,
+      "cpu_seconds": 0.9,
+      "peak_rss_mb": 44,
+      "finished": "2026-12-10T19:53:09",
+      "machine": "Darwin arm64, 14 cores, 24 GB",
+      "profile": "eco"
+    }
+  ],
+  "streams": {
+    "size_bytes": 29934502,
+    "format_duration": 46.0,
+    "bitrate_mbps": 5.21,
+    "video_codec": "hevc",
+    "profile": "Main",
+    "tag": "hvc1",
+    "pix_fmt": "yuv420p",
+    "width": 1080,
+    "height": 1920,
+    "frame_rate": "30/1",
+    "video_bitrate_mbps": 5.01,
+    "audio_codec": "aac",
+    "video_start": 0.0,
+    "audio_start": 0.0,
+    "video_duration": 46.0,
+    "audio_duration": 46.0,
+    "start_offset_ms": 0.0,
+    "end_offset_ms": 0.0
+  },
+  "decode": {
+    "exit_code": 0,
+    "errors": 0,
+    "first_errors": [],
+    "frames": 1380,
+    "seconds": 3.2
+  },
+  "encodes": {
+    "stages": {
+      "short": {
+        "encodes": 1,
+        "media_seconds": 46.0,
+        "encoders": [
+          "hevc_videotoolbox"
+        ]
+      }
+    },
+    "encoded_media_seconds": 46.0,
+    "encoded_per_output_second": 1.0,
+    "lossy_generations_in_deliverable": 3
+  },
+  "notes": [
+    "The second run reused the export and appended no encoding entry.",
+    "This validates format, duration, decoding and stream alignment; no VMAF comparison was run for this Short."
+  ]
+}

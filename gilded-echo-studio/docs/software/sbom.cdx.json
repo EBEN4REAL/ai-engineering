@@ -1,0 +1,3837 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:8cbf421e-f2ba-4ed4-bde1-ff6e67f57e66",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-11T06:39:33.891302+00:00",
+    "component": {
+      "type": "application",
+      "name": "Gilded Echo Studio"
+    },
+    "properties": [
+      {
+        "name": "gilded-echo:scope",
+        "value": "Initial installed Python component inventory; see software_inventory.json for exclusions"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/addict@2.4.0",
+      "name": "addict",
+      "version": "2.4.0",
+      "purl": "pkg:pypi/addict@2.4.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "66320967996f85fa211f1216a7bf5f921d13b41b0de5db97f389daddbc54eaf4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "UNKNOWN"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/annotated-doc@0.0.7",
+      "name": "annotated-doc",
+      "version": "0.0.7",
+      "purl": "pkg:pypi/annotated-doc@0.0.7",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "7b36072110a2525e9689d3acf2d2e88876cfe231a44512ceb584ca06267c0276"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/fastapi/annotated-doc"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/fastapi/annotated-doc/issues"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/fastapi/annotated-doc/release-notes.md"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/annotated-types@0.8.0",
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "purl": "pkg:pypi/annotated-types@0.8.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "614985b278f601b8ef863f82783b991cc3ada4b89f592eb71c7c48c5f2ef2298"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/annotated-types/annotated-types"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/annotated-types/annotated-types/releases"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/anyio@4.16.0",
+      "name": "anyio",
+      "version": "4.16.0",
+      "purl": "pkg:pypi/anyio@4.16.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "b184ac9cd097e2bb7f90d42799346cc91c276095d000d95d7f7ddd407d0c887e"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://anyio.readthedocs.io/en/latest/"
+        },
+        {
+          "type": "website",
+          "url": "https://anyio.readthedocs.io/en/stable/versionhistory.html"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/agronholm/anyio"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/agronholm/anyio/issues"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/attrs@26.1.0",
+      "name": "attrs",
+      "version": "26.1.0",
+      "purl": "pkg:pypi/attrs@26.1.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "4cd40e690f23bf37cbcad34efd6758e062df1df07c86833f7e3ce95bf1fa38cc"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/python-attrs/attrs"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/sponsors/hynek"
+        },
+        {
+          "type": "website",
+          "url": "https://tidelift.com/subscription/pkg/pypi-attrs"
+        },
+        {
+          "type": "website",
+          "url": "https://www.attrs.org/"
+        },
+        {
+          "type": "website",
+          "url": "https://www.attrs.org/en/stable/changelog.html"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/av@18.1.1",
+      "name": "av",
+      "version": "18.1.1",
+      "purl": "pkg:pypi/av@18.1.1",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "6ddd2084f812053f3b733465ff98a681df9f3ca99fed7ec01dfa183693899d47"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/PyAV-Org/PyAV"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/PyAV-Org/PyAV/issues"
+        },
+        {
+          "type": "website",
+          "url": "https://pyav.basswood.io"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/babel@2.19.0",
+      "name": "babel",
+      "version": "2.19.0",
+      "purl": "pkg:pypi/babel@2.19.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "b5d8437153fa57ba2af8ede4252955e84dea502346fcf853fb26f2fd367f7ea5"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://babel.pocoo.org/"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/python-babel/babel"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/blis@1.3.4",
+      "name": "blis",
+      "version": "1.3.4",
+      "purl": "pkg:pypi/blis@1.3.4",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "187861e81ffb8869e15d4e9b94e9059ddc7742941cec321cee89ffda60a2554b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/catalogue@2.0.10",
+      "name": "catalogue",
+      "version": "2.0.10",
+      "purl": "pkg:pypi/catalogue@2.0.10",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "570324cbd96a88587fd07f0cc7c29e0bc3c92b6d097d32e09775f8fcdd6576d2"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/certifi@2026.11.20",
+      "name": "certifi",
+      "version": "2026.11.20",
+      "purl": "pkg:pypi/certifi@2026.11.20",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "940f90089b8c6f2bbd0fa6e93a66634289853a5bc1453e9f9b88ae53859a2553"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MPL-2.0"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/certifi/python-certifi"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/cffi@2.1.1",
+      "name": "cffi",
+      "version": "2.1.1",
+      "purl": "pkg:pypi/cffi@2.1.1",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "558bafb9093a8e790175d9ecff9688382981d744877dad86fd6770db0f4dc918"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT-0"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://cffi.readthedocs.io/"
+        },
+        {
+          "type": "website",
+          "url": "https://cffi.readthedocs.io/en/latest/whatsnew.html"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/python-cffi/cffi"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/python-cffi/cffi/issues"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/python-cffi/cffi/releases"
+        },
+        {
+          "type": "website",
+          "url": "https://groups.google.com/forum/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/charset-normalizer@3.5.3",
+      "name": "charset-normalizer",
+      "version": "3.5.3",
+      "purl": "pkg:pypi/charset-normalizer@3.5.3",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "e2670ffc491022ebfae4daab957be0b54fdde29dabbdfea1e104c58d664f98e3"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://charset-normalizer.readthedocs.io/"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/jawah/charset_normalizer"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/jawah/charset_normalizer/blob/master/CHANGELOG.md"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/jawah/charset_normalizer/issues"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/click@8.5.1",
+      "name": "click",
+      "version": "8.5.1",
+      "purl": "pkg:pypi/click@8.5.1",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "63d23e734a4c63191d956c85a399291729141377c9af847dcd2b4b450e0b81cc"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://click.palletsprojects.com/"
+        },
+        {
+          "type": "website",
+          "url": "https://click.palletsprojects.com/page/changes/"
+        },
+        {
+          "type": "website",
+          "url": "https://discord.gg/pallets"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/pallets/click/"
+        },
+        {
+          "type": "website",
+          "url": "https://palletsprojects.com/donate"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/cloudpathlib@0.26.0",
+      "name": "cloudpathlib",
+      "version": "0.26.0",
+      "purl": "pkg:pypi/cloudpathlib@0.26.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "8d1d5c34dda3f5bf5de110807876fd44d35fbb26ba1a4ef6e49674b370f16745"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "NOASSERTION - inspect inventory licence evidence"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://cloudpathlib.drivendata.org/"
+        },
+        {
+          "type": "website",
+          "url": "https://cloudpathlib.drivendata.org/stable/changelog/"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/drivendataorg/cloudpathlib"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/drivendataorg/cloudpathlib/issues"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/cloudpickle@3.1.3",
+      "name": "cloudpickle",
+      "version": "3.1.3",
+      "purl": "pkg:pypi/cloudpickle@3.1.3",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "29419274b4938274ce7d4f3f8fc392aa7033a0be25bfbf185e846e797c5c8c9e"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/cloudpipe/cloudpickle"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/confection@1.3.4",
+      "name": "confection",
+      "version": "1.3.4",
+      "purl": "pkg:pypi/confection@1.3.4",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "4a853206fadeb73e03362d089034a12a8aacdc7b55b86724c9948aabe4ad8761"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/csvw@4.2.0",
+      "name": "csvw",
+      "version": "4.2.0",
+      "purl": "pkg:pypi/csvw@4.2.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "7ce387247f978fc86ac840f9654f75598d3dbff72b8b657ce7ce65b690dff0ae"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache 2.0"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/cldf/csvw/issues"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/ctranslate2@4.9.2",
+      "name": "ctranslate2",
+      "version": "4.9.2",
+      "purl": "pkg:pypi/ctranslate2@4.9.2",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "5fe260cab194b5b6db3617368abb9a7c5adaebe5adc46e0c3f8902deb5126c33"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://forum.opennmt.net"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/OpenNMT/CTranslate2"
+        },
+        {
+          "type": "website",
+          "url": "https://gitter.im/OpenNMT/CTranslate2"
+        },
+        {
+          "type": "website",
+          "url": "https://opennmt.net/CTranslate2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/curated-tokenizers@0.0.10",
+      "name": "curated-tokenizers",
+      "version": "0.0.10",
+      "purl": "pkg:pypi/curated-tokenizers@0.0.10",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "5e72cabdc78ad2f1f5c881cb62e26a90e7a765f3eca8926298a9b9310d818e01"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/curated-transformers@0.1.1",
+      "name": "curated-transformers",
+      "version": "0.1.1",
+      "purl": "pkg:pypi/curated-transformers@0.1.1",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "690f6936edca7cc1ebc4f3278146fd44949d3731eee81040c664275479a98cb7"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/cymem@2.0.16",
+      "name": "cymem",
+      "version": "2.0.16",
+      "purl": "pkg:pypi/cymem@2.0.16",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "7aacd04f6ff0f097b89689094b7f51ee531a28a0772ccb19e94fb308afe50f02"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/dlinfo@2.0.0",
+      "name": "dlinfo",
+      "version": "2.0.0",
+      "purl": "pkg:pypi/dlinfo@2.0.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "380c36fadd6b34f01daa6a4ab51379cd2563b47f9ffbf40f7c700bb0a68df138"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/docopt@0.6.2",
+      "name": "docopt",
+      "version": "0.6.2",
+      "purl": "pkg:pypi/docopt@0.6.2",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "d4c3ef35e6f87c733814ee02bcd50e34c431f4044195d4f997a79201f49c5176"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/en-core-web-sm@3.8.0",
+      "name": "en_core_web_sm",
+      "version": "3.8.0",
+      "purl": "pkg:pypi/en-core-web-sm@3.8.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "a19f30538c12b7fd15f390c55335990847e2f3f67eeb984a3257a40b2f9cb2ff"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/espeakng-loader@0.2.4",
+      "name": "espeakng-loader",
+      "version": "0.2.4",
+      "purl": "pkg:pypi/espeakng-loader@0.2.4",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "dd7a4afdebbe21be5cce77b22da72c779da3ba15e1b9a7dd2bd401d4e7f514ee"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "NOASSERTION - inspect inventory licence evidence"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/fastapi@0.167.0",
+      "name": "fastapi",
+      "version": "0.167.0",
+      "purl": "pkg:pypi/fastapi@0.167.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "edea4e2244187246bb523d9a9ec60a17c76a8cfa5ebc214fc9b3055cfdc7c96a"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://fastapi.tiangolo.com/"
+        },
+        {
+          "type": "website",
+          "url": "https://fastapi.tiangolo.com/release-notes/"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/fastapi/fastapi"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/fastapi/fastapi/issues"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/faster-whisper@1.2.1",
+      "name": "faster-whisper",
+      "version": "1.2.1",
+      "purl": "pkg:pypi/faster-whisper@1.2.1",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "b85622132a43897972924db98e024c0d40dcec19c577b1ee5640f1bc1b59aada"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/filelock@4.3.3",
+      "name": "filelock",
+      "version": "4.3.3",
+      "purl": "pkg:pypi/filelock@4.3.3",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "c71fbda13d5b811a01fdd58e3dedf82c73dc19df2197a88305ca95a4ca65f4b9"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/tox-dev/filelock"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/tox-dev/filelock/issues"
+        },
+        {
+          "type": "website",
+          "url": "https://py-filelock.readthedocs.io"
+        },
+        {
+          "type": "website",
+          "url": "https://py-filelock.readthedocs.io/en/latest/changelog.html"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/flatbuffers@25.12.19",
+      "name": "flatbuffers",
+      "version": "25.12.19",
+      "purl": "pkg:pypi/flatbuffers@25.12.19",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "9f38239f96faa21522a6aadab6912e1e560708bbe9c9f696a0679c9403fa089e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache 2.0"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/google/flatbuffers"
+        },
+        {
+          "type": "website",
+          "url": "https://google.github.io/flatbuffers/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/fsspec@2026.9.0",
+      "name": "fsspec",
+      "version": "2026.9.0",
+      "purl": "pkg:pypi/fsspec@2026.9.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "68f5a262767510638e9b1933b1493f2baadc9616fe1e696f62aedd59c8c0a37c"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://filesystem-spec.readthedocs.io/en/latest/"
+        },
+        {
+          "type": "website",
+          "url": "https://filesystem-spec.readthedocs.io/en/latest/changelog.html"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/fsspec/filesystem_spec"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/h11@0.16.0",
+      "name": "h11",
+      "version": "0.16.0",
+      "purl": "pkg:pypi/h11@0.16.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "28f326098ac09fcba79b8f180f96087c841fe2456215cb7b872a9c7d5cd19d64"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/hf-xet@1.8.0",
+      "name": "hf-xet",
+      "version": "1.8.0",
+      "purl": "pkg:pypi/hf-xet@1.8.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "04d03dbf3d08734ec5a7cc8cfd7d93c05dda453a9ed0b20d83683ecdd64942e7"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/huggingface/xet-core"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/huggingface/xet-core.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/huggingface/xet-core/issues"
+        },
+        {
+          "type": "website",
+          "url": "https://huggingface.co/docs/hub/xet/index"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/httpcore@1.0.9",
+      "name": "httpcore",
+      "version": "1.0.9",
+      "purl": "pkg:pypi/httpcore@1.0.9",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "fe2d4fda6199128978779e0cf27f3c045c531863fcdd987eacc74f3a18d41c21"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/encode/httpcore"
+        },
+        {
+          "type": "website",
+          "url": "https://www.encode.io/httpcore"
+        },
+        {
+          "type": "website",
+          "url": "https://www.encode.io/httpcore/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/httpcore2@2.18.1",
+      "name": "httpcore2",
+      "version": "2.18.1",
+      "purl": "pkg:pypi/httpcore2@2.18.1",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "a7c50e830e5af756d2667d840e6ed4af0b39a3db636d0b25f5bc5950f9be16c4"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/pydantic/httpx2"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/pydantic/httpx2/blob/main/src/httpcore2"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/pydantic/httpx2/blob/main/src/httpcore2/CHANGELOG.md"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/httpx@0.29.0",
+      "name": "httpx",
+      "version": "0.29.0",
+      "purl": "pkg:pypi/httpx@0.29.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "913e53018d89da3a9fd45ff4184940fc975902054997cc11768c2cb23f6da783"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/encode/httpx"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/encode/httpx/blob/master/CHANGELOG.md"
+        },
+        {
+          "type": "website",
+          "url": "https://www.python-httpx.org"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/httpx2@2.18.1",
+      "name": "httpx2",
+      "version": "2.18.1",
+      "purl": "pkg:pypi/httpx2@2.18.1",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "216df11f352e603521da35ddf5d1c46964d808cccb0230c187172656d1ad03c9"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/pydantic/httpx2"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/pydantic/httpx2/blob/main/src/httpx2/CHANGELOG.md"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/huggingface-hub@2.6.0",
+      "name": "huggingface_hub",
+      "version": "2.6.0",
+      "purl": "pkg:pypi/huggingface-hub@2.6.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "7938726dad3c405c5240b5da081498710481826c6d00bb02dc8957bb7ec27140"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/idna@3.21",
+      "name": "idna",
+      "version": "3.21",
+      "purl": "pkg:pypi/idna@3.21",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "d139d2b2726f277fe22152598eb8ff622e31d723a5afe021308d50e6cbb62647"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/kjd/idna"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/kjd/idna/blob/master/HISTORY.md"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/kjd/idna/issues"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/iniconfig@2.3.1",
+      "name": "iniconfig",
+      "version": "2.3.1",
+      "purl": "pkg:pypi/iniconfig@2.3.1",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "47c2c35d936f5c649d8074c6464719a42966a67b5cebad01e3e5784cf090cfb6"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/pytest-dev/iniconfig"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/isodate@0.7.2",
+      "name": "isodate",
+      "version": "0.7.2",
+      "purl": "pkg:pypi/isodate@0.7.2",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "90bc9d1eee7c3c97fd3a52001dece07c0f9b480cfc8fbbf767ca4ae0ab848529"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "NOASSERTION - inspect inventory licence evidence"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/gweis/isodate/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/jinja2@3.1.6",
+      "name": "Jinja2",
+      "version": "3.1.6",
+      "purl": "pkg:pypi/jinja2@3.1.6",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "68c5548fb67c4132a13898d9b31ec50c6bea2abdd915d921f214355c3a6499c8"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "NOASSERTION - inspect inventory licence evidence"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://discord.gg/pallets"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/pallets/jinja/"
+        },
+        {
+          "type": "website",
+          "url": "https://jinja.palletsprojects.com/"
+        },
+        {
+          "type": "website",
+          "url": "https://jinja.palletsprojects.com/changes/"
+        },
+        {
+          "type": "website",
+          "url": "https://palletsprojects.com/donate"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/joblib@1.6.0",
+      "name": "joblib",
+      "version": "1.6.0",
+      "purl": "pkg:pypi/joblib@1.6.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "c5fd6509906c5795fd6724d97bc1709d1f266b78aff92c0156d6cf5ad7c045e3"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/joblib/joblib"
+        },
+        {
+          "type": "website",
+          "url": "https://joblib.readthedocs.io"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/jsonschema@4.26.0",
+      "name": "jsonschema",
+      "version": "4.26.0",
+      "purl": "pkg:pypi/jsonschema@4.26.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "05b189866ca98a96da3934bf6b83687ced3ff85325273b77e16b705f6d8b26d2"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/python-jsonschema/jsonschema"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/python-jsonschema/jsonschema/blob/main/CHANGELOG.rst"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/python-jsonschema/jsonschema/issues/"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/sponsors/Julian"
+        },
+        {
+          "type": "website",
+          "url": "https://python-jsonschema.readthedocs.io/"
+        },
+        {
+          "type": "website",
+          "url": "https://tidelift.com/subscription/pkg/pypi-jsonschema"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/jsonschema-specifications@2025.9.1",
+      "name": "jsonschema-specifications",
+      "version": "2025.9.1",
+      "purl": "pkg:pypi/jsonschema-specifications@2025.9.1",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "35abd41757f32b4ea24756920ded47b70173d77cbc052a5a6d3ab583b2e8d89d"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/python-jsonschema/jsonschema-specifications"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/python-jsonschema/jsonschema-specifications/issues/"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/sponsors/Julian"
+        },
+        {
+          "type": "website",
+          "url": "https://jsonschema-specifications.readthedocs.io/"
+        },
+        {
+          "type": "website",
+          "url": "https://tidelift.com/subscription/pkg/pypi-jsonschema-specifications"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/kernels@0.19.1",
+      "name": "kernels",
+      "version": "0.19.1",
+      "purl": "pkg:pypi/kernels@0.19.1",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "d646b313d45e5eeb09b1d45bbc6223541ed08065586682c84511cb3a084526d2"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/kokoro@0.9.4",
+      "name": "kokoro",
+      "version": "0.9.4",
+      "purl": "pkg:pypi/kokoro@0.9.4",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "df4f6feeac0374af0e6fc7d3f1fb533614dd1dc0633ad1a47ca208e29c2ba391"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "NOASSERTION - inspect inventory licence evidence"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/hexgrad/kokoro"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/language-tags@1.3.2",
+      "name": "language-tags",
+      "version": "1.3.2",
+      "purl": "pkg:pypi/language-tags@1.3.2",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "1540f9e2633814c1865eac57c8421a1ddb34e4443cd191bc9898f0caf58170ec"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/OnroerendErfgoed/language-tags"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/OnroerendErfgoed/language-tags/blob/master/HISTORY.rst"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/OnroerendErfgoed/language-tags/issues"
+        },
+        {
+          "type": "website",
+          "url": "https://language-tags.readthedocs.io/en/latest/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/loguru@0.8.0",
+      "name": "loguru",
+      "version": "0.8.0",
+      "purl": "pkg:pypi/loguru@0.8.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "291a421c47480129448533a0216105ba72bb537e2fc4c90503352ca8f6dbb2ba"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "NOASSERTION - inspect inventory licence evidence"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Delgan/loguru"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/Delgan/loguru/blob/master/CHANGELOG.rst"
+        },
+        {
+          "type": "website",
+          "url": "https://loguru.readthedocs.io/en/stable/index.html"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/markdown-it-py@4.3.0",
+      "name": "markdown-it-py",
+      "version": "4.3.0",
+      "purl": "pkg:pypi/markdown-it-py@4.3.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "d681c81bdf30501ff38f4ada3902d04c447c0949058eea47011308e301e9ef3e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "NOASSERTION - inspect inventory licence evidence"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/executablebooks/markdown-it-py"
+        },
+        {
+          "type": "website",
+          "url": "https://markdown-it-py.readthedocs.io"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/markupsafe@3.0.4",
+      "name": "MarkupSafe",
+      "version": "3.0.4",
+      "purl": "pkg:pypi/markupsafe@3.0.4",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "66767d76388ece15d49d50dafb655891ef5d868715e7128e7f7d737a70b353c4"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://discord.gg/pallets"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/pallets/markupsafe/"
+        },
+        {
+          "type": "website",
+          "url": "https://markupsafe.palletsprojects.com/"
+        },
+        {
+          "type": "website",
+          "url": "https://markupsafe.palletsprojects.com/page/changes/"
+        },
+        {
+          "type": "website",
+          "url": "https://palletsprojects.com/donate"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/mdurl@0.1.2",
+      "name": "mdurl",
+      "version": "0.1.2",
+      "purl": "pkg:pypi/mdurl@0.1.2",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "b53b29d48f499367053fda3c81e7ce27d2558380ebbf83e66023b02eb7ddd25d"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "NOASSERTION - inspect inventory licence evidence"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/executablebooks/mdurl"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/misaki@0.9.4",
+      "name": "misaki",
+      "version": "0.9.4",
+      "purl": "pkg:pypi/misaki@0.9.4",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "90a060bb617b1ffa63b2220ca42200a56093e76c0899c1684684cede80086e39"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "NOASSERTION - inspect inventory licence evidence"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/mpmath@1.3.0",
+      "name": "mpmath",
+      "version": "1.3.0",
+      "purl": "pkg:pypi/mpmath@1.3.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "44b66ea444b9c0d19ae94815d356bf047ae6b680c19268b5c265687cd6a81406"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://mpmath.org/doc/current/"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/fredrik-johansson/mpmath"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/fredrik-johansson/mpmath/issues"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/murmurhash@1.0.16",
+      "name": "murmurhash",
+      "version": "1.0.16",
+      "purl": "pkg:pypi/murmurhash@1.0.16",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "35b9662b8e3a76693d5b373cb0c626c79f33e07401a7cacd25f06ab1673326a0"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/networkx@3.6.1",
+      "name": "networkx",
+      "version": "3.6.1",
+      "purl": "pkg:pypi/networkx@3.6.1",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "aca5d94a97d1f70f301d033addb635f6e66be8973a00aba4127637eed2ef316a"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/networkx/networkx"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/networkx/networkx/issues"
+        },
+        {
+          "type": "website",
+          "url": "https://networkx.org/"
+        },
+        {
+          "type": "website",
+          "url": "https://networkx.org/documentation/stable/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/num2words@0.5.14",
+      "name": "num2words",
+      "version": "0.5.14",
+      "purl": "pkg:pypi/num2words@0.5.14",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "7b5b9217db18274db0fdb75c1e7dee83c61be4f408be4d9d796a2253d55786df"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/numpy@2.4.6",
+      "name": "numpy",
+      "version": "2.4.6",
+      "purl": "pkg:pypi/numpy@2.4.6",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "b082c52ccbe3b880bae177c35171b52ed6c947f3ad71e3762f2723f60a411de0"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/numpy/numpy"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/numpy/numpy/issues"
+        },
+        {
+          "type": "website",
+          "url": "https://numpy.org"
+        },
+        {
+          "type": "website",
+          "url": "https://numpy.org/doc/"
+        },
+        {
+          "type": "website",
+          "url": "https://numpy.org/doc/stable/release"
+        },
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/numpy/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/ollama@0.6.5",
+      "name": "ollama",
+      "version": "0.6.5",
+      "purl": "pkg:pypi/ollama@0.6.5",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "e9372d51e5aa8cebb6ade8d5d7741ef53ea391ef75de5cbb8a0390959ae98b42"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/ollama/ollama-python"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/ollama/ollama-python/issues"
+        },
+        {
+          "type": "website",
+          "url": "https://ollama.com"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/onnxruntime@1.32.0",
+      "name": "onnxruntime",
+      "version": "1.32.0",
+      "purl": "pkg:pypi/onnxruntime@1.32.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "91d44cf95f14be08c76b2a4b1014e10f7776a2a2f0fd0c6e6c12a2c77b13cb25"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT License"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/opentelemetry-api@1.46.1",
+      "name": "opentelemetry-api",
+      "version": "1.46.1",
+      "purl": "pkg:pypi/opentelemetry-api@1.46.1",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "265253ff457e475c90a949d147bf56ae10d17f96352562c7cfac9bb6a2784bf9"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/open-telemetry/opentelemetry-python"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/open-telemetry/opentelemetry-python/tree/main/opentelemetry-api"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/packaging@26.4",
+      "name": "packaging",
+      "version": "26.4",
+      "purl": "pkg:pypi/packaging@26.4",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "f2fe7a3440ed0e67f703ec9cf0275c9f9b27be0eae3844258606caa7b0c56d62"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Apache-2.0 OR BSD-2-Clause"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/pypa/packaging"
+        },
+        {
+          "type": "website",
+          "url": "https://packaging.pypa.io/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/phonemizer-fork@3.3.2",
+      "name": "phonemizer-fork",
+      "version": "3.3.2",
+      "purl": "pkg:pypi/phonemizer-fork@3.3.2",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "8b85e61f526e6abc4cfe2f9dbf56dfc6a436a16941163186f686f632b43ea64d"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "NOASSERTION - inspect inventory licence evidence"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://bootphon.github.io/phonemizer/"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/bootphon/phonemizer"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/bootphon/phonemizer/blob/master/docs/source/changelog.rst"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pillow@13.0.0",
+      "name": "pillow",
+      "version": "13.0.0",
+      "purl": "pkg:pypi/pillow@13.0.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "dba7fdfe24e302f46bae562f55d66cc367c0618abae9894a1ebec93dc8f0e511"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT-CMU"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://fosstodon.org/@pillow"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/python-pillow/Pillow"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/python-pillow/Pillow/releases"
+        },
+        {
+          "type": "website",
+          "url": "https://pillow.readthedocs.io"
+        },
+        {
+          "type": "website",
+          "url": "https://pillow.readthedocs.io/en/stable/handbook/security.html"
+        },
+        {
+          "type": "website",
+          "url": "https://pillow.readthedocs.io/en/stable/releasenotes/index.html"
+        },
+        {
+          "type": "website",
+          "url": "https://python-pillow.org"
+        },
+        {
+          "type": "website",
+          "url": "https://tidelift.com/lifter/search/pypi/pillow"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pip@26.3",
+      "name": "pip",
+      "version": "26.3",
+      "purl": "pkg:pypi/pip@26.3",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "ad63a8564cd158c8de9e6a912e92776b4abc56cfa2d8286ef4c35bfb9cb9e439"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/pypa/pip"
+        },
+        {
+          "type": "website",
+          "url": "https://pip.pypa.io"
+        },
+        {
+          "type": "website",
+          "url": "https://pip.pypa.io/"
+        },
+        {
+          "type": "website",
+          "url": "https://pip.pypa.io/en/stable/news/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pluggy@1.7.0",
+      "name": "pluggy",
+      "version": "1.7.0",
+      "purl": "pkg:pypi/pluggy@1.7.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "20ac8237e37f1d6e7e75500cd663015177ba80c1a1a595ff6bae18a539ff8a2c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/pytest-dev/pluggy"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/pytest-dev/pluggy/issues"
+        },
+        {
+          "type": "website",
+          "url": "https://pluggy.readthedocs.io/"
+        },
+        {
+          "type": "website",
+          "url": "https://pluggy.readthedocs.io/en/latest/changelog.html"
+        },
+        {
+          "type": "website",
+          "url": "https://tidelift.com/subscription/pkg/pypi-pluggy"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/preshed@3.0.16",
+      "name": "preshed",
+      "version": "3.0.16",
+      "purl": "pkg:pypi/preshed@3.0.16",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "8e3e3806ffe153ca2c0ba94c0ee29b4129fd67c9038176c2dbedce8f7d13d658"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/protobuf@7.36.2",
+      "name": "protobuf",
+      "version": "7.36.2",
+      "purl": "pkg:pypi/protobuf@7.36.2",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "445916389cc3a87d5f815d763192372a17a221339d474cb661523157bf07d61c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "3-Clause BSD License"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pycparser@3.12",
+      "name": "pycparser",
+      "version": "3.12",
+      "purl": "pkg:pypi/pycparser@3.12",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "ad8db5fe2b0e0a3b0e8419fe5041b80be92470a40b06bd9c1462a0a8bb637c92"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/eliben/pycparser"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pydantic@2.14.4",
+      "name": "pydantic",
+      "version": "2.14.4",
+      "purl": "pkg:pypi/pydantic@2.14.4",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "8f5e54d1880bfcdd9a002ae23f584484f73347b8e67b9c0697fd2a450dc2baae"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/pydantic/pydantic"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/sponsors/samuelcolvin"
+        },
+        {
+          "type": "website",
+          "url": "https://pydantic.dev/docs/validation/latest/get-started/"
+        },
+        {
+          "type": "website",
+          "url": "https://pydantic.dev/docs/validation/latest/get-started/changelog/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pydantic-core@2.50.5",
+      "name": "pydantic_core",
+      "version": "2.50.5",
+      "purl": "pkg:pypi/pydantic-core@2.50.5",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "e2974df53f117ed0aa9af6b0ca3de6ee75ec50e774cf8a7499c8f80eaca07b75"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/pydantic"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/pydantic/pydantic/tree/main/pydantic-core"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/sponsors/samuelcolvin"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pygments@2.21.0",
+      "name": "Pygments",
+      "version": "2.21.0",
+      "purl": "pkg:pypi/pygments@2.21.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "1dde075570136774c706bf0009183a793fe0ee262e4a5590cc6eff8453eedd43"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-2-Clause"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/pygments/pygments"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/pygments/pygments/blob/master/CHANGES"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/pygments/pygments/issues"
+        },
+        {
+          "type": "website",
+          "url": "https://pygments.org"
+        },
+        {
+          "type": "website",
+          "url": "https://pygments.org/docs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pyparsing@3.3.3",
+      "name": "pyparsing",
+      "version": "3.3.3",
+      "purl": "pkg:pypi/pyparsing@3.3.3",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "f2ca34052d720622d300023472ef8ae94fe5b57d69acbb28a8667f6dd0e13497"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/pyparsing/pyparsing.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/pyparsing/pyparsing/"
+        },
+        {
+          "type": "website",
+          "url": "https://pyparsing-docs.readthedocs.io/en/latest/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pytest@9.2.0",
+      "name": "pytest",
+      "version": "9.2.0",
+      "purl": "pkg:pypi/pytest@9.2.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "006823d1759e40b4546ff4296945eda3f0692e799f724bb235edd0512d42eead"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://docs.pytest.org/en/latest/"
+        },
+        {
+          "type": "website",
+          "url": "https://docs.pytest.org/en/stable/changelog.html"
+        },
+        {
+          "type": "website",
+          "url": "https://docs.pytest.org/en/stable/contact.html"
+        },
+        {
+          "type": "website",
+          "url": "https://docs.pytest.org/en/stable/sponsor.html"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/pytest-dev/pytest"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/pytest-dev/pytest/issues"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/python-dateutil@4.0.0",
+      "name": "python-dateutil",
+      "version": "4.0.0",
+      "purl": "pkg:pypi/python-dateutil@4.0.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "39adffb0c736bb6b6839f89fd158bb9b9ad54a3a795e0ea2ea53e79e1f821907"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://dateutil.readthedocs.io/en/stable/"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/dateutil/dateutil"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pyyaml@6.0.4",
+      "name": "PyYAML",
+      "version": "6.0.4",
+      "purl": "pkg:pypi/pyyaml@6.0.4",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "ad52ca347a4edcd0d4e10b51cd2e6e7107842313fa10c9206a70ce44ed65a760"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://lists.sourceforge.net/lists/listinfo/yaml-core"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/yaml/pyyaml"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/yaml/pyyaml/actions"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/yaml/pyyaml/issues"
+        },
+        {
+          "type": "website",
+          "url": "https://pyyaml.org/wiki/PyYAMLDocumentation"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/rdflib@7.6.0",
+      "name": "rdflib",
+      "version": "7.6.0",
+      "purl": "pkg:pypi/rdflib@7.6.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "29c569443738a45bfd85dd37865a038d7e19e5cb282dd3bd5f80f149d8d1f552"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/RDFLib/rdflib"
+        },
+        {
+          "type": "website",
+          "url": "https://rdflib.readthedocs.org/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/referencing@0.37.0",
+      "name": "referencing",
+      "version": "0.37.0",
+      "purl": "pkg:pypi/referencing@0.37.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "c93b00e6ab1524fd60848376604c189a114374776475c25a31d57be47b29de6a"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/python-jsonschema/referencing"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/python-jsonschema/referencing/issues/"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/sponsors/Julian"
+        },
+        {
+          "type": "website",
+          "url": "https://referencing.readthedocs.io/"
+        },
+        {
+          "type": "website",
+          "url": "https://referencing.readthedocs.io/en/stable/changes/"
+        },
+        {
+          "type": "website",
+          "url": "https://tidelift.com/subscription/pkg/pypi-referencing"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/regex@2026.12.6",
+      "name": "regex",
+      "version": "2026.12.6",
+      "purl": "pkg:pypi/regex@2026.12.6",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "08c628c09775746cc0b2d4f4f98ccf37085d0649a5030ae94b38371494fa527b"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Apache-2.0 AND CNRI-Python"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/mrabarnett/mrab-regex"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/requests@2.34.2",
+      "name": "requests",
+      "version": "2.34.2",
+      "purl": "pkg:pypi/requests@2.34.2",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "8c384ba3e979480faae2859d3c5e6c1276dd2c3616e322e124d52c8cfc556f27"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/psf/requests"
+        },
+        {
+          "type": "website",
+          "url": "https://requests.readthedocs.io"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/rfc3986@1.5.0",
+      "name": "rfc3986",
+      "version": "1.5.0",
+      "purl": "pkg:pypi/rfc3986@1.5.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "aa4b8207f89f832a6d84d4baf8cf8838a962f85dd83d1f31cce3973c712ed96a"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache 2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/rich@15.0.0",
+      "name": "rich",
+      "version": "15.0.0",
+      "purl": "pkg:pypi/rich@15.0.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "fad34fc603fac4481bf81f8dd629492fc302c0ec31909c86644751512afb2e3b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Textualize/rich"
+        },
+        {
+          "type": "website",
+          "url": "https://rich.readthedocs.io/en/latest/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/rpds-py@2026.9.1",
+      "name": "rpds-py",
+      "version": "2026.9.1",
+      "purl": "pkg:pypi/rpds-py@2026.9.1",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "5d72dca2e387c8d2b4180b68ee87c15b64751e059100a6db58891ec9995445c3"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/crate-py/rpds"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/crate-py/rpds/issues/"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/orium/rpds"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/sponsors/Julian"
+        },
+        {
+          "type": "website",
+          "url": "https://rpds.readthedocs.io/"
+        },
+        {
+          "type": "website",
+          "url": "https://tidelift.com/subscription/pkg/pypi-rpds-py"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/safetensors@0.8.0",
+      "name": "safetensors",
+      "version": "0.8.0",
+      "purl": "pkg:pypi/safetensors@0.8.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "645be7b8d55e91534f991d144dc9e279581ea8dbea1a8c5b0be14e529d01e345"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "NOASSERTION - inspect inventory licence evidence"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/huggingface/safetensors"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/segments@2.4.0",
+      "name": "segments",
+      "version": "2.4.0",
+      "purl": "pkg:pypi/segments@2.4.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "1d337da7a0f8ca58956e4e8e482b4b531bb4237b81486d012e0684b125c1060d"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache 2.0"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/cldf/segments/issues"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/setuptools@84.2.1",
+      "name": "setuptools",
+      "version": "84.2.1",
+      "purl": "pkg:pypi/setuptools@84.2.1",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "24939b84ead30ff4581918c8d5a95aafd377f6a8afc61f30ea18358a8786bfa4"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/pypa/setuptools"
+        },
+        {
+          "type": "website",
+          "url": "https://setuptools.pypa.io/"
+        },
+        {
+          "type": "website",
+          "url": "https://setuptools.pypa.io/en/stable/history.html"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/shellingham@1.5.4",
+      "name": "shellingham",
+      "version": "1.5.4",
+      "purl": "pkg:pypi/shellingham@1.5.4",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "183d80220a37493262795739dd357cc5bb3f49bd390cc9198d5180e5451a07fa"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "ISC License"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/smart-open@10.0.3",
+      "name": "smart_open",
+      "version": "10.0.3",
+      "purl": "pkg:pypi/smart-open@10.0.3",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "f54a88aae4466cf6817ef4189df17bcba77d23cf2bcc146fea482fe5d52cfe12"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/piskvorky/smart_open"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/soundfile@0.14.0",
+      "name": "soundfile",
+      "version": "0.14.0",
+      "purl": "pkg:pypi/soundfile@0.14.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "266fbe4cb310c5222edd5216564149585c55395db7b29630f2e4b0ff8ac9cd47"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD 3-Clause License"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/spacy@3.8.18",
+      "name": "spacy",
+      "version": "3.8.18",
+      "purl": "pkg:pypi/spacy@3.8.18",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "417921cbe4bf7bbcda1c455c862ca08956dd56a492c54ba07c948a00ce45a4ef"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/explosion/spaCy"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/explosion/spaCy/releases"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/spacy-curated-transformers@0.3.1",
+      "name": "spacy-curated-transformers",
+      "version": "0.3.1",
+      "purl": "pkg:pypi/spacy-curated-transformers@0.3.1",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "62cebcfcb8500c73423d73c4cfd066cb499a4f33fdd612cee32c0a6b7c4bf159"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/spacy-legacy@3.0.12",
+      "name": "spacy-legacy",
+      "version": "3.0.12",
+      "purl": "pkg:pypi/spacy-legacy@3.0.12",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "d7d8fd88b4c1a701001877c575575049a22449481344d7e798b2637a2555dfd2"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/spacy-loggers@1.0.5",
+      "name": "spacy-loggers",
+      "version": "1.0.5",
+      "purl": "pkg:pypi/spacy-loggers@1.0.5",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "18a091c9186a04bc9032859fd2ad3f853101ebe5aabff066391f0e584e692b73"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/srsly@2.5.6",
+      "name": "srsly",
+      "version": "2.5.6",
+      "purl": "pkg:pypi/srsly@2.5.6",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "efb017a79111ae8fbf3c3f3df7cc9c7687c7aa1d06413258b3d7a3af4ebbb597"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/starlette@1.10.0",
+      "name": "starlette",
+      "version": "1.10.0",
+      "purl": "pkg:pypi/starlette@1.10.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "82f72dde2c5c3c55d45d9461adce5e30973481f7f3e10b59e497bbc5b8abf598"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Kludex/starlette"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/sponsors/Kludex"
+        },
+        {
+          "type": "website",
+          "url": "https://starlette.dev/"
+        },
+        {
+          "type": "website",
+          "url": "https://starlette.dev/release-notes/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/sympy@1.14.0",
+      "name": "sympy",
+      "version": "1.14.0",
+      "purl": "pkg:pypi/sympy@1.14.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "b756c2fbfd5be05ac5bdb0ebca61f55618f30f633ed92d88a5687429313a7595"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/sympy/sympy"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/termcolor@3.4.0",
+      "name": "termcolor",
+      "version": "3.4.0",
+      "purl": "pkg:pypi/termcolor@3.4.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "c13bd0c4cd1fe14478bf159c5133abf925a4f5afabfd859f67e2f9b0c621d8f6"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/sponsors/hugovk"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/termcolor/termcolor"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/termcolor/termcolor/issues"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/termcolor/termcolor/releases"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/thinc@8.3.14",
+      "name": "thinc",
+      "version": "8.3.14",
+      "purl": "pkg:pypi/thinc@8.3.14",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "49b1c52e2b46ebb301986a39b7e3ec37ad6cc2b83dff64307f616e14d8840eb0"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/tokenizers@0.23.3",
+      "name": "tokenizers",
+      "version": "0.23.3",
+      "purl": "pkg:pypi/tokenizers@0.23.3",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "87032ea29ec14be956ce0f15d164a8f436d6f1adbe19b261d6c179d9184f5cba"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "NOASSERTION - inspect inventory licence evidence"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/huggingface/tokenizers"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/tomlkit@0.15.3",
+      "name": "tomlkit",
+      "version": "0.15.3",
+      "purl": "pkg:pypi/tomlkit@0.15.3",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "e140cb7ec3b37111d8bcf4628b75e6eaa12b6a414f5ecda2c142d29945a35567"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/python-poetry/tomlkit"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/python-poetry/tomlkit/blob/master/CHANGELOG.md"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/torch@2.15.0",
+      "name": "torch",
+      "version": "2.15.0",
+      "purl": "pkg:pypi/torch@2.15.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "d62a4b24197d91c72e2ced62213f5dd9356f008e8c454f969c70ac11cb82417e"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Apache-2.0 AND Apache-2.0 WITH LLVM-exception AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND ISC AND MIT AND Zlib"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://discuss.pytorch.org"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/pytorch/pytorch"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/pytorch/pytorch/issues"
+        },
+        {
+          "type": "website",
+          "url": "https://pytorch.org"
+        },
+        {
+          "type": "website",
+          "url": "https://pytorch.org/docs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/tqdm@4.70.1",
+      "name": "tqdm",
+      "version": "4.70.1",
+      "purl": "pkg:pypi/tqdm@4.70.1",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "a5da70b966afea3a759716041bad7187f2ece02c22348cf9e7c0a512bbf15f57"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MPL-2.0 AND MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/tqdm/tqdm"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/tqdm/tqdm/wiki"
+        },
+        {
+          "type": "website",
+          "url": "https://tqdm.github.io"
+        },
+        {
+          "type": "website",
+          "url": "https://tqdm.github.io/releases"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/transformers@5.27.0",
+      "name": "transformers",
+      "version": "5.27.0",
+      "purl": "pkg:pypi/transformers@5.27.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "2e30480309d66d55ba1bd703d183094ba4b0876aea6cd0d3aff129f041d3c5a8"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache 2.0 License"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/truststore@0.10.5",
+      "name": "truststore",
+      "version": "0.10.5",
+      "purl": "pkg:pypi/truststore@0.10.5",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "1fd496f290853214e630d96f7163d2dd916f84ebe634b58aa827d6853e8f8610"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/sethmlarson/truststore"
+        },
+        {
+          "type": "website",
+          "url": "https://truststore.readthedocs.io"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/typer@0.29.3",
+      "name": "typer",
+      "version": "0.29.3",
+      "purl": "pkg:pypi/typer@0.29.3",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "bb68a603af045fc494ee1855f2ff8bddadcfe5ee950ecc80695400b8adf74201"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/fastapi/typer"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/fastapi/typer/issues"
+        },
+        {
+          "type": "website",
+          "url": "https://typer.tiangolo.com"
+        },
+        {
+          "type": "website",
+          "url": "https://typer.tiangolo.com/release-notes/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/typing-inspection@0.4.5",
+      "name": "typing-inspection",
+      "version": "0.4.5",
+      "purl": "pkg:pypi/typing-inspection@0.4.5",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "7306933907768b0098784e56dfd678242f52383ff3e35c10a4c150539393d6ec"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/pydantic/typing-inspection"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/pydantic/typing-inspection/blob/main/HISTORY.md"
+        },
+        {
+          "type": "website",
+          "url": "https://pydantic.github.io/typing-inspection/dev/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/typing-extensions@4.16.0",
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "purl": "pkg:pypi/typing-extensions@4.16.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "b05084ca1d50879865178d9fff9fabeab61bdfb1f361bfbde95421ffc8f9be46"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "PSF-2.0"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/python/typing/discussions"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/python/typing_extensions"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/python/typing_extensions/blob/main/CHANGELOG.md"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/python/typing_extensions/issues"
+        },
+        {
+          "type": "website",
+          "url": "https://typing-extensions.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/tzdata@2026.6",
+      "name": "tzdata",
+      "version": "2026.6",
+      "purl": "pkg:pypi/tzdata@2026.6",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "8173da8700dd125e60c9caf7663d02ee3318851ee60d387b2b080f23a74a86a8"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/python/tzdata"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/python/tzdata/issues"
+        },
+        {
+          "type": "website",
+          "url": "https://tzdata.python.org"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/uritemplate@4.2.0",
+      "name": "uritemplate",
+      "version": "4.2.0",
+      "purl": "pkg:pypi/uritemplate@4.2.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "352afd43b6f1ab8f94ca31af2a1ad4f0d1a94dbd712c1b6d9e44e35d4bb3a962"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD 3-Clause OR Apache-2.0"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/python-hyper/uritemplate"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/urllib3@2.8.0",
+      "name": "urllib3",
+      "version": "2.8.0",
+      "purl": "pkg:pypi/urllib3@2.8.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "10898c620e8007c030e07fa5622b68358a43010025dfbd78a1cb797699de2bb4"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/urllib3/urllib3"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/urllib3/urllib3/blob/main/CHANGES.rst"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/urllib3/urllib3/issues"
+        },
+        {
+          "type": "website",
+          "url": "https://urllib3.readthedocs.io"
+        },
+        {
+          "type": "website",
+          "url": "https://urllib3.readthedocs.io/en/latest/security.html"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/uvicorn@0.56.0",
+      "name": "uvicorn",
+      "version": "0.56.0",
+      "purl": "pkg:pypi/uvicorn@0.56.0",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "ae3c80a0eb7578b5687ccc8557230bb30c8977ec4c23499e2af952a06cb106dd"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Kludex/uvicorn"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/Kludex/uvicorn/releases"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/sponsors/Kludex"
+        },
+        {
+          "type": "website",
+          "url": "https://uvicorn.dev/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/wasabi@1.1.3",
+      "name": "wasabi",
+      "version": "1.1.3",
+      "purl": "pkg:pypi/wasabi@1.1.3",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "428dba3283ea8a4059eff38495ac22d58f9c29b7c9ff12df3e796c209a96d069"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/weasel@1.0.1",
+      "name": "weasel",
+      "version": "1.0.1",
+      "purl": "pkg:pypi/weasel@1.0.1",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "d85a686f2d69f1de8f50ae083d42b31e940f6c4d6379486a5906130e92d0489c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/explosion/weasel/"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/explosion/weasel/releases"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/wrapt@2.5.2",
+      "name": "wrapt",
+      "version": "2.5.2",
+      "purl": "pkg:pypi/wrapt@2.5.2",
+      "properties": [
+        {
+          "name": "gilded-echo:review-status",
+          "value": "pending_review"
+        },
+        {
+          "name": "gilded-echo:metadata-sha256",
+          "value": "ceab6c052af5f2dfe7d70e4e57521a9556c0f106a327aa897d66fd0c26e9db89"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-2-Clause"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/GrahamDumpleton/wrapt"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/GrahamDumpleton/wrapt/issues/"
+        },
+        {
+          "type": "website",
+          "url": "https://wrapt.readthedocs.io/"
+        },
+        {
+          "type": "website",
+          "url": "https://wrapt.readthedocs.io/en/latest/changes.html"
+        }
+      ]
+    }
+  ]
+}

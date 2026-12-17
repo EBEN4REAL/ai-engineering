@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "assessment_date": "2026-12-14",
+  "timezone": "Africa/Lagos",
+  "problem": "A valid 137-word response for a 280-word chapter immediately aborted authoring.",
+  "resolution": [
+    "Retain useful partial narration and request bounded contextual continuations.",
+    "Reject duplicate/empty beats as runtime padding and retain final 90-115 percent length validation.",
+    "Persist outline, accepted narration and request counters in an atomic private checkpoint.",
+    "Resume an existing production slug with its original financial authority and remaining allowances.",
+    "Recover compatible earlier prompts from cache without initiating inference.",
+    "Write actual authoring cost reports after success or failure and print only existing report paths."
+  ],
+  "automated_tests": {
+    "command": ".venv/bin/python -m pytest -q",
+    "exit_code": 0,
+    "passed": 558,
+    "failed": 0,
+    "seconds": 27.06
+  },
+  "regression_cases": [
+    "137/280-word recovery",
+    "partial completion",
+    "no repeated narration as padding",
+    "no tiny-tail request",
+    "oversized final scripts blocked",
+    "completed chapter and outline reuse",
+    "bounded attempts across resume",
+    "changed/corrupt checkpoint refusal",
+    "invalid resume path refusal",
+    "same real financial production with one start across failure/resume",
+    "legacy cached continuation reuse",
+    "duplicate legacy cache repair",
+    "cache miss never initiates inference",
+    "failure reports only list existing files"
+  ],
+  "actual_cached_response_replay": {
+    "scope": "Read-only replay of existing model response files using a temporary checkpoint; no production changes",
+    "cache_hits": 5,
+    "cache_misses": 1,
+    "saved_chapter_words": [
+      327,
+      137,
+      0,
+      0,
+      0,
+      0
+    ],
+    "chapter_2_partial_137_retained": true,
+    "new_inference_calls": 0,
+    "existing_production_modified": false,
+    "existing_financial_policy_changed": false
+  },
+  "dependency_compatibility": {
+    "command": ".venv/bin/python -m pip check",
+    "exit_code": 0,
+    "result": "No broken requirements found."
+  },
+  "compilation": {
+    "command": ".venv/bin/python -m compileall -q topic_to_video.py src/llm.py",
+    "exit_code": 0
+  },
+  "existing_resume_slug": "how-blockbuster-lost-everything-to-netflix-6629b76a",
+  "production_started_during_fix": false,
+  "new_model_inference_started_during_fix": false,
+  "paid_resources_provisioned": false,
+  "budget_policy_changed": false,
+  "email_configuration_changed": false,
+  "publication_gate_bypassed": false,
+  "production_directory_modified_during_validation": false,
+  "limitations": [
+    "Generated historical claims still require independent source verification and human review.",
+    "Narration word-count tolerance estimates duration; exact video duration depends on TTS timing and pauses.",
+    "Repeated low-quality model output, exhausted budgets and administrative blocks still stop production.",
+    "This validates the recovery code and cached draft, not a completed documentary."
+  ],
+  "files_modified": [
+    "topic_to_video.py",
+    "src/llm.py",
+    "tests/test_topic_to_video.py",
+    "docs/TOPIC_TO_VIDEO.md"
+  ],
+  "sha256": {
+    "topic_to_video.py": "b5400ee211530b4b05e783cd3ef53864ccf3fe8aa7257bf83dd107e4b283c8c6",
+    "src/llm.py": "3b5555af1f2bdc5daa3824c223668f793512a97e9839e7e21940bada1e3d5b57",
+    "tests/test_topic_to_video.py": "0131dd205af789c91c5d067e5030aea44128a4c3d2fd19133203413ad9135b18",
+    "docs/TOPIC_TO_VIDEO.md": "35b97794758723c8208c11d32b1720e20f457d787fee300cf48982a26146ee6f"
+  }
+}

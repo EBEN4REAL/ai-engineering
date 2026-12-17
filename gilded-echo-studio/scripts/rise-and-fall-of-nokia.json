@@ -1,0 +1,2882 @@
+{
+  "slug": "the-rise-and-fall-of-nokia",
+  "title": "The Rise and Fall of Nokia",
+  "voice": "bm_george",
+  "speed": 0.95,
+  "lexicon": {
+    "Idestam": "ˈiːdɛstˌam",
+    "Tammerkoski": "tˈaməkˌɒski",
+    "Mechelin": "mˈɛkəliːn",
+    "Ollila": "ˈɒlɪlə",
+    "Elop": "ˈiːlɒp",
+    "Mobira": "mˈQbɪɹə",
+    "Gorbachev": "ɡˈɔːbəʧˌɒf",
+    "Huawei": "wˈɑːwA",
+    "INSEAD": "ˈɪnsiˌad"
+  },
+  "topic_terms": "nokia|phone|mobile|finland|finnish|helsinki|tampere|espoo|cellular|gsm|symbian|lumia|microsoft",
+  "score": {
+    "moods": [
+      "hook",
+      "curious",
+      "build",
+      "resolve",
+      "crisis",
+      "struggle",
+      "somber",
+      "curious",
+      "resolve"
+    ],
+    "tempo": 74,
+    "seed": 23
+  },
+  "music_volume": 0.3,
+  "music_credit": "Original score composed for Gilded Echo",
+  "disclosure": "Narration voiced with AI text-to-speech. Historical photos are real and licensed (credits below); stock footage is illustrative and not of the events described. Market-share chart: Gartner (Dataquest to 2002). The Snake animation is an original illustration.",
+  "titles": [
+    "How Nokia Lost Its Empire",
+    "Nokia Saw the Future First. So Why Did It Lose?",
+    "The Rise and Fall of Nokia"
+  ],
+  "tags": [
+    "nokia",
+    "rise and fall of nokia",
+    "nokia history",
+    "why nokia failed",
+    "nokia documentary",
+    "nokia 3310",
+    "nokia 1100",
+    "burning platform",
+    "stephen elop",
+    "symbian",
+    "iphone vs nokia",
+    "microsoft nokia",
+    "finland",
+    "business history",
+    "corporate history",
+    "tech history",
+    "history documentary",
+    "gilded echo"
+  ],
+  "summary": "In 2007, nearly four in every ten mobile phones sold on Earth were Nokias. Six years later, Nokia sold its entire phone business to Microsoft. This documentary follows the Finnish company from a 19th-century paper mill on the Tammerkoski rapids, through rubber boots, televisions and the first GSM call, to the Nokia 3310, the iPhone, the burning platform memo and the fall. Then it tests the popular explanations for Nokia's collapse, one by one, and finds that the truth is stranger than the myths.",
+  "cta": "Which Nokia was your first phone? Tell us in the comments, and subscribe to Gilded Echo for more stories like this.",
+  "hashtags": [
+    "#History",
+    "#Nokia",
+    "#Documentary"
+  ],
+  "short_kicker": "Gilded Echo · Nokia",
+  "sources": [
+    "Nokia Corporation: Our story; annual reports and press releases, 2008 to 2026",
+    "Ericsson History: The launch of NMT; Nokia for sale; Too great a risk",
+    "Statistics Finland: 1990s unemployment; money value coefficients",
+    "ETLA, Nokia and Finland in a Sea of Change (2010); Discussion Paper 811 (2002)",
+    "Gartner and Dataquest mobile phone sales releases, 1999 to 2014",
+    "The New York Times on Nokia's shelved touchscreen phone (2010)",
+    "The Wall Street Journal, Nokia's Bad Call on Smartphones (18 July 2012)",
+    "Computerworld on Nokia's 2007 iPhone report; Aalto University Nokia Design Archive (2025)",
+    "Forbes, Nokia: One Billion Customers (12 November 2007)",
+    "Stephen Elop, Burning Platform memo, via Engadget (8 February 2011)",
+    "Bloomberg reporting on Nokia, 2011 to 2012",
+    "Microsoft press releases on the Nokia deal (2013, 2014) and write-down (2015)",
+    "Vuori and Huy, How Nokia Lost the Smartphone Battle, Administrative Science Quarterly (2016)",
+    "Dell'Oro Group telecom equipment market shares (2025)",
+    "Yle and Nokia Conversations on the Cityman, Snake and the Nokia tune; Guinness World Records",
+    "Nvidia and Nokia investment announcement (28 October 2025)"
+  ],
+  "chapters": [
+    {
+      "title": "Cold Open",
+      "card": false,
+      "beats": [
+        {
+          "text": "Around the year 2000, a team led by Nokia's chief designer showed off a phone that existed nowhere else on Earth.",
+          "visual": {
+            "pixabay": [
+              "video:53774"
+            ]
+          }
+        },
+        {
+          "text": "It had a colour touchscreen and a single button. In the demonstration, it found a nearby restaurant, played a racing game, and ordered lipstick.",
+          "visual": {
+            "graphic": {
+              "type": "statement",
+              "lines": [
+                "A TOUCHSCREEN PHONE",
+                "Finds a restaurant.",
+                "Plays a racing game.",
+                "Orders lipstick."
+              ],
+              "big": 0,
+              "sync": [
+                "colour",
+                "restaurant",
+                "racing",
+                "lipstick"
+              ]
+            }
+          }
+        },
+        {
+          "text": "That was more than seven years before the iPhone. Consumers never saw it.",
+          "pause": 0.6,
+          "visual": {
+            "pixabay": [
+              "video:29458"
+            ],
+            "people": true
+          }
+        },
+        {
+          "text": "A few years later, Nokia engineers built another touchscreen phone, ready for the internet. Management shelved it, afraid it would be a costly flop.",
+          "visual": {
+            "pixabay": [
+              "video:47214"
+            ]
+          }
+        },
+        {
+          "text": "It didn't seem to matter. By 2007, nearly four in every ten mobile phones sold on Earth were Nokias.",
+          "visual": {
+            "graphic": {
+              "type": "icons",
+              "icon": "phone",
+              "count": 100,
+              "marked": 38,
+              "per_row": 20,
+              "marked_color": "gold",
+              "title": "Every 100 mobile phones sold worldwide in 2007",
+              "label": "38 were made by Nokia",
+              "sync": [
+                "nearly",
+                "Nokias"
+              ]
+            }
+          }
+        },
+        {
+          "text": "That November, Forbes put Nokia's chief executive on its cover, under a simple question: can anyone catch the cell phone king?",
+          "visual": {
+            "graphic": {
+              "type": "statement",
+              "lines": [
+                "Forbes cover, 12 November 2007",
+                "CAN ANYONE CATCH THE CELL PHONE KING?"
+              ],
+              "big": 1,
+              "sync": [
+                "Forbes",
+                "question"
+              ]
+            }
+          }
+        },
+        {
+          "text": "Six years later, Nokia sold its entire phone business to Microsoft.",
+          "visual": {
+            "commons": [
+              "File:Building 92 of Microsoft Redmond Campus - panoramio.jpg"
+            ],
+            "motion": "zoom_in"
+          }
+        },
+        {
+          "text": "So how does the company that saw the future first end up losing it?",
+          "visual": {
+            "pixabay": [
+              "video:40797"
+            ]
+          }
+        },
+        {
+          "text": "The usual answer is that Nokia was arrogant, or that it simply missed the iPhone. The truth is stranger, and far more useful.",
+          "visual": {
+            "graphic": {
+              "type": "title",
+              "text": "NOKIA",
+              "sub": "THE RISE AND FALL"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": "Paper, Rubber and Cable",
+      "beats": [
+        {
+          "text": "To understand it, we have to go back a century and a half, to a river in Finland.",
+          "visual": {
+            "pixabay": [
+              "video:85514"
+            ]
+          }
+        },
+        {
+          "text": "In 1865, a mining engineer named Fredrik Idestam was given permission to build a mill on the Tammerkoski rapids, in Tampere.",
+          "visual": {
+            "graphic": {
+              "type": "portrait",
+              "backdrop": "File:\"Den Lundstenska ligan\".jpg",
+              "crop": [
+                0.37,
+                0.31,
+                0.63,
+                0.82
+              ],
+              "name": "FREDRIK IDESTAM",
+              "kicker": "1865",
+              "role": "Mining engineer, founder of the first Nokia mill",
+              "caption": "Front centre, with student friends, late 1850s",
+              "focus_y": 0.25
+            }
+          }
+        },
+        {
+          "text": "Finland was then part of the Russian Empire, and covered in forest. The mill ground that forest into pulp for paper.",
+          "visual": {
+            "commons": [
+              "File:Tampereen puuhiomo 1870 luvulla.jpg"
+            ],
+            "motion": "zoom_in"
+          }
+        },
+        {
+          "text": "In 1868 he built a second mill, on a river beside a small community called Nokia.",
+          "visual": {
+            "commons": [
+              "File:MECHELIN(1894) p201 Nokia, Paper Mill.jpg"
+            ],
+            "crop": [
+              0.035,
+              0.04,
+              0.965,
+              0.885
+            ],
+            "motion": "pan_right"
+          }
+        },
+        {
+          "text": "Three years later, he and his friend Leo Mechelin turned the business into a company, and named it after the place.",
+          "visual": {
+            "commons": [
+              "File:Leo Mechelin 1900.jpg"
+            ],
+            "crop": [
+              0.06,
+              0.12,
+              0.96,
+              0.46
+            ],
+            "motion": "zoom_in",
+            "people": true
+          }
+        },
+        {
+          "text": "For almost a hundred years, Nokia had nothing to do with telephones.",
+          "visual": {
+            "commons": [
+              "File:Tehdas Nokia - panoramio.jpg"
+            ],
+            "motion": "pan_left"
+          }
+        },
+        {
+          "text": "In the early 1900s, a rubber company moved to the same town, and began selling galoshes and rubber boots under the Nokia name.",
+          "visual": {
+            "commons": [
+              "File:Mainos Suomen gummitehdas 1945.jpg"
+            ],
+            "motion": "print"
+          }
+        },
+        {
+          "text": "And from 1912, the Finnish Cable Works was making the cables that carried Finland's calls and electricity.",
+          "visual": {
+            "commons": [
+              "File:Suomen Kaapelitehdas ja Julius Tallberg Oy-n varasto - XLVIII-1074 - hkm.HKMS000005-km0000m34v.jpg"
+            ],
+            "motion": "pan_right"
+          }
+        },
+        {
+          "text": "Over the decades the three firms came under common control. In 1967, they merged into one: the Nokia Corporation.",
+          "visual": {
+            "graphic": {
+              "type": "date",
+              "kicker": "1967",
+              "text": "NOKIA CORPORATION",
+              "sub": "Nokia Ab, Finnish Rubber Works and Finnish Cable Works merge"
+            }
+          }
+        },
+        {
+          "text": "It became one of Europe's strangest companies, making paper, boots, tyres and cables, then televisions, computers, and even gas masks for the army.",
+          "visual": {
+            "graphic": {
+              "type": "statement",
+              "lines": [
+                "ONE COMPANY",
+                "Paper · Rubber boots · Car tyres · Cables",
+                "Televisions · Computers · Gas masks for the army"
+              ],
+              "big": 0,
+              "sync": [
+                "strangest",
+                "paper",
+                "televisions"
+              ]
+            }
+          }
+        },
+        {
+          "text": "But in one small corner of this empire, engineers were working on something new: telephones without wires.",
+          "visual": {
+            "pixabay": [
+              "video:86252"
+            ]
+          }
+        },
+        {
+          "text": "In 1981, the Nordic countries began switching on NMT, the first mobile network that let you keep calling as you crossed a border.",
+          "visual": {
+            "graphic": {
+              "type": "date",
+              "kicker": "1981",
+              "text": "NMT",
+              "sub": "The first mobile network that worked across national borders"
+            }
+          }
+        },
+        {
+          "text": "Nokia's joint venture, Mobira, built phones for it. The early ones were car phones, heavy enough to need a handle.",
+          "visual": {
+            "commons": [
+              "File:Mobira Nokia NMT 450 phone TMF 4SP from 1994 Made in Finland.jpg"
+            ],
+            "motion": "fit"
+          }
+        },
+        {
+          "text": "In 1987 came the Mobira Cityman, a phone you could hold in one hand. It weighed around 800 grams, and cost 24,000 Finnish marks, roughly 9,000 euros today.",
+          "visual": {
+            "commons": [
+              "File:Mobira Cityman 450 02.jpg"
+            ],
+            "motion": "fit",
+            "cuts": [
+              {
+                "at": "cost",
+                "graphic": {
+                  "type": "counter",
+                  "to": 24000,
+                  "suffix": " MARKS",
+                  "color": "gold",
+                  "kicker": "MOBIRA CITYMAN, 1987",
+                  "label": "Roughly 9,000 euros in today's money",
+                  "sync": [
+                    "24,000"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "text": "Two years later, on a state visit to Finland, Mikhail Gorbachev used a Cityman to call Moscow. From then on, the phone had a nickname: the Gorba.",
+          "visual": {
+            "commons": [
+              "File:President Ronald Reagan and Mikhail Gorbachev in The White House Library - DPLA - 0a9467cd5f2c98bd79c1dad1e3758091.jpg"
+            ],
+            "crop": [
+              0.06,
+              0.24,
+              0.56,
+              0.5
+            ],
+            "motion": "zoom_in",
+            "people": true
+          }
+        },
+        {
+          "text": "Nokia's chief executive, Kari Kairamo, was turning a sleepy Finnish conglomerate into a European electronics giant, buying up television and computer makers.",
+          "visual": {
+            "commons": [
+              "File:Kari-Kairamo-1976.jpg"
+            ],
+            "crop": [
+              0.0,
+              0.2,
+              1.0,
+              0.61
+            ],
+            "motion": "zoom_in",
+            "people": true,
+            "cuts": [
+              {
+                "at": "buying",
+                "commons": [
+                  "File:Salora's electronics factory in Jyväskylä 1962 (JOKAUAS2 8795-2).tif"
+                ],
+                "people": true
+              }
+            ]
+          }
+        },
+        {
+          "text": "But the debts grew, and so did the strain. In December 1988, Kairamo took his own life.",
+          "pause": 0.8,
+          "visual": {
+            "pixabay": [
+              "video:74388"
+            ]
+          }
+        },
+        {
+          "text": "Nokia had lost its leader. And the worst was still to come.",
+          "visual": {
+            "pixabay": [
+              "video:65036"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "The Big Bet",
+      "beats": [
+        {
+          "text": "In 1991, the Soviet Union collapsed. For Finland, it was an economic earthquake.",
+          "visual": {
+            "pixabay": [
+              "video:112643"
+            ]
+          }
+        },
+        {
+          "text": "Trade with its giant eastern neighbour vanished. Banks failed. Unemployment rose from about 3 percent in 1990 to about 17 percent by 1994.",
+          "visual": {
+            "graphic": {
+              "type": "counter",
+              "from": 3,
+              "to": 17,
+              "suffix": "%",
+              "color": "red",
+              "arrow": "up",
+              "kicker": "FINLAND'S UNEMPLOYMENT RATE",
+              "label": "From about 3% in 1990 to about 17% in 1994",
+              "sync": [
+                "17"
+              ]
+            }
+          }
+        },
+        {
+          "text": "Nokia was bleeding money. Its biggest Finnish shareholders offered to sell their stakes, in effect the whole company, to its Swedish rival, Ericsson.",
+          "visual": {
+            "pixabay": [
+              "video:1191"
+            ]
+          }
+        },
+        {
+          "text": "Ericsson looked closely, and walked away. It didn't want Nokia's struggling television business.",
+          "visual": {
+            "graphic": {
+              "type": "statement",
+              "lines": [
+                "ERICSSON SAID NO",
+                "1991: Nokia's owners offered the company to its Swedish rival"
+              ],
+              "big": 0,
+              "sync": [
+                "walked",
+                "television"
+              ]
+            }
+          }
+        },
+        {
+          "text": "Ten years later, Ericsson was losing so badly to Nokia in phones that it handed its handset business to a joint venture with Sony.",
+          "visual": {
+            "pixabay": [
+              "video:3134"
+            ]
+          }
+        },
+        {
+          "text": "Because in 1991, something else happened in Finland.",
+          "visual": {
+            "graphic": {
+              "type": "date",
+              "kicker": "1 JULY 1991",
+              "text": "THE FIRST GSM CALL",
+              "sub": "Helsinki, Finland"
+            }
+          }
+        },
+        {
+          "text": "Former prime minister Harri Holkeri picked up a Nokia phone and made the world's first call on a GSM network, the new digital standard that would soon spread around the world.",
+          "visual": {
+            "commons": [
+              "File:Harri-Holkeri-1981.jpg"
+            ],
+            "crop": [
+              0.0,
+              0.03,
+              1.0,
+              0.44
+            ],
+            "motion": "zoom_in",
+            "people": true,
+            "cuts": [
+              {
+                "at": "digital",
+                "pixabay": [
+                  "video:58484"
+                ],
+                "people": true
+              }
+            ]
+          }
+        },
+        {
+          "text": "The network had been built with Nokia equipment. Finland had a head start on the future, and Nokia was at the heart of it.",
+          "visual": {
+            "commons": [
+              "File:Nokia DE21 GSM base station Elisa Telephone Museum.jpg"
+            ],
+            "motion": "fit"
+          }
+        },
+        {
+          "text": "In 1992, Nokia's board handed the company to Jorma Ollila, a 41-year-old who had been running its mobile phone business.",
+          "visual": {
+            "graphic": {
+              "type": "portrait",
+              "backdrop": "File:Jorma-Ollila-1972.jpg",
+              "crop": [
+                0.4,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "name": "JORMA OLLILA",
+              "kicker": "1992",
+              "role": "Nokia's new chief executive",
+              "caption": "Pictured in 1972",
+              "focus_y": 0.3
+            }
+          }
+        },
+        {
+          "text": "Nokia had already begun selling off paper, boots and computers. Ollila went all the way. Power, cables, tyres and finally televisions would all go.",
+          "visual": {
+            "commons": [
+              "File:Nokian Renkaat.jpg"
+            ],
+            "motion": "pan_left"
+          }
+        },
+        {
+          "text": "Nokia would do one thing: telecommunications.",
+          "visual": {
+            "graphic": {
+              "type": "statement",
+              "lines": [
+                "TELECOMMUNICATIONS",
+                "Everything else would be sold"
+              ],
+              "big": 0,
+              "sync": [
+                "telecommunications"
+              ]
+            }
+          }
+        },
+        {
+          "text": "In 1994, Nokia launched the 2110, with a ringtone taken from a Spanish guitar waltz written in 1902. The world would come to know it as the Nokia tune.",
+          "visual": {
+            "commons": [
+              "File:Nokia 2110i (2016-06-17).jpg"
+            ],
+            "motion": "fit",
+            "cuts": [
+              {
+                "at": "Spanish",
+                "graphic": {
+                  "type": "portrait",
+                  "backdrop": "File:Francisco Tárrega full.jpg",
+                  "kicker": "1902",
+                  "name": "FRANCISCO TÁRREGA",
+                  "role": "Spanish guitarist and composer. A phrase from his Gran Vals became the Nokia tune."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "text": "By one 2009 estimate, it was being heard 1.8 billion times a day.",
+          "visual": {
+            "graphic": {
+              "type": "counter",
+              "to": 1.8,
+              "decimals": 1,
+              "suffix": " BILLION",
+              "color": "gold",
+              "kicker": "THE NOKIA TUNE",
+              "label": "Times a day it was heard, by one 2009 estimate",
+              "sync": [
+                "billion"
+              ]
+            }
+          }
+        },
+        {
+          "text": "Its phones were simple to use, felt good in the hand, and had batteries that lasted for days.",
+          "visual": {
+            "commons": [
+              "File:4 x Nokia.jpg"
+            ],
+            "motion": "zoom_in"
+          }
+        },
+        {
+          "text": "In late 1997, a Nokia engineer named Taneli Armanto put a simple game on the Nokia 6110. It was called Snake.",
+          "visual": {
+            "graphic": {
+              "type": "snake",
+              "label": "Snake first appeared on the Nokia 6110 in 1997 (illustration)"
+            }
+          }
+        },
+        {
+          "text": "And in 1998, Nokia overtook Motorola to become the biggest mobile phone maker on Earth. It would keep that crown for fourteen years.",
+          "visual": {
+            "graphic": {
+              "type": "bars",
+              "kicker": "1998",
+              "title": "Share of mobile phones sold worldwide",
+              "items": [
+                {
+                  "label": "Nokia",
+                  "value": 22.9,
+                  "display": "22.9%",
+                  "color": "gold"
+                },
+                {
+                  "label": "Motorola",
+                  "value": 19.8,
+                  "display": "19.8%",
+                  "color": "white"
+                }
+              ],
+              "sync": [
+                "overtook",
+                "Motorola"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": "King of the World",
+      "beats": [
+        {
+          "text": "What followed was one of the greatest runs in business history.",
+          "visual": {
+            "pixabay": [
+              "video:36510"
+            ]
+          }
+        },
+        {
+          "text": "The 3210, launched in 1999, sold around 160 million. The 3310 sold around 126 million, and became a legend for being almost unbreakable.",
+          "visual": {
+            "commons": [
+              "File:Nokia 3210 3.jpg"
+            ],
+            "motion": "fit",
+            "cuts": [
+              {
+                "at": "3310",
+                "commons": [
+                  "File:Nokia 3310 blue.jpg"
+                ],
+                "motion": "fit"
+              }
+            ]
+          }
+        },
+        {
+          "text": "Then came the Nokia 1100: a simple, tough phone built for emerging markets. It sold more than 250 million, the best-selling phone of all time.",
+          "visual": {
+            "graphic": {
+              "type": "bars",
+              "kicker": "APPROXIMATE SALES",
+              "title": "Nokia's biggest hits",
+              "items": [
+                {
+                  "label": "Nokia 1100 (2003)",
+                  "value": 250,
+                  "display": "250M+",
+                  "color": "gold"
+                },
+                {
+                  "label": "Nokia 3210 (1999)",
+                  "value": 160,
+                  "display": "~160M"
+                },
+                {
+                  "label": "Nokia 3310 (2000)",
+                  "value": 126,
+                  "display": "~126M"
+                }
+              ],
+              "sync": [
+                "1100",
+                "250"
+              ]
+            }
+          }
+        },
+        {
+          "text": "For hundreds of millions of people across Africa, Asia and Latin America, their very first phone was a Nokia.",
+          "visual": {
+            "commons": [
+              "File:M-Pesa on Nokia 1100 20120430.jpg"
+            ],
+            "motion": "print",
+            "people": true
+          }
+        },
+        {
+          "text": "In June 2000, Nokia's shares peaked at around 65 euros. The company was worth about 300 billion euros, more than any other company in Europe.",
+          "visual": {
+            "graphic": {
+              "type": "counter",
+              "to": 300,
+              "prefix": "€",
+              "suffix": " BILLION",
+              "color": "gold",
+              "arrow": "up",
+              "kicker": "NOKIA'S MARKET VALUE, JUNE 2000",
+              "label": "Europe's most valuable company",
+              "sync": [
+                "300"
+              ]
+            }
+          }
+        },
+        {
+          "text": "In Finland, Nokia was more than a company. In 2000 it produced about 4 percent of the entire economy, close to a quarter of all exports, and about half of that year's economic growth.",
+          "visual": {
+            "graphic": {
+              "type": "bars",
+              "kicker": "NOKIA'S SHARE OF FINLAND, 2000",
+              "title": "One company, one country",
+              "items": [
+                {
+                  "label": "Economic output (GDP)",
+                  "value": 4,
+                  "display": "4%"
+                },
+                {
+                  "label": "Exports",
+                  "value": 25,
+                  "display": "~25%"
+                },
+                {
+                  "label": "Economic growth that year",
+                  "value": 50,
+                  "display": "~50%",
+                  "color": "gold"
+                }
+              ],
+              "sync": [
+                "4",
+                "quarter",
+                "half"
+              ]
+            }
+          }
+        },
+        {
+          "text": "Its headquarters, a glass building on the waterfront at Espoo, near Helsinki, became a symbol of the new Finland.",
+          "visual": {
+            "commons": [
+              "File:Keilaniemi 20260917 – 3.jpg"
+            ],
+            "crop": [
+              0.15,
+              0.12,
+              1.0,
+              0.92
+            ],
+            "motion": "pan_left"
+          }
+        },
+        {
+          "text": "And Nokia wasn't only making simple phones. In 1996 it had launched the Communicator, one of the first smartphones, with a keyboard, email and a web browser.",
+          "visual": {
+            "commons": [
+              "File:Nokia Communicator 9000 Opened 01.jpg"
+            ],
+            "motion": "zoom_in",
+            "cuts": [
+              {
+                "at": "keyboard",
+                "commons": [
+                  "File:Nokia 9000 and 9110 Communicators Tietokonemuseo.JPG"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "text": "Its smartphones ran software called Symbian. In 2007, almost half of all the smartphones sold in the world were Nokias.",
+          "visual": {
+            "commons": [
+              "File:N95 Media-keys-open.jpg"
+            ],
+            "motion": "zoom_in"
+          }
+        },
+        {
+          "text": "That year, Nokia sold 437 million devices, and took in more than 51 billion euros.",
+          "visual": {
+            "graphic": {
+              "type": "counter",
+              "to": 437,
+              "suffix": " MILLION",
+              "color": "gold",
+              "kicker": "NOKIA, 2007",
+              "label": "Devices sold in a single year",
+              "sync": [
+                "437"
+              ]
+            }
+          }
+        },
+        {
+          "text": "Year after year, its share of the world's phone market kept climbing.",
+          "visual": {
+            "graphic": {
+              "type": "chart",
+              "series": "nokia_phone_share",
+              "from": "1998-07",
+              "to": "2008-07",
+              "color": "gold",
+              "unit": "%",
+              "decimals": 1,
+              "ymin": 0,
+              "ymax": 45,
+              "yticks": [
+                0,
+                10,
+                20,
+                30,
+                40
+              ],
+              "kicker": "THE RISE",
+              "title": "Nokia's share of all mobile phones sold worldwide",
+              "source": "Source: Gartner (Dataquest to 2002)"
+            }
+          }
+        },
+        {
+          "text": "So when engineers inside Nokia came up with radical ideas, like that touchscreen phone, the instinct at the top was caution.",
+          "visual": {
+            "pixabay": [
+              "video:220941"
+            ]
+          }
+        },
+        {
+          "text": "Why gamble on an expensive experiment, when you are already the king?",
+          "pause": 0.8,
+          "visual": {
+            "pixabay": [
+              "video:45986"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "The Day the Phone Changed",
+      "beats": [
+        {
+          "text": "On the ninth of January 2007, in San Francisco, Steve Jobs walked onto a stage and introduced the iPhone.",
+          "visual": {
+            "commons": [
+              "File:Steve Jobs presents iPhone.jpg"
+            ],
+            "motion": "zoom_in",
+            "people": true
+          }
+        },
+        {
+          "text": "It had no keypad. Almost its entire front was a touchscreen, and it showed the real internet, not a cut-down mobile version.",
+          "visual": {
+            "commons": [
+              "File:Steve Jobs talks about the iPhone (2197013436).jpg"
+            ],
+            "motion": "zoom_in",
+            "people": true
+          }
+        },
+        {
+          "text": "On paper, Nokia had little to fear. The first iPhone was expensive, ran on a slow, older network, and couldn't even send a picture message.",
+          "visual": {
+            "pixabay": [
+              "video:64595"
+            ]
+          }
+        },
+        {
+          "text": "In 2007, Apple sold about 3.7 million iPhones. Nokia sold 437 million phones.",
+          "visual": {
+            "graphic": {
+              "type": "bars",
+              "kicker": "2007",
+              "title": "Phones sold",
+              "items": [
+                {
+                  "label": "Apple iPhones",
+                  "value": 3.7,
+                  "display": "3.7M",
+                  "color": "white"
+                },
+                {
+                  "label": "Nokia phones",
+                  "value": 437,
+                  "display": "437M",
+                  "color": "gold"
+                }
+              ],
+              "sync": [
+                "Apple",
+                "Nokia"
+              ]
+            }
+          }
+        },
+        {
+          "text": "But inside Nokia, some people saw the danger at once. A confidential report on the iPhone, written soon after its launch, ended with a warning.",
+          "visual": {
+            "pixabay": [
+              "video:137250"
+            ]
+          }
+        },
+        {
+          "text": "Urgent action needed to prevent further erosion of this position.",
+          "visual": {
+            "graphic": {
+              "type": "quote",
+              "text": "Urgent action needed to prevent further erosion of this position.",
+              "who": "Confidential Nokia report on the iPhone",
+              "when": "2007 · Aalto University Nokia Design Archive"
+            }
+          }
+        },
+        {
+          "text": "Because the iPhone wasn't really a phone. It was a computer that fit in your pocket. And the fight was moving from hardware, where Nokia was the master, to software.",
+          "visual": {
+            "pixabay": [
+              "video:2294"
+            ]
+          }
+        },
+        {
+          "text": "In November 2007, Google unveiled Android, free software that any phone maker could use. The first Android phone went on sale the following year.",
+          "visual": {
+            "commons": [
+              "File:HTC Dream opened.jpg"
+            ],
+            "motion": "zoom_in"
+          }
+        },
+        {
+          "text": "Nokia's software, Symbian, had been designed for an earlier era: keypads, small screens and very little memory.",
+          "visual": {
+            "commons": [
+              "File:Nokia N95 front & back.jpg"
+            ],
+            "motion": "fit"
+          }
+        },
+        {
+          "text": "Rebuilding it for touch was painfully slow. Nokia's answer to the iPhone, the 5800, wasn't announced until October 2008, almost two years after Jobs took the stage.",
+          "visual": {
+            "pixabay": [
+              "video:136264"
+            ],
+            "people": true,
+            "cuts": [
+              {
+                "commons": [
+                  "File:(49) Nokia-5800-xpressmusic.jpg"
+                ],
+                "motion": "zoom_in",
+                "at": "Nokia's"
+              }
+            ]
+          }
+        },
+        {
+          "text": "Its flagship for 2009, the N97, was criticised for sluggish, awkward software.",
+          "visual": {
+            "graphic": {
+              "type": "statement",
+              "lines": [
+                "THE NOKIA N97",
+                "2009 flagship. Criticised for sluggish, awkward software."
+              ],
+              "big": 0,
+              "sync": [
+                "flagship",
+                "criticised"
+              ]
+            }
+          }
+        },
+        {
+          "text": "Meanwhile, Nokia's engineers were split between rival software projects, each with its own champions inside the company.",
+          "visual": {
+            "pixabay": [
+              "video:215751"
+            ]
+          }
+        },
+        {
+          "text": "Nokia still sold more phones than anyone. But in smartphones, where the profits were, its share was slipping: from almost half the market in 2007, to 44 percent a year later.",
+          "visual": {
+            "graphic": {
+              "type": "bars",
+              "kicker": "NOKIA'S SHARE OF SMARTPHONES SOLD",
+              "title": "The lead begins to slip",
+              "items": [
+                {
+                  "label": "2007",
+                  "value": 49.4,
+                  "display": "49.4%",
+                  "color": "gold"
+                },
+                {
+                  "label": "2008",
+                  "value": 43.7,
+                  "display": "43.7%",
+                  "color": "red"
+                }
+              ],
+              "sync": [
+                "half",
+                "44"
+              ]
+            }
+          }
+        },
+        {
+          "text": "And at the top of the company, the people who most needed to hear the truth often didn't.",
+          "visual": {
+            "pixabay": [
+              "video:28236"
+            ]
+          }
+        },
+        {
+          "text": "By 2010, Nokia's board decided it needed an outsider.",
+          "pause": 0.7,
+          "visual": {
+            "commons": [
+              "File:Tverskoy District, Moscow, Russia - panoramio (61).jpg"
+            ],
+            "motion": "zoom_in"
+          }
+        }
+      ]
+    },
+    {
+      "title": "The Burning Platform",
+      "beats": [
+        {
+          "text": "In September 2010, Nokia appointed Stephen Elop, a Canadian executive from Microsoft. He was the first non-Finn ever to run the company.",
+          "visual": {
+            "commons": [
+              "File:Stephen Elop, CEO of Nokia (15246202295).jpg"
+            ],
+            "motion": "zoom_in",
+            "people": true
+          }
+        },
+        {
+          "text": "Five months later, a memo from Elop to Nokia's staff leaked to the world.",
+          "visual": {
+            "graphic": {
+              "type": "date",
+              "kicker": "FEBRUARY 2011",
+              "text": "THE BURNING PLATFORM",
+              "sub": "Stephen Elop's memo to Nokia staff, leaked in full"
+            }
+          }
+        },
+        {
+          "text": "It began with a story about a man working on an oil platform in the North Sea, who woke one night to a loud explosion. His platform was on fire.",
+          "visual": {
+            "pixabay": [
+              "video:33072"
+            ]
+          }
+        },
+        {
+          "text": "He could stay and be consumed by the flames, or plunge 30 metres into the freezing water below. He jumped, and he survived.",
+          "visual": {
+            "pixabay": [
+              "video:71122"
+            ]
+          }
+        },
+        {
+          "text": "Then Elop wrote: We too, are standing on a burning platform, and we must decide how we are going to change our behaviour.",
+          "visual": {
+            "graphic": {
+              "type": "quote",
+              "text": "We too, are standing on a burning platform, and we must decide how we are going to change our behaviour.",
+              "who": "Stephen Elop, memo to Nokia staff",
+              "when": "February 2011"
+            }
+          }
+        },
+        {
+          "text": "He didn't spare anyone. The first iPhone shipped in 2007, he wrote, and we still don't have a product that is close to their experience.",
+          "visual": {
+            "pixabay": [
+              "video:257593"
+            ]
+          }
+        },
+        {
+          "text": "And then the line that stung most: We poured gasoline on our own burning platform.",
+          "visual": {
+            "graphic": {
+              "type": "quote",
+              "text": "We poured gasoline on our own burning platform.",
+              "who": "Stephen Elop, memo to Nokia staff",
+              "when": "February 2011"
+            }
+          }
+        },
+        {
+          "text": "Three days later, on the eleventh of February 2011, Elop revealed Nokia's new plan. It would abandon its own smartphone software, and use Microsoft's Windows Phone instead.",
+          "visual": {
+            "graphic": {
+              "type": "date",
+              "kicker": "11 FEBRUARY 2011",
+              "text": "NOKIA + MICROSOFT",
+              "sub": "Nokia announces its partnership with Microsoft"
+            },
+            "cuts": [
+              {
+                "commons": [
+                  "File:Steve Ballmer MWC 2010.jpg"
+                ],
+                "motion": "fit",
+                "people": true,
+                "at": "abandon"
+              }
+            ]
+          }
+        },
+        {
+          "text": "Investors hated it. Nokia's shares fell 14 percent that day.",
+          "visual": {
+            "graphic": {
+              "type": "counter",
+              "to": 14,
+              "prefix": "−",
+              "suffix": "%",
+              "color": "red",
+              "arrow": "down",
+              "kicker": "NOKIA SHARES, 11 FEBRUARY 2011",
+              "label": "The biggest one-day fall in more than a year and a half",
+              "sync": [
+                "14"
+              ]
+            }
+          }
+        },
+        {
+          "text": "And the timing was brutal. Nokia had just told the world that its current smartphones had no future, long before their replacements were ready.",
+          "visual": {
+            "pixabay": [
+              "video:197439"
+            ]
+          }
+        },
+        {
+          "text": "Who buys a phone that its own maker has given up on?",
+          "pause": 0.6,
+          "visual": {
+            "pixabay": [
+              "video:202987"
+            ]
+          }
+        },
+        {
+          "text": "That summer, Nokia released the N9, an elegant phone running new software of its own. Critics loved it. Nokia had already decided to abandon that software too.",
+          "visual": {
+            "graphic": {
+              "type": "date",
+              "kicker": "JUNE 2011",
+              "text": "NOKIA N9",
+              "sub": "Loved by critics. Its software was already abandoned."
+            }
+          }
+        },
+        {
+          "text": "The first Nokia Windows phone, the Lumia 800, went on sale in November 2011. Reviewers liked the design. But buyers had already chosen iPhone or Android, and many of the apps they wanted weren't on Windows.",
+          "visual": {
+            "commons": [
+              "File:Nokia Lumia 800 front.jpg"
+            ],
+            "motion": "fit",
+            "cuts": [
+              {
+                "at": "buyers",
+                "pixabay": [
+                  "video:83868"
+                ],
+                "people": true
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "The Fall",
+      "beats": [
+        {
+          "text": "2012 was the year the crown fell.",
+          "visual": {
+            "pixabay": [
+              "video:71914"
+            ]
+          }
+        },
+        {
+          "text": "In the first three months of the year, Samsung shipped 93 million phones. Nokia shipped 83 million. After fourteen years, Nokia was no longer the biggest phone maker in the world.",
+          "visual": {
+            "graphic": {
+              "type": "bars",
+              "kicker": "FIRST QUARTER OF 2012",
+              "title": "Phones shipped worldwide",
+              "items": [
+                {
+                  "label": "Samsung",
+                  "value": 93.5,
+                  "display": "93.5M",
+                  "color": "white"
+                },
+                {
+                  "label": "Nokia",
+                  "value": 82.7,
+                  "display": "82.7M",
+                  "color": "red"
+                }
+              ],
+              "source": "Strategy Analytics",
+              "sync": [
+                "Samsung",
+                "Nokia"
+              ]
+            }
+          }
+        },
+        {
+          "text": "Within weeks, all three major credit rating agencies had cut Nokia's debt to junk.",
+          "visual": {
+            "graphic": {
+              "type": "statement",
+              "lines": [
+                "Fitch, S&P and Moody's, April to June 2012",
+                "JUNK"
+              ],
+              "big": 1,
+              "color": "red",
+              "sync": [
+                "three",
+                "junk"
+              ]
+            }
+          }
+        },
+        {
+          "text": "In July, its shares fell below one euro fifty, for the first time since 1996. At the peak, they had been worth around 65.",
+          "visual": {
+            "graphic": {
+              "type": "counter",
+              "from": 65,
+              "to": 1.5,
+              "decimals": 2,
+              "prefix": "€",
+              "color": "red",
+              "arrow": "down",
+              "kicker": "NOKIA'S SHARE PRICE",
+              "label": "June 2000 peak to July 2012",
+              "sync": [
+                "1996"
+              ]
+            }
+          }
+        },
+        {
+          "text": "The company once worth 300 billion euros was now worth around 5 or 6 billion. Roughly 98 percent of its value had vanished.",
+          "visual": {
+            "graphic": {
+              "type": "bars",
+              "kicker": "NOKIA'S MARKET VALUE",
+              "title": "From peak to low",
+              "items": [
+                {
+                  "label": "June 2000",
+                  "value": 300,
+                  "display": "€300bn",
+                  "color": "gold"
+                },
+                {
+                  "label": "July 2012",
+                  "value": 5.7,
+                  "display": "~€5.7bn",
+                  "color": "red"
+                }
+              ],
+              "sync": [
+                "300",
+                "98"
+              ]
+            }
+          }
+        },
+        {
+          "text": "Nokia announced thousands of job cuts, closed factories, and even sold its famous headquarters, then rented it back.",
+          "visual": {
+            "commons": [
+              "File:Keilaniemi 20260917 – 3.jpg"
+            ],
+            "motion": "zoom_out"
+          }
+        },
+        {
+          "text": "Across the world, the line that had climbed for a decade was now in free fall.",
+          "visual": {
+            "graphic": {
+              "type": "chart",
+              "series": "nokia_phone_share",
+              "from": "1998-07",
+              "to": "2013-07",
+              "pre": "2008-07",
+              "color": "red",
+              "unit": "%",
+              "decimals": 1,
+              "ymin": 0,
+              "ymax": 45,
+              "yticks": [
+                0,
+                10,
+                20,
+                30,
+                40
+              ],
+              "kicker": "THE FALL",
+              "title": "Nokia's share of all mobile phones sold worldwide",
+              "source": "Source: Gartner (Dataquest to 2002). From 2010 Gartner counts all mobile devices.",
+              "annotations": [
+                {
+                  "date": "2007-07",
+                  "label": "iPhone launches"
+                },
+                {
+                  "date": "2011-07",
+                  "label": "Windows Phone deal"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "text": "On the third of September 2013, Nokia announced it would sell its entire phone business to Microsoft, for 5.44 billion euros.",
+          "visual": {
+            "graphic": {
+              "type": "counter",
+              "to": 5.44,
+              "decimals": 2,
+              "prefix": "€",
+              "suffix": " BILLION",
+              "color": "white",
+              "kicker": "3 SEPTEMBER 2013",
+              "label": "Microsoft buys Nokia's phone business, including a licence to its patents",
+              "sync": [
+                "5.44"
+              ]
+            }
+          }
+        },
+        {
+          "text": "Stephen Elop, who had come from Microsoft, went back to Microsoft with it. Some angry fans called him a Trojan horse.",
+          "visual": {
+            "commons": [
+              "File:Stephen Elop, executive vice president, Microsoft Devices Group, with his Lumia 640 XL (16950101379).jpg"
+            ],
+            "motion": "zoom_in",
+            "people": true
+          }
+        },
+        {
+          "text": "In April 2014, about 25,000 Nokia employees became Microsoft employees.",
+          "visual": {
+            "pixabay": [
+              "video:10874"
+            ]
+          }
+        },
+        {
+          "text": "It didn't work for Microsoft either. In 2015, it wrote off about 7.6 billion dollars, roughly the deal's whole value, and cut up to 7,800 jobs.",
+          "visual": {
+            "graphic": {
+              "type": "counter",
+              "to": 7.6,
+              "decimals": 1,
+              "prefix": "$",
+              "suffix": " BILLION",
+              "color": "red",
+              "arrow": "down",
+              "kicker": "MICROSOFT, JULY 2015",
+              "label": "Written off on the Nokia phone business, alongside up to 7,800 job cuts",
+              "sync": [
+                "7.6"
+              ]
+            }
+          }
+        },
+        {
+          "text": "Nokia's phone empire was gone.",
+          "pause": 1.0,
+          "visual": {
+            "pixabay": [
+              "video:63974"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Why Nokia Really Lost",
+      "beats": [
+        {
+          "text": "So why did Nokia lose? Online, you'll often see one quote that supposedly sums it up, said at the press conference announcing the sale to Microsoft.",
+          "visual": {
+            "pixabay": [
+              "video:122389"
+            ],
+            "people": true
+          }
+        },
+        {
+          "text": "We didn't do anything wrong, but somehow, we lost.",
+          "visual": {
+            "graphic": {
+              "type": "verdict",
+              "kicker": "THE FAMOUS QUOTE",
+              "claim": "We didn't do anything wrong, but somehow, we lost.",
+              "verdict": "No record",
+              "color": "gold",
+              "note": "No transcript, video or news report. It spread online years later.",
+              "sync": [
+                "wrong",
+                "transcript"
+              ]
+            }
+          }
+        },
+        {
+          "text": "There is no transcript, no video and no news report of anyone at Nokia saying it. The line seems to have spread online years later.",
+          "hold": true
+        },
+        {
+          "text": "And Nokia did make mistakes. So let's test the usual explanations, one by one.",
+          "visual": {
+            "pixabay": [
+              "video:377885"
+            ]
+          }
+        },
+        {
+          "text": "Explanation one: Nokia ignored the iPhone.",
+          "visual": {
+            "graphic": {
+              "type": "verdict",
+              "kicker": "EXPLANATION 1",
+              "claim": "Nokia ignored the iPhone",
+              "verdict": "Mostly false",
+              "color": "red",
+              "note": "It had built touchscreen prototypes years earlier; its own analysts raised the alarm in 2007",
+              "sync": [
+                "ignored",
+                "false"
+              ]
+            }
+          }
+        },
+        {
+          "text": "Mostly false. Nokia's engineers had built touchscreen phones years earlier, and its own analysts raised the alarm within weeks. Nokia saw the threat. It just couldn't move fast enough.",
+          "hold": true
+        },
+        {
+          "text": "Explanation two: Stephen Elop was a Trojan horse, sent to deliver Nokia to Microsoft.",
+          "visual": {
+            "graphic": {
+              "type": "verdict",
+              "kicker": "EXPLANATION 2",
+              "claim": "Elop was a Microsoft Trojan horse",
+              "verdict": "No evidence",
+              "color": "gold",
+              "note": "But killing Symbian before its replacement was ready made the fall much faster",
+              "sync": [
+                "Trojan",
+                "evidence"
+              ]
+            }
+          }
+        },
+        {
+          "text": "There's no evidence of that. Nokia's board backed the plan. But announcing the end of Symbian before its replacement was ready made the fall much faster.",
+          "hold": true
+        },
+        {
+          "text": "Explanation three: Nokia's software was too old.",
+          "visual": {
+            "graphic": {
+              "type": "verdict",
+              "kicker": "EXPLANATION 3",
+              "claim": "Nokia's software was too old",
+              "verdict": "True",
+              "color": "green",
+              "note": "A hardware champion fighting a software war",
+              "sync": [
+                "software",
+                "true"
+              ]
+            }
+          }
+        },
+        {
+          "text": "True. Nokia was a hardware champion fighting a software war, and Symbian couldn't be rebuilt fast enough.",
+          "hold": true
+        },
+        {
+          "text": "And explanation four: fear.",
+          "visual": {
+            "graphic": {
+              "type": "verdict",
+              "kicker": "EXPLANATION 4",
+              "claim": "A culture of fear",
+              "verdict": "True",
+              "color": "green",
+              "note": "Vuori and Huy, Administrative Science Quarterly, 2016",
+              "sync": [
+                "fear",
+                "true"
+              ]
+            }
+          }
+        },
+        {
+          "text": "Also true. Researchers from INSEAD and Aalto University interviewed dozens of Nokia's managers and engineers.",
+          "hold": true
+        },
+        {
+          "text": "They found that top managers, worried about investors and rivals, pushed middle managers for results without admitting how serious things were.",
+          "visual": {
+            "pixabay": [
+              "video:268230"
+            ],
+            "people": true
+          }
+        },
+        {
+          "text": "Middle managers, afraid of their bosses, kept bad news to themselves. So the people at the top kept believing Nokia's technology was better than it really was.",
+          "visual": {
+            "pixabay": [
+              "video:83875"
+            ],
+            "people": true
+          }
+        },
+        {
+          "text": "But underneath all four, there's a deeper reason.",
+          "pause": 0.6,
+          "visual": {
+            "pixabay": [
+              "video:6782"
+            ]
+          }
+        },
+        {
+          "text": "Nokia made its money from hundreds of millions of cheap, reliable phones. Betting everything on an unproven touchscreen computer meant attacking its own best business.",
+          "visual": {
+            "commons": [
+              "File:Nokia Singh (3074895130).jpg"
+            ],
+            "motion": "zoom_in",
+            "cuts": [
+              {
+                "at": "Betting",
+                "pixabay": [
+                  "video:131161"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "text": "Nokia didn't lose because it couldn't see the future. Its engineers had built pieces of it years before anyone else. It lost because it couldn't bring itself to destroy its own success to get there.",
+          "visual": {
+            "graphic": {
+              "type": "statement",
+              "lines": [
+                "THE SUCCESS TRAP",
+                "Nokia couldn't bring itself to replace its own best business"
+              ],
+              "big": 0,
+              "sync": [
+                "future",
+                "destroy"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": "After the Fall",
+      "beats": [
+        {
+          "text": "And yet, Nokia didn't die.",
+          "visual": {
+            "commons": [
+              "File:Nokia Kaapelitie 4 Oulu 20220227 01.jpg"
+            ],
+            "motion": "zoom_in"
+          }
+        },
+        {
+          "text": "What remained was the business almost nobody noticed: the masts, antennas and equipment that carry mobile calls and data.",
+          "visual": {
+            "pixabay": [
+              "video:37688"
+            ]
+          }
+        },
+        {
+          "text": "In 2013, Nokia bought Siemens out of their networks venture for 1.7 billion euros. Then it bought the French-American company Alcatel-Lucent, and with it, the legendary Bell Labs.",
+          "visual": {
+            "graphic": {
+              "type": "counter",
+              "to": 1.7,
+              "decimals": 1,
+              "prefix": "€",
+              "suffix": " BILLION",
+              "color": "gold",
+              "kicker": "NOKIA SIEMENS NETWORKS, 2013",
+              "label": "Nokia buys out Siemens's half of the networks venture",
+              "sync": [
+                "1.7"
+              ]
+            },
+            "cuts": [
+              {
+                "commons": [
+                  "File:Alcatel-Lucent Murray Hill.JPG"
+                ],
+                "motion": "pan_right",
+                "at": "Then"
+              }
+            ]
+          }
+        },
+        {
+          "text": "Today, with sales of nearly 20 billion euros in 2025, it's the world's second-largest maker of telecom equipment by one industry estimate, behind only Huawei.",
+          "visual": {
+            "graphic": {
+              "type": "bars",
+              "kicker": "FIRST HALF OF 2025",
+              "title": "Share of the world's telecom equipment market",
+              "items": [
+                {
+                  "label": "Huawei",
+                  "value": 31,
+                  "display": "31%",
+                  "color": "white"
+                },
+                {
+                  "label": "Nokia",
+                  "value": 13,
+                  "display": "13%",
+                  "color": "gold"
+                },
+                {
+                  "label": "Ericsson",
+                  "value": 12,
+                  "display": "12%",
+                  "color": "white"
+                },
+                {
+                  "label": "ZTE",
+                  "value": 10,
+                  "display": "10%",
+                  "color": "white"
+                }
+              ],
+              "source": "Dell'Oro Group",
+              "sync": [
+                "Today",
+                "second"
+              ]
+            }
+          }
+        },
+        {
+          "text": "And in October 2025, Nvidia invested a billion dollars in Nokia, to build mobile networks run by artificial intelligence. Nokia's shares jumped 21 percent in a single day.",
+          "visual": {
+            "graphic": {
+              "type": "counter",
+              "to": 21,
+              "prefix": "+",
+              "suffix": "%",
+              "color": "green",
+              "arrow": "up",
+              "kicker": "NOKIA SHARES, 28 OCTOBER 2025",
+              "label": "After Nvidia's $1 billion investment",
+              "sync": [
+                "21"
+              ]
+            }
+          }
+        },
+        {
+          "text": "As for the phones, in 2016 a new Finnish company, HMD, licensed the Nokia name, and a year later it brought back the 3310.",
+          "visual": {
+            "commons": [
+              "File:Nokia 3310 (38332701011).jpg"
+            ],
+            "motion": "zoom_in"
+          }
+        },
+        {
+          "text": "And as its phone business collapsed, Nokia helped thousands of departing employees start companies of their own. Around 400 new startups were born in Finland alone.",
+          "visual": {
+            "pixabay": [
+              "video:238419"
+            ]
+          }
+        },
+        {
+          "text": "Nokia's story is usually told as a fable about arrogance. It's really a warning about success.",
+          "visual": {
+            "pixabay": [
+              "video:57548"
+            ]
+          }
+        },
+        {
+          "text": "Remember that phone from the year 2000, with its colour touchscreen, finding restaurants and playing games? The future was already in Nokia's hands.",
+          "visual": {
+            "pixabay": [
+              "video:53774"
+            ],
+            "reuse": true
+          }
+        },
+        {
+          "text": "The hardest thing for any champion isn't seeing what's coming. It's being willing to give up what made you great, before someone else takes it from you.",
+          "pause": 1.0,
+          "visual": {
+            "pixabay": [
+              "video:2337"
+            ]
+          }
+        },
+        {
+          "text": "Which Nokia was your first phone? Tell us in the comments. And if you'd like more stories like this one, subscribe to Gilded Echo.",
+          "visual": {
+            "commons": [
+              "File:Nokia evolucion tamaño.jpg"
+            ],
+            "motion": "zoom_out"
+          }
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "slug": "the-touchscreen-nokia-hid",
+      "beats": [
+        0,
+        3
+      ],
+      "headline": "Nokia had a touchscreen\nphone in 2000",
+      "title": "Nokia Built a Touchscreen Phone Years Before the iPhone",
+      "description": "Around 2000, more than seven years before the iPhone, Nokia's designers showed off a colour touchscreen phone. Consumers never saw it.",
+      "cta": "So why did Nokia still lose? Watch the full documentary, linked below, to discover how it all unfolded."
+    },
+    {
+      "slug": "nokia-made-rubber-boots",
+      "beats": [
+        14,
+        18
+      ],
+      "headline": "Nokia used to make\nrubber boots",
+      "title": "Before Phones, Nokia Made Rubber Boots",
+      "description": "Paper, galoshes, car tyres, cables, televisions and gas masks: the strange first century of Nokia.",
+      "cta": "But that's only the beginning of the story. Watch the full documentary, linked below, to see how a paper mill conquered the phone world."
+    },
+    {
+      "slug": "the-burning-platform",
+      "beats": [
+        72,
+        77
+      ],
+      "headline": "The memo that\nshook Nokia",
+      "title": "The Burning Platform: The Memo That Shook Nokia",
+      "description": "February 2011: Nokia's new chief executive compares the company to a burning oil platform. Three days later, everything changed.",
+      "cta": "What happened next is even more dramatic. Watch the full documentary, linked below."
+    },
+    {
+      "slug": "the-quote-nobody-said",
+      "beats": [
+        96,
+        99
+      ],
+      "headline": "Nokia's CEO never\nsaid this",
+      "title": "The Famous Nokia Quote Nobody Actually Said",
+      "description": "\"We didn't do anything wrong, but somehow, we lost.\" It's everywhere online. There's no record anyone at Nokia said it.",
+      "cta": "So why did Nokia really lose? The full documentary, linked below, tests every explanation."
+    },
+    {
+      "slug": "best-selling-phone-ever",
+      "beats": [
+        44,
+        46
+      ],
+      "headline": "The best-selling\nphone of all time",
+      "title": "The Best-Selling Phone of All Time Wasn't an iPhone",
+      "description": "The Nokia 3310 was a legend. But the Nokia 1100 sold more than 250 million, more than any other phone ever made.",
+      "cta": "And then Nokia lost it all. Watch the full documentary, linked below, to find out how."
+    }
+  ],
+  "research": [
+    {
+      "claim": "Around 2000, a Nokia team showed a colour-touchscreen phone with a single button that found a restaurant, played a racing game and ordered lipstick, more than seven years before the iPhone went on sale.",
+      "beats": [
+        0,
+        1,
+        2
+      ],
+      "sources": [
+        {
+          "name": "A. Troianovski and S. Grundberg, \"Nokia's Bad Call on Smartphones\", The Wall Street Journal",
+          "url": "",
+          "published": "2012-07-18"
+        }
+      ],
+      "status": "verified",
+      "note": "Details as reported by the WSJ from former Nokia staff; no Nokia document is public.",
+      "event_date": "c. 2000"
+    },
+    {
+      "claim": "A few years later Nokia engineers built a touchscreen, internet-ready phone that management shelved over fears it would be a costly flop.",
+      "beats": [
+        3
+      ],
+      "sources": [
+        {
+          "name": "VentureBeat, Nokia had iPhone-like prototype in 2004 but killed it",
+          "url": "https://venturebeat.com/business/nokia-had-iphone-like-prototype-in-2004-but-killed-it",
+          "published": "2010-09-27"
+        },
+        {
+          "name": "SlashGear, Nokia's pre-emptive iPhone alternative axed in 2004",
+          "url": "https://www.slashgear.com/nokias-pre-emptive-iphone-alternative-axed-in-2004-claims-frustrated-ex-manager-27104366",
+          "published": ""
+        }
+      ],
+      "status": "qualified",
+      "note": "Based on a former Nokia manager's account (first reported by the New York Times, September 2010); Nokia did not publish the project.",
+      "event_date": "c. 2004"
+    },
+    {
+      "claim": "In 2007 Nokia sold about 38% of all mobile phones sold worldwide.",
+      "beats": [
+        4,
+        53
+      ],
+      "sources": [
+        {
+          "name": "Gartner via PhoneArena: record 1 billion phones sold in 2007",
+          "url": "https://www.phonearena.com/news/Record-1-billion-cell-phones-sold-in-2007_id2512",
+          "published": "2008-02"
+        }
+      ],
+      "status": "verified",
+      "note": "",
+      "event_date": "2007"
+    },
+    {
+      "claim": "Forbes put Nokia's chief executive on its 12 November 2007 cover under the question \"Can anyone catch the cell phone king?\"",
+      "beats": [
+        5
+      ],
+      "sources": [
+        {
+          "name": "NokiaMob: Forbes in 2007, can anyone catch Nokia?",
+          "url": "https://nokiamob.net/2017/11/12/forbes-in-2007-can-anyone-catch-nokia/",
+          "published": "2017-11-12"
+        }
+      ],
+      "status": "verified",
+      "note": "",
+      "event_date": "2007-11-12"
+    },
+    {
+      "claim": "On 3 September 2013 Nokia agreed to sell its phone business to Microsoft for 5.44 billion euros (including a patent licence).",
+      "beats": [
+        6,
+        91
+      ],
+      "sources": [
+        {
+          "name": "Microsoft: Microsoft to acquire Nokia's Devices & Services business",
+          "url": "https://news.microsoft.com/2013/09/03/microsoft-to-acquire-nokias-devices-services-business-license-nokias-patents-and-mapping-services/",
+          "published": "2013-09-03"
+        }
+      ],
+      "status": "verified",
+      "note": "",
+      "event_date": "2013-09-03"
+    },
+    {
+      "claim": "In 1865 Fredrik Idestam, a mining engineer, set up a groundwood pulp mill on the Tammerkoski rapids in Tampere; in 1868 a second mill near Nokia; in 1871 he and Leo Mechelin formed Nokia Ab.",
+      "beats": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "sources": [
+        {
+          "name": "Nokia Corporation, Our history",
+          "url": "https://www.nokia.com/about-us/company/our-history/",
+          "published": ""
+        },
+        {
+          "name": "Wikipedia, Fredrik Idestam (secondary)",
+          "url": "https://en.wikipedia.org/wiki/Fredrik_Idestam",
+          "published": ""
+        }
+      ],
+      "status": "verified",
+      "note": "",
+      "event_date": "1865-1871"
+    },
+    {
+      "claim": "Finland was then a Grand Duchy within the Russian Empire.",
+      "beats": [
+        11
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia, History of Nokia (secondary)",
+          "url": "https://en.wikipedia.org/wiki/History_of_Nokia",
+          "published": ""
+        }
+      ],
+      "status": "verified",
+      "note": "",
+      "event_date": "1865"
+    },
+    {
+      "claim": "In the early 1900s the Finnish Rubber Works moved to Nokia and sold galoshes and rubber boots under the Nokia name.",
+      "beats": [
+        15
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia, Nokian Footwear (secondary)",
+          "url": "https://en.wikipedia.org/wiki/Nokian_Footwear",
+          "published": ""
+        },
+        {
+          "name": "Nokia Corporation, Our history",
+          "url": "https://www.nokia.com/about-us/company/our-history/",
+          "published": ""
+        }
+      ],
+      "status": "verified",
+      "note": "Founded in Helsinki in 1898; production moved to Nokia from 1904.",
+      "event_date": "1904"
+    },
+    {
+      "claim": "The Finnish Cable Works was founded in 1912.",
+      "beats": [
+        16
+      ],
+      "sources": [
+        {
+          "name": "Nokia Corporation, Our history",
+          "url": "https://www.nokia.com/about-us/company/our-history/",
+          "published": ""
+        }
+      ],
+      "status": "verified",
+      "note": "",
+      "event_date": "1912"
+    },
+    {
+      "claim": "Paper, rubber and cable merged into Nokia Corporation in 1967.",
+      "beats": [
+        17
+      ],
+      "sources": [
+        {
+          "name": "Nokia Corporation, Our history",
+          "url": "https://www.nokia.com/about-us/company/our-history/",
+          "published": ""
+        }
+      ],
+      "status": "verified",
+      "note": "",
+      "event_date": "1967"
+    },
+    {
+      "claim": "The conglomerate made paper, boots, tyres, cables, televisions, computers and gas masks for the army.",
+      "beats": [
+        18
+      ],
+      "sources": [
+        {
+          "name": "Encyclopedia.com, Nokia Corporation company history",
+          "url": "https://encyclopedia.com/economics/encyclopedias-almanacs-transcripts-and-maps/nokia-corp",
+          "published": ""
+        },
+        {
+          "name": "Wikipedia, History of Nokia (secondary)",
+          "url": "https://en.wikipedia.org/wiki/History_of_Nokia",
+          "published": ""
+        }
+      ],
+      "status": "verified",
+      "note": "",
+      "event_date": "1960s-1980s"
+    },
+    {
+      "claim": "NMT, switched on in the Nordic countries from 1981, was the first mobile network that worked across national borders.",
+      "beats": [
+        20
+      ],
+      "sources": [
+        {
+          "name": "Ericsson history: The launch of NMT",
+          "url": "https://www.ericsson.com/en/about-us/history/changing-the-world/the-nordics-take-charge/the-launch-of-nmt",
+          "published": ""
+        }
+      ],
+      "status": "verified",
+      "note": "",
+      "event_date": "1981"
+    },
+    {
+      "claim": "Mobira made early car phones; the 1987 Mobira Cityman weighed about 800 g and cost 24,000 Finnish marks (roughly 9,000 euros today).",
+      "beats": [
+        21,
+        22
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia, Mobira Cityman 900 (secondary)",
+          "url": "https://en.wikipedia.org/wiki/Mobira_Cityman_900",
+          "published": ""
+        },
+        {
+          "name": "Science Museum Group collection: Mobira",
+          "url": "https://collection.sciencemuseumgroup.org.uk/people/cp37675",
+          "published": ""
+        },
+        {
+          "name": "Statistics Finland, money value coefficients",
+          "url": "https://stat.fi/til/khi/2019/khi_2019_2020-01-16_tau_001.pdf",
+          "published": ""
+        }
+      ],
+      "status": "qualified",
+      "note": "Price conversion is approximate (Statistics Finland coefficient).",
+      "event_date": "1987"
+    },
+    {
+      "claim": "During his October 1989 state visit to Finland, Mikhail Gorbachev used a Mobira Cityman to call Moscow, and the phone became known as \"the Gorba\".",
+      "beats": [
+        23
+      ],
+      "sources": [
+        {
+          "name": "Windows/Nokia Conversations blog: Nokia World 1987, the rise of the yuppie",
+          "url": "https://blogs.windows.com/devices/2011/10/13/nokia-world-1987-the-rise-of-the-yuppie/",
+          "published": ""
+        },
+        {
+          "name": "Wikipedia, Mobira Cityman 900 (secondary)",
+          "url": "https://en.wikipedia.org/wiki/Mobira_Cityman_900",
+          "published": ""
+        }
+      ],
+      "status": "qualified",
+      "note": "Some retellings date the photograph to 1987, but Gorbachev's state visit to Finland was in October 1989; the narration follows the 1989 visit.",
+      "event_date": "1989-10"
+    },
+    {
+      "claim": "CEO Kari Kairamo expanded Nokia into consumer electronics by buying television and computer makers, and took his own life in December 1988.",
+      "beats": [
+        24,
+        25
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia, Kari Kairamo (secondary)",
+          "url": "https://en.wikipedia.org/wiki/Kari_Kairamo",
+          "published": ""
+        },
+        {
+          "name": "Yle archive",
+          "url": "https://yle.fi/a/3-6182380",
+          "published": ""
+        }
+      ],
+      "status": "verified",
+      "note": "Handled briefly and without detail, following safe-messaging practice.",
+      "event_date": "1988-12"
+    },
+    {
+      "claim": "After the Soviet Union collapsed, Finland's unemployment rose from about 3% in 1990 to about 17% in 1994.",
+      "beats": [
+        27,
+        28
+      ],
+      "sources": [
+        {
+          "name": "Statistics Finland, labour force survey time series",
+          "url": "https://otos.stat.fi/bitstreams/059ef888-1ffb-4fc3-b9c6-d5e2cfe39655/download",
+          "published": ""
+        },
+        {
+          "name": "Wikipedia, Early 1990s depression in Finland (secondary)",
+          "url": "https://en.wikipedia.org/wiki/Early_1990s_depression_in_Finland",
+          "published": ""
+        }
+      ],
+      "status": "qualified",
+      "note": "Annual averages, rounded.",
+      "event_date": "1990-1994"
+    },
+    {
+      "claim": "In 1991 Nokia's main Finnish shareholders offered their stakes (in effect the company) to Ericsson, which declined, not wanting the television business.",
+      "beats": [
+        29,
+        30
+      ],
+      "sources": [
+        {
+          "name": "Ericsson history: Nokia for sale",
+          "url": "https://www.ericsson.com/en/about-us/history/changing-the-world/world-leadership/nokia-for-sale",
+          "published": ""
+        },
+        {
+          "name": "Ericsson history: Too great a risk",
+          "url": "https://www.ericsson.com/en/about-us/history/changing-the-world/world-leadership/too-great-a-risk",
+          "published": ""
+        }
+      ],
+      "status": "verified",
+      "note": "",
+      "event_date": "1991"
+    },
+    {
+      "claim": "About ten years later Ericsson moved its handset business into a joint venture with Sony.",
+      "beats": [
+        31
+      ],
+      "sources": [
+        {
+          "name": "Ericsson history: Too great a risk",
+          "url": "https://www.ericsson.com/en/about-us/history/changing-the-world/world-leadership/too-great-a-risk",
+          "published": ""
+        }
+      ],
+      "status": "verified",
+      "note": "Sony Ericsson was formed in 2001.",
+      "event_date": "2001"
+    },
+    {
+      "claim": "On 1 July 1991, former prime minister Harri Holkeri made the world's first GSM call, from Helsinki to the deputy mayor of Tampere, on a Nokia phone over the Radiolinja network built with Nokia equipment.",
+      "beats": [
+        32,
+        33,
+        34
+      ],
+      "sources": [
+        {
+          "name": "Android Authority: the first 2G GSM phone call",
+          "url": "https://www.androidauthority.com/first-2g-gsm-phone-call-1637114/",
+          "published": ""
+        },
+        {
+          "name": "The Next Web: 20 years ago today the first GSM call was made",
+          "url": "https://thenextweb.com/mobile/2011/07/01/20-years-ago-today-the-first-gsm-phone-call-was-made/",
+          "published": "2011-07-01"
+        }
+      ],
+      "status": "verified",
+      "note": "Holkeri's term as prime minister ended in April 1991, so \"former\" is correct; the call was made in Helsinki.",
+      "event_date": "1991-07-01"
+    },
+    {
+      "claim": "In 1992 the board appointed Jorma Ollila, 41, head of the mobile phone business, as chief executive; Nokia sold off its other businesses to focus on telecommunications.",
+      "beats": [
+        35,
+        36,
+        37
+      ],
+      "sources": [
+        {
+          "name": "Encyclopedia.com, Ollila, Jorma 1950-",
+          "url": "https://encyclopedia.com/economics/news-wires-white-papers-and-books/ollila-jorma-1950",
+          "published": ""
+        },
+        {
+          "name": "Nokia Corporation, Our history",
+          "url": "https://www.nokia.com/about-us/company/our-history/",
+          "published": ""
+        }
+      ],
+      "status": "verified",
+      "note": "",
+      "event_date": "1992"
+    },
+    {
+      "claim": "The 1994 Nokia 2110 introduced the Nokia tune, from Francisco Tarrega's 1902 Gran Vals; by one 2009 estimate it was heard 1.8 billion times a day.",
+      "beats": [
+        38,
+        39
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia, Nokia tune (secondary, citing Nokia)",
+          "url": "https://en.wikipedia.org/wiki/Nokia_tune",
+          "published": ""
+        }
+      ],
+      "status": "qualified",
+      "note": "1.8 billion is Nokia's own 2009 estimate.",
+      "event_date": "1994"
+    },
+    {
+      "claim": "Snake, written by Nokia engineer Taneli Armanto, first appeared on the Nokia 6110 in late 1997.",
+      "beats": [
+        41
+      ],
+      "sources": [
+        {
+          "name": "It's Nice That: Taneli Armanto and the history of Snake",
+          "url": "https://itsnicethat.com/features/taneli-armanto-the-history-of-snake-design-legacies-230221",
+          "published": ""
+        },
+        {
+          "name": "Microsoft Devices blog: 10 facts about Snake",
+          "url": "https://blogs.windows.com/devices/2012/02/02/snake-charmed-10-fascinating-facts-about-the-worlds-most-popular-game/",
+          "published": "2012-02-02"
+        }
+      ],
+      "status": "verified",
+      "note": "The animation on screen is an original illustration.",
+      "event_date": "1997"
+    },
+    {
+      "claim": "In 1998 Nokia overtook Motorola as the largest phone maker and kept the lead for fourteen years, until Samsung passed it in early 2012.",
+      "beats": [
+        42,
+        85
+      ],
+      "sources": [
+        {
+          "name": "Computerworld: global mobile phone sales grew 65 percent in 1999 (Gartner/Dataquest)",
+          "url": "https://www2.computerworld.com.au/article/print/92126/global_mobile_phone_sales_grew_65_percent_99/",
+          "published": ""
+        },
+        {
+          "name": "Bloomberg: Samsung overtakes Nokia as world's biggest phone vendor",
+          "url": "https://www.bloomberg.com/news/articles/2012-04-27/samsung-overtakes-nokia-as-world-s-biggest-phone-vendor",
+          "published": "2012-04-27"
+        }
+      ],
+      "status": "verified",
+      "note": "",
+      "event_date": "1998-2012"
+    },
+    {
+      "claim": "The Nokia 3210 sold around 160 million units and the 3310 around 126 million; the Nokia 1100 sold more than 250 million, the best-selling phone of all time.",
+      "beats": [
+        44,
+        45
+      ],
+      "sources": [
+        {
+          "name": "Guinness World Records: best-selling mobile phone",
+          "url": "https://www.guinnessworldrecords.com/world-records/106742-biggest-selling-mobile-phone",
+          "published": ""
+        },
+        {
+          "name": "Wikipedia, Nokia 3310 (secondary)",
+          "url": "https://en.wikipedia.org/wiki/Nokia_3310",
+          "published": ""
+        }
+      ],
+      "status": "qualified",
+      "note": "Lifetime sales figures are approximate and come from Nokia statements.",
+      "event_date": "1999-2009"
+    },
+    {
+      "claim": "In June 2000 Nokia's shares peaked at around 65 euros, valuing it at about 300 billion euros, the most valuable company in Europe.",
+      "beats": [
+        47,
+        87
+      ],
+      "sources": [
+        {
+          "name": "ITWeb: Nokia soars to become Europe's highest valued company",
+          "url": "https://itweb.co.za/article/nokia-soars-to-become-europes-highest-valued-company/8OKdWqDEeWGvbznQ",
+          "published": ""
+        },
+        {
+          "name": "Helsinki Times: Nokia continues rise on the stock market",
+          "url": "https://www.helsinkitimes.fi/business/3197-nokia-continues-rise-on-the-stock-market.html",
+          "published": ""
+        }
+      ],
+      "status": "qualified",
+      "note": "Peak value figures vary slightly by source and day.",
+      "event_date": "2000-06"
+    },
+    {
+      "claim": "In 2000 Nokia accounted for about 4% of Finland's GDP, close to a quarter of exports and about half of that year's economic growth.",
+      "beats": [
+        48
+      ],
+      "sources": [
+        {
+          "name": "ETLA, Nokia and Finland in a Sea of Change (B244)",
+          "url": "https://www.etla.fi/wp-content/uploads/2012/09/B244.pdf",
+          "published": "2010"
+        }
+      ],
+      "status": "qualified",
+      "note": "Rounded ETLA estimates.",
+      "event_date": "2000"
+    },
+    {
+      "claim": "Nokia launched the Communicator, one of the first smartphones, in 1996.",
+      "beats": [
+        50
+      ],
+      "sources": [
+        {
+          "name": "Nokia Corporation, Our history",
+          "url": "https://www.nokia.com/about-us/company/our-history/",
+          "published": ""
+        }
+      ],
+      "status": "verified",
+      "note": "",
+      "event_date": "1996"
+    },
+    {
+      "claim": "In 2007 Symbian phones were almost half of all smartphones sold (Nokia 49.4%), falling to 43.7% in 2008.",
+      "beats": [
+        51,
+        68
+      ],
+      "sources": [
+        {
+          "name": "Gartner smartphone vendor table, Q4 2008 release (2007 and 2008 shares)",
+          "url": "https://prwire.com.au/pr/12264/gartner-says-worldwide-smartphone-sales-reached-its-lowest-growth-rate-with-3-7-per-cent-increase-in-fourth-quarter-of-200",
+          "published": "2009-03-12"
+        }
+      ],
+      "status": "verified",
+      "note": "",
+      "event_date": "2007-2008"
+    },
+    {
+      "claim": "In 2007 Nokia sold 437 million devices with net sales of more than 51 billion euros.",
+      "beats": [
+        52,
+        59
+      ],
+      "sources": [
+        {
+          "name": "Nokia Q4 and full-year 2007 results (SEC Form 6-K)",
+          "url": "https://www.sec.gov/Archives/edgar/data/924613/000110465908004275/a08-3602_16k.htm",
+          "published": "2008-01-24"
+        }
+      ],
+      "status": "verified",
+      "note": "",
+      "event_date": "2007"
+    },
+    {
+      "claim": "Steve Jobs introduced the iPhone in San Francisco on 9 January 2007; Apple sold about 3.7 million in 2007; the first iPhone used the slower EDGE network and could not send picture messages.",
+      "beats": [
+        56,
+        57,
+        58,
+        59
+      ],
+      "sources": [
+        {
+          "name": "Fortune: iPhone sales grew 245% in 2008 (Gartner)",
+          "url": "https://fortune.com/2009/03/12/iphone-sales-grew-245-in-2008-gartner",
+          "published": "2009-03-12"
+        }
+      ],
+      "status": "qualified",
+      "note": "Calendar-2007 unit count is a Gartner estimate.",
+      "event_date": "2007-01-09"
+    },
+    {
+      "claim": "A confidential 2007 Nokia report on the iPhone warned: \"Urgent action needed to prevent further erosion of this position.\"",
+      "beats": [
+        60,
+        61
+      ],
+      "sources": [
+        {
+          "name": "Computerworld: What Nokia was thinking when Apple introduced the iPhone (Aalto University Nokia Design Archive)",
+          "url": "https://www.computerworld.com/article/3803214/what-nokia-was-thinking-when-apple-introduced-iphone-in-2007.html",
+          "published": "2025-01-15"
+        }
+      ],
+      "status": "verified",
+      "note": "",
+      "event_date": "2007"
+    },
+    {
+      "claim": "Google unveiled Android in November 2007; the first Android phone went on sale in 2008. Nokia's 5800 touchscreen phone was announced in October 2008 and the 2009 N97 was criticised for its software.",
+      "beats": [
+        63,
+        64,
+        65,
+        66
+      ],
+      "sources": [
+        {
+          "name": "GSMArena: a brief look at Nokia's history",
+          "url": "https://m.gsmarena.com/the_rise_dominance_and_epic_fall__a_brief_look_at_nokias_history-news-13460.php",
+          "published": ""
+        }
+      ],
+      "status": "qualified",
+      "note": "Review criticism of the N97 is a characterisation of contemporary reviews.",
+      "event_date": "2007-2009"
+    },
+    {
+      "claim": "In September 2010 Nokia appointed Stephen Elop, a Canadian Microsoft executive, its first non-Finnish chief executive.",
+      "beats": [
+        71
+      ],
+      "sources": [
+        {
+          "name": "Softpedia: Nokia gets new President and CEO Stephen Elop",
+          "url": "https://news.softpedia.com/news/Nokia-Gets-New-President-and-CEO-Stephen-Elop-155828.shtml",
+          "published": "2010-09-10"
+        }
+      ],
+      "status": "verified",
+      "note": "",
+      "event_date": "2010-09-10"
+    },
+    {
+      "claim": "Elop's February 2011 \"burning platform\" memo, quoted verbatim, leaked in full.",
+      "beats": [
+        72,
+        73,
+        74,
+        75,
+        76,
+        77
+      ],
+      "sources": [
+        {
+          "name": "Stephen Elop, Burning Platform memo, full text via Engadget",
+          "url": "https://www.engadget.com/2011/02/08/nokia-ceo-stephen-elop-rallies-troops-in-brutally-honest-burnin/",
+          "published": "2011-02-08"
+        }
+      ],
+      "status": "verified",
+      "note": "Quotes are verbatim from the published memo; the oil-platform story is Elop's own framing.",
+      "event_date": "2011-02-08"
+    },
+    {
+      "claim": "On 11 February 2011 Nokia announced it would adopt Windows Phone; its shares fell 14% that day.",
+      "beats": [
+        78,
+        79
+      ],
+      "sources": [
+        {
+          "name": "Bloomberg: Nokia joins forces with Microsoft",
+          "url": "https://www.bloomberg.com/news/2011-02-11/nokia-joins-forces-with-microsoft-to-challenge-dominance-of-apple-google.html",
+          "published": "2011-02-11"
+        }
+      ],
+      "status": "verified",
+      "note": "",
+      "event_date": "2011-02-11"
+    },
+    {
+      "claim": "The Lumia 800, Nokia's first Windows phone, went on sale in November 2011.",
+      "beats": [
+        83
+      ],
+      "sources": [
+        {
+          "name": "GSMArena: Nokia Lumia 800 to hit the UK on November 16",
+          "url": "https://m.gsmarena.com/news.php3/nokia_lumia_800_to_hit_the_uk_on_november_16-news-3309.php",
+          "published": ""
+        }
+      ],
+      "status": "verified",
+      "note": "",
+      "event_date": "2011-11"
+    },
+    {
+      "claim": "Fitch, Standard & Poor's and Moody's cut Nokia's debt to junk between April and June 2012.",
+      "beats": [
+        86
+      ],
+      "sources": [
+        {
+          "name": "Bloomberg: Nokia debt rating cut to junk at Fitch",
+          "url": "https://www.bloomberg.com/news/articles/2012-04-24/nokia-debt-rating-cut-to-junk-at-fitch",
+          "published": "2012-04-24"
+        },
+        {
+          "name": "Bloomberg: Nokia debt cut to junk by S&P",
+          "url": "https://www.bloomberg.com/news/articles/2012-04-27/nokia-debt-cut-to-junk-by-s-p-days-after-fitch-s-downgrade-1-",
+          "published": "2012-04-27"
+        },
+        {
+          "name": "BusinessTech: Moody's cuts Nokia rating to junk",
+          "url": "https://businesstech.co.za/news/general/15587/moodys-cuts-nokia-rating-to-junk/",
+          "published": ""
+        }
+      ],
+      "status": "verified",
+      "note": "",
+      "event_date": "2012-04/06"
+    },
+    {
+      "claim": "In July 2012 Nokia's shares fell below 1.50 euros for the first time since 1996; its market value fell to around 5-6 billion euros, roughly 98% below the peak.",
+      "beats": [
+        87,
+        88
+      ],
+      "sources": [
+        {
+          "name": "Computing: Nokia shares slump to lowest price since 1996",
+          "url": "https://www.computing.co.uk/news/2190090/nokia-shares-slump-lowest-price-1996",
+          "published": "2012-07"
+        }
+      ],
+      "status": "qualified",
+      "note": "Percentage computed from the peak value claim above.",
+      "event_date": "2012-07"
+    },
+    {
+      "claim": "Microsoft completed the deal in April 2014 (about 25,000 Nokia employees transferred) and in July 2015 wrote off about 7.6 billion dollars with up to 7,800 job cuts.",
+      "beats": [
+        93,
+        94
+      ],
+      "sources": [
+        {
+          "name": "Microsoft: officially welcomes the Nokia Devices and Services business",
+          "url": "https://news.microsoft.com/europe/2014/04/25/microsoft-officially-welcomes-the-nokia-devices-and-services-business/",
+          "published": "2014-04-25"
+        },
+        {
+          "name": "Fortune: Microsoft layoffs and Nokia write-down",
+          "url": "https://dc.fortune.com/2015/07/08/microsoft-layoffs",
+          "published": "2015-07-08"
+        }
+      ],
+      "status": "verified",
+      "note": "",
+      "event_date": "2014-2015"
+    },
+    {
+      "claim": "The quote \"We didn't do anything wrong, but somehow, we lost\", attributed online to Nokia's CEO at the 2013 Microsoft deal press conference, has no transcript, video or contemporary news record.",
+      "beats": [
+        96,
+        97,
+        98
+      ],
+      "sources": [
+        {
+          "name": "Microsoft: Microsoft to acquire Nokia's Devices & Services business",
+          "url": "https://news.microsoft.com/2013/09/03/microsoft-to-acquire-nokias-devices-services-business-license-nokias-patents-and-mapping-services/",
+          "published": "2013-09-03"
+        }
+      ],
+      "status": "disputed",
+      "note": "Absence of evidence after searching contemporary coverage; the narration presents it as unattested, not as false testimony.",
+      "event_date": "2013-09-03"
+    },
+    {
+      "claim": "Researchers interviewing dozens of Nokia managers and engineers found that fear and distorted bad-news flow between top and middle managers slowed Nokia's response.",
+      "beats": [
+        106,
+        107,
+        108,
+        109
+      ],
+      "sources": [
+        {
+          "name": "T. O. Vuori and Q. N. Huy, \"Distributed Attention and Shared Emotions in the Innovation Process: How Nokia Lost the Smartphone Battle\", Administrative Science Quarterly 61(1)",
+          "url": "https://mycourses.aalto.fi/pluginfile.php/898294/mod_folder/content/0/VuoriHuy.pdf",
+          "published": "2016"
+        },
+        {
+          "name": "Aalto University: Nokia analysis made it to top publication",
+          "url": "https://www.aalto.fi/en/news/nokia-analysis-made-it-to-top-publication-in-organisational-and-managerial-research",
+          "published": ""
+        }
+      ],
+      "status": "verified",
+      "note": "",
+      "event_date": "2016"
+    },
+    {
+      "claim": "The verdicts on the four popular explanations (and \"the success trap\") are the documentary's own analysis, based on the sources above.",
+      "beats": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        110,
+        111,
+        112
+      ],
+      "sources": [
+        {
+          "name": "T. O. Vuori and Q. N. Huy, \"Distributed Attention and Shared Emotions in the Innovation Process: How Nokia Lost the Smartphone Battle\", Administrative Science Quarterly 61(1)",
+          "url": "https://mycourses.aalto.fi/pluginfile.php/898294/mod_folder/content/0/VuoriHuy.pdf",
+          "published": "2016"
+        },
+        {
+          "name": "A. Troianovski and S. Grundberg, \"Nokia's Bad Call on Smartphones\", The Wall Street Journal",
+          "url": "",
+          "published": "2012-07-18"
+        },
+        {
+          "name": "Stephen Elop, Burning Platform memo, full text via Engadget",
+          "url": "https://www.engadget.com/2011/02/08/nokia-ceo-stephen-elop-rallies-troops-in-brutally-honest-burnin/",
+          "published": "2011-02-08"
+        }
+      ],
+      "status": "qualified",
+      "note": "Interpretation: analysts and historians weigh these causes differently.",
+      "event_date": ""
+    },
+    {
+      "claim": "In 2013 Nokia bought Siemens out of Nokia Siemens Networks for 1.7 billion euros, then acquired Alcatel-Lucent including Bell Labs (completed 2016).",
+      "beats": [
+        115
+      ],
+      "sources": [
+        {
+          "name": "Nokia press release: Nokia to fully acquire Siemens' stake in NSN",
+          "url": "https://nokia.com/about-us/news/releases/2013/07/01/nokia-to-fully-acquire-siemens-stake-in-nokia-siemens-networks",
+          "published": "2013-07-01"
+        }
+      ],
+      "status": "verified",
+      "note": "",
+      "event_date": "2013-2016"
+    },
+    {
+      "claim": "Nokia's 2025 net sales were nearly 20 billion euros; by Dell'Oro's first-half 2025 estimate it was the second-largest telecom equipment maker (Huawei 31%, Nokia 13%, Ericsson 12%, ZTE 10%).",
+      "beats": [
+        116
+      ],
+      "sources": [
+        {
+          "name": "Nokia FY2025 results (SEC Form 6-K)",
+          "url": "https://www.sec.gov/Archives/edgar/data/924613/000110465926024172/tm268130d1_ex99-1.htm",
+          "published": "2026-01-29"
+        },
+        {
+          "name": "TelecomLead: Huawei hikes share in global telecom equipment market in 1H 2025 (Dell'Oro)",
+          "url": "https://telecomlead.com/telecom-equipment/huawei-hikes-share-in-global-telecom-equipment-market-in-first-half-of-2025-delloro-122926",
+          "published": ""
+        }
+      ],
+      "status": "qualified",
+      "note": "Market shares are one industry estimate.",
+      "event_date": "2025"
+    },
+    {
+      "claim": "On 28 October 2025 Nvidia announced a 1 billion dollar investment in Nokia for AI-native mobile networks; Nokia's shares rose about 21% that day.",
+      "beats": [
+        117
+      ],
+      "sources": [
+        {
+          "name": "GSMArena: Nvidia makes USD 1 billion investment in Nokia",
+          "url": "https://m.gsmarena.com/nvidia_nokia_usd_1_billion_investment-news-70072.php",
+          "published": ""
+        },
+        {
+          "name": "IEEE ComSoc Technology Blog: Nvidia pays $1 billion for a stake in Nokia",
+          "url": "https://techblog.comsoc.org/2025/10/28/nvidia-pays-1-billion-for-a-stake-in-nokia-to-collaborate-on-ai-networking-solutions/",
+          "published": "2025-10-28"
+        }
+      ],
+      "status": "verified",
+      "note": "",
+      "event_date": "2025-10-28"
+    },
+    {
+      "claim": "In 2016 HMD Global licensed the Nokia phone brand and relaunched the 3310 in 2017; Nokia's Bridge programme helped departing staff found around 400 startups in Finland.",
+      "beats": [
+        118,
+        119
+      ],
+      "sources": [
+        {
+          "name": "Android Central: HMD Global",
+          "url": "https://androidcentral.com/phones/nokia-manufacturer-hmd-global-making-its-own-phones",
+          "published": ""
+        },
+        {
+          "name": "BGR: Nokia layoffs led to new companies",
+          "url": "https://www.bgr.com/general/nokia-layoffs-new-companies/",
+          "published": ""
+        }
+      ],
+      "status": "qualified",
+      "note": "The startup count is an approximate figure reported for Finland.",
+      "event_date": "2011-2017"
+    }
+  ],
+  "title_candidates": [
+    "How Nokia Lost Its Empire",
+    "Nokia Saw the Future First. So Why Did It Lose?",
+    "The Rise and Fall of Nokia",
+    "Why Nokia Really Lost to the iPhone",
+    "Nokia Built a Touchscreen Phone in 2000. Then It Lost the Phone War",
+    "How the World's Biggest Phone Maker Fell in Six Years",
+    "From Rubber Boots to 4 in 10 Phones: The Nokia Story",
+    "The Memo That Exposed Nokia's Crisis",
+    "Nokia: Too Successful to Change",
+    "What Really Killed Nokia's Phone Business?"
+  ],
+  "thumbnail_concepts": [
+    {
+      "file": "thumbnail_A_4_in_10.jpg",
+      "text": "4 IN 10 PHONES / WERE NOKIAS",
+      "pair_title": "How Nokia Lost Its Empire",
+      "image": "Four 1990s Nokia handsets in colourful covers (CC0 photo, Bohdan Bazooka)",
+      "prompt": "Close, warm-lit product photograph of four 1990s Nokia candy-bar phones with antennas standing in a row on a dark wooden shelf, shallow depth of field, strong contrast, space on the left third for bold text, 16:9",
+      "appeal": "Instant nostalgia and recognition; the number tells viewers how big the empire was, the title says it was lost."
+    },
+    {
+      "file": "thumbnail_B_7_years.jpg",
+      "text": "NOKIA HAD IT / 7 YEARS EARLIER",
+      "pair_title": "Nokia Saw the Future First. So Why Did It Lose?",
+      "image": "Steve Jobs on stage at the January 2007 iPhone launch (CC BY 2.0, Blake Patterson)",
+      "prompt": "Wide stage photograph of a keynote presenter in a black turtleneck below a huge projected product name, dark auditorium, audience phones raised in silhouette, cool blue light, text space on the left, 16:9",
+      "appeal": "A surprising, verifiable twist (WSJ: a Nokia touchscreen prototype more than seven years before the iPhone) set against the most famous phone launch in history."
+    },
+    {
+      "file": "thumbnail_C_burning.jpg",
+      "text": "THE BURNING / PLATFORM",
+      "pair_title": "The Rise and Fall of Nokia",
+      "image": "Stephen Elop on stage before a giant NOKIA logo, audience in silhouette (CC BY 2.0, Maurizio Pesce)",
+      "prompt": "Low-angle event photograph of a lone executive on a dark stage in front of a huge glowing blue NOKIA logo, crowd silhouettes in the foreground, high contrast, text space on the left, 16:9",
+      "appeal": "Names the most famous corporate memo in tech history; curiosity for people who half-remember it."
+    }
+  ],
+  "pinned_comment": "Which Nokia was your first phone, and did you ever beat your own Snake high score? 🐍\n\nOne thing we checked: the famous line \"We didn't do anything wrong, but somehow, we lost\" has no transcript, video or news report behind it. If you have a primary source, share it below and we'll correct the record.",
+  "community_post": "In 2000, a Nokia team showed a touchscreen phone that could find a restaurant, play a racing game and order lipstick. Seven years later Apple launched the iPhone, and six years after that Nokia sold its phone business to Microsoft.\n\nOur new documentary follows Nokia from a paper mill on a Finnish river to 4 in 10 of the world's phones, and asks why the company that saw the future first still lost it.\n\nWhat was your first Nokia?\n- 3310\n- 1100\n- 3210\n- Another model",
+  "end_screen": {
+    "video": "2008: The Year the World Almost Went Bankrupt",
+    "why": "Same audience (business collapse, corporate decision-making), and an existing Gilded Echo upload.",
+    "elements": [
+      "Best for viewer or the 2008 documentary, last 20 seconds",
+      "Subscribe button"
+    ]
+  },
+  "playlist": "Corporate Rise and Fall",
+  "related_documentaries": [
+    "Why BlackBerry Collapsed",
+    "The Rise and Fall of Kodak",
+    "How Ericsson Survived the Phone Wars",
+    "2008: The Year the World Almost Went Bankrupt"
+  ],
+  "publish": {
+    "documentary": "2026-12-11 14:00 UTC",
+    "shorts_start": "2026-12-12",
+    "shorts_time": "14:00 UTC",
+    "note": "Wednesday was the planned Nokia slot; it is ready a day late, so it goes out on the next day after human review. One Short per day follows, each linked to the documentary with Related video."
+  },
+  "editorial_review": {
+    "story": {
+      "score": 13,
+      "note": "Cold open on the hidden touchscreen prototype; clear central question; myth-testing verdict chapter gives original analysis. Middle chapter (King of the World) is figure-heavy."
+    },
+    "retention": {
+      "score": 13,
+      "note": "Hook lands in the first 10 s. Measured: a visual change every ~6 s on average (130 shots, chapter cards and cued graphic reveals); long still shots were split with cuts on spoken words, and the longest holds (about 13 s) are moving footage, a verdict card being read, and the closing call to action. Pattern interrupts: charts, verdict stamps, counters, a Snake animation."
+    },
+    "cinematic": {
+      "score": 12,
+      "note": "Full-frame 1080p30, consistent grade, but the Finnish history leans on still archival photos; no freely licensed moving archival footage of Nokia exists."
+    },
+    "relevance": {
+      "score": 8,
+      "note": "Every shot is a named, exact asset matched to its line; real people shown where photos exist (Idestam, Mechelin, Tarrega, Kairamo, Holkeri, Ollila, Gorbachev, Jobs, Elop, Ballmer). Illustrative stock (engineers, shoppers, smartphone users) is used for abstract beats and is disclosed as illustrative."
+    },
+    "sound": {
+      "score": 9,
+      "note": "Consistent AI narration with lexicon for Finnish names; original score follows the chapter moods; loudness normalised to -14 LUFS."
+    },
+    "packaging": {
+      "score": 8,
+      "note": "Three accurate title and thumbnail pairs built from licensed real photos; no fabricated headlines or invented statistics."
+    }
+  }
+}

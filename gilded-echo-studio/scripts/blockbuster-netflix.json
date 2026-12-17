@@ -1,0 +1,2232 @@
+{
+ "schema_version": 1,
+ "slug": "blockbuster-fought-back",
+ "title": "How Blockbuster Lost Everything to Netflix",
+ "voice": "bm_george",
+ "speed": 0.95,
+ "lexicon": {
+  "Antioco": "æntiˈOkO",
+  "Icahn": "ˈIkɑn",
+  "Huizenga": "hˈIzɪŋɡə"
+ },
+ "topic_terms": "Blockbuster|Netflix|video|DVD|rental|Redbox|Hastings|Randolph",
+ "score": {
+  "style": "investigative",
+  "energy": 0.55,
+  "moods": [
+   "hook",
+   "curious",
+   "build",
+   "struggle",
+   "crisis",
+   "struggle",
+   "resolve",
+   "resolve"
+  ]
+ },
+ "music_volume": 0.2,
+ "music_credit": "Original procedural instrumental score by Gilded Echo Studio.",
+ "disclosure": "AI-assisted script research and synthetic narration (Kokoro). Original procedural music, explanatory graphics and cartoon illustrations: the cartoon scenes are labelled \"ILLUSTRATION\" on screen and use generic figures, not likenesses of real people. Stock footage is atmosphere, not a record of the events described. Dated photographs are shown with their dates.",
+ "summary": "Blockbuster did not simply ignore Netflix. It launched online rental, abolished late fees and built Total Access, which cost Netflix subscribers in 2007. Then the spending stopped. Using company filings and the participants' own accounts, including where they disagree, this documentary asks how a company can see the future, attack it, and still lose.",
+ "titles": [
+  "How Blockbuster Lost Everything to Netflix",
+  "Blockbuster Fought Back. Here Is Why It Still Lost",
+  "The Year Blockbuster Almost Beat Netflix"
+ ],
+ "title_candidates": [
+  "How Blockbuster Lost Everything to Netflix",
+  "Blockbuster Fought Back. Here Is Why It Still Lost",
+  "The Year Blockbuster Almost Beat Netflix",
+  "Blockbuster Did Not Ignore Netflix",
+  "The $50 Million Meeting That Changed Home Video",
+  "Why Blockbuster Really Died",
+  "Blockbuster vs Netflix: The War Blockbuster Was Winning",
+  "How Blockbuster Saw the Future and Still Lost",
+  "The Rise and Fall of Blockbuster",
+  "Blockbuster Had Netflix on the Ropes. Then It Stopped"
+ ],
+ "thumbnail_concepts": [
+  {
+   "file": "A_it_fought_back.jpg",
+   "text": "IT FOUGHT BACK",
+   "pair_title": "How Blockbuster Lost Everything to Netflix",
+   "image": "The last Blockbuster storefront, Bend, Oregon (CC0)",
+   "prompt": "Dusk photograph of a lone Blockbuster storefront with its blue-and-yellow sign lit, dark sky, strong contrast, empty left third for bold text, 16:9",
+   "appeal": "Nostalgia plus a surprise: the title says it lost, the thumbnail says it fought."
+  },
+  {
+   "file": "B_50_million.jpg",
+   "text": "$50 MILLION",
+   "pair_title": "The $50 Million Meeting That Changed Home Video",
+   "image": "Original illustration of the Dallas meeting, labelled as illustration",
+   "prompt": "Flat-vector cartoon of a negotiation table under a night city window, a folder marked $50M sliding across the table, warm gold light, 16:9",
+   "appeal": "The most famous moment in the story, with a concrete number that invites the question of what happened."
+  },
+  {
+   "file": "C_netflix_blinked.jpg",
+   "text": "NETFLIX BLINKED",
+   "pair_title": "The Year Blockbuster Almost Beat Netflix",
+   "image": "A Netflix mailer envelope (dated photograph)",
+   "prompt": "Close photograph of a red DVD mailer envelope on a dark wooden table, dramatic side light, space at the right for text, 16:9",
+   "appeal": "Counter-intuitive: the winner was once losing."
+  }
+ ],
+ "pinned_comment": "Did you ever pay a Blockbuster late fee, or try Total Access? Tell us what you remember.\n\nOne thing we checked: the famous 'Blockbuster laughed Netflix out of the room' meeting is the founders' account. John Antioco says no serious talks took place. Sources for both sides are in the description.",
+ "community_post": "In 2007, Netflix lost 55,000 subscribers in a single quarter, and its annual report blamed one competitor: Blockbuster.\n\nOur new documentary follows the counterattack almost nobody remembers, and why it stopped.\n\nWhat do you think really sank Blockbuster?\n- Netflix\n- Its own debt\n- Leadership changes\n- Streaming",
+ "end_screen": {
+  "video": "How Nokia Lost Its Empire",
+  "why": "Same audience: a market leader that saw the future first and still lost it.",
+  "elements": [
+   "Best for viewer or the Nokia documentary, last 20 seconds",
+   "Subscribe button"
+  ]
+ },
+ "playlist": "Corporate Rise and Fall",
+ "related_documentaries": [
+  "How Nokia Lost Its Empire",
+  "Why BlackBerry Collapsed",
+  "The Rise and Fall of Kodak",
+  "2008: The Year the World Almost Went Bankrupt"
+ ],
+ "publish": {
+  "timezone": "Africa/Lagos",
+  "approval_required": true,
+  "note": "Publish after the founder watches it and clears the rights review; one Short a day afterwards, each linked to the documentary with Related video."
+ },
+ "cta": "Did you ever pay a Blockbuster late fee? Tell us in the comments, and subscribe to Gilded Echo for more stories like this.",
+ "short_kicker": "Gilded Echo · Blockbuster",
+ "tags": [
+  "Blockbuster",
+  "Netflix",
+  "business history",
+  "Total Access",
+  "Reed Hastings",
+  "John Antioco",
+  "Carl Icahn",
+  "documentary",
+  "Redbox"
+ ],
+ "hashtags": [
+  "#Blockbuster",
+  "#Netflix",
+  "#BusinessHistory"
+ ],
+ "sources": [
+  "https://about.netflix.com/en/news/netflix-dvd-the-final-season",
+  "https://fortune.com/2019/03/07/last-blockbuster-on-earth/",
+  "https://fortune.com/2023/04/14/netflix-cofounder-marc-randolph-recalls-blockbuster-rejecting-chance-to-buy-it/",
+  "https://fortune.com/2024/03/08/netflix-did-not-kill-blockbuster-former-ceo-james-keyes/",
+  "https://hbr.org/2011/04/how-i-did-it-blockbusters-former-ceo-on-sparring-with-an-activist-shareholder",
+  "https://money.cnn.com/2010/09/23/news/companies/blockbuster_bankruptcy/index.htm",
+  "https://www.cbsnews.com/news/blockbuster-files-for-bankruptcy-protection",
+  "https://www.cbsnews.com/texas/news/dish-to-close-remaining-blockbuster-stores-in-us",
+  "https://www.cnbc.com/2017/05/23/netflix-ceo-reed-hastings-on-how-the-company-was-born.html",
+  "https://www.fool.com/investing/general/2008/12/10/blockbuster-ceo-has-answers.aspx",
+  "https://www.franchising.com/amp/news/20070702_blockbuster_appoints_former_7eleven_ceo_james_w_ke.html",
+  "https://www.history.com/this-day-in-history/october-19/first-blockbuster-store-opens",
+  "https://www.homemediamagazine.com/blockbuster/icahn-antioco-opine-blockbuster-fall-23394",
+  "https://www.huffpost.com/entry/the-fall-of-blockbuster-v_b_921031",
+  "https://www.kuow.org/2019-11-07/the-story-of-netflix-from-one-of-its-co-founders",
+  "https://www.netflix.com/tudum/articles/netflix-trivia-25th-anniversary",
+  "https://www.nexttv.com/news/blockbusters-famous-netflix-2002-rebuff-that-didnt-happen-says-video-chains-former-ceo",
+  "https://www.npr.org/2005/05/13/4651941/icahn-shakes-up-blockbuster-board",
+  "https://www.sec.gov/Archives/edgar/data/0000813828/000095011294000048/0000950112-94-000048.txt/seq-7",
+  "https://www.sec.gov/Archives/edgar/data/0001001082/000100108211000002/exhibit99_1.htm",
+  "https://www.sec.gov/Archives/edgar/data/0001065280/000119312507159829/dex991.htm",
+  "https://www.sec.gov/Archives/edgar/data/0001065280/000119312508040378/d10k.htm",
+  "https://www.sec.gov/Archives/edgar/data/1065280/000101287002002403/ds1a.htm",
+  "https://www.sec.gov/Archives/edgar/data/1065280/000106528025000033/ex991_q424.htm",
+  "https://www.sec.gov/Archives/edgar/data/1085734/000119312506055023/d10k.htm",
+  "https://www.sec.gov/Archives/edgar/data/1085734/000119312508048757/d10k.htm",
+  "https://www.sec.gov/Archives/edgar/data/1085734/000119312509073613/d10k.htm"
+ ],
+ "editorial_review": {
+  "story": {
+   "score": 13,
+   "note": "[Automated self-review by Claude; the founder must still watch the film.] Clear thesis (Blockbuster fought back and still lost), named decision makers, documented disputes presented from both sides (the Dallas meeting, the Apollo 13 story). Weakness: the 2007-2010 decline is told mostly through quotes and figures rather than human moments."
+  },
+  "retention": {
+   "score": 12,
+   "note": "Hook on the disputed Dallas meeting within 10 s; question stated by 0:45; a visual change every 5.6 s. Weakness: runs of consecutive dark text/quote cards (around 3:34, 7:17, 8:13) and 9 holds over 12 s."
+  },
+  "cinematic": {
+   "score": 12,
+   "note": "Full-frame 1920x1080; original animated cartoon scenes give the story people. Weakness: 52 of 82 shots are graphics, so the film leans on cards more than an ideal documentary would."
+  },
+  "relevance": {
+   "score": 7,
+   "note": "Dated photographs and filings match the narration exactly. Weakness: several generic stock metaphors (chess board, stock tickers, red chart, clouds, a shuttered shop grille for streaming and kiosks)."
+  },
+  "sound": {
+   "score": 9,
+   "note": "Measured -14 LUFS; Kokoro narration with lexicon fixes for Antioco, Icahn and Huizenga; original score under narration. Synthetic voice, so pronunciation still needs a human listen."
+  },
+  "packaging": {
+   "score": 9,
+   "note": "Title promises the full story and the thumbnails add a twist (IT FOUGHT BACK / NETFLIX BLINKED) rather than repeating it; the $50M concept uses an illustration, not a fake photograph."
+  }
+ },
+ "research": [
+  {
+   "claim": "Netflix offered to sell itself to Blockbuster for $50 million in Dallas in 2000, and Antioco declined.",
+   "beats": [
+    1,
+    23,
+    24,
+    72
+   ],
+   "sources": [
+    {
+     "name": "Fortune: Netflix co-founder Marc Randolph recalls Blockbuster rejecting chance to buy it",
+     "url": "https://fortune.com/2023/04/14/netflix-cofounder-marc-randolph-recalls-blockbuster-rejecting-chance-to-buy-it/",
+     "published": "2023-04-14",
+     "accessed": "2026-12-16"
+    },
+    {
+     "name": "Next TV: Blockbuster's famous Netflix rebuff? 'That didn't happen,' says former CEO",
+     "url": "https://www.nexttv.com/news/blockbusters-famous-netflix-2002-rebuff-that-didnt-happen-says-video-chains-former-ceo",
+     "published": "2022-06-03",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "status": "disputed",
+   "note": "The founders' account (Randolph's 2019 book; Hastings). Antioco (2022) says no serious acquisition talks took place; narrated as their account.",
+   "event_date": "2000"
+  },
+  {
+   "claim": "Randolph recalls Antioco 'struggling not to laugh' and saying 'the dot-com hysteria is completely overblown'.",
+   "beats": [
+    24,
+    25
+   ],
+   "sources": [
+    {
+     "name": "Fortune: Netflix co-founder Marc Randolph recalls Blockbuster rejecting chance to buy it",
+     "url": "https://fortune.com/2023/04/14/netflix-cofounder-marc-randolph-recalls-blockbuster-rejecting-chance-to-buy-it/",
+     "published": "2023-04-14",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "status": "disputed",
+   "note": "Attributed to Randolph's recollection, not presented as established fact.",
+   "event_date": "2000"
+  },
+  {
+   "claim": "Antioco: 'That didn't happen'; Netflix came to pitch a licensing deal and made an off-the-cuff offer; no serious conversations about buying it.",
+   "beats": [
+    26,
+    27
+   ],
+   "sources": [
+    {
+     "name": "Next TV: Blockbuster's famous Netflix rebuff? 'That didn't happen,' says former CEO",
+     "url": "https://www.nexttv.com/news/blockbusters-famous-netflix-2002-rebuff-that-didnt-happen-says-video-chains-former-ceo",
+     "published": "2022-06-03",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "status": "verified",
+   "note": "Antioco's own 2022 statement, as quoted by Next TV.",
+   "event_date": "2022"
+  },
+  {
+   "claim": "Netflix had more than 300 million (301.63 million) paid memberships at the end of 2024.",
+   "beats": [
+    3
+   ],
+   "sources": [
+    {
+     "name": "Netflix Q4 2024 shareholder letter (Form 8-K exhibit 99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528025000033/ex991_q424.htm",
+     "published": "2025-01-21",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "status": "verified",
+   "event_date": "2024-12-31"
+  },
+  {
+   "claim": "The last Blockbuster is in Bend, Oregon; it has been the only one in the world since 2019.",
+   "beats": [
+    3,
+    63,
+    73
+   ],
+   "sources": [
+    {
+     "name": "Fortune: The last Blockbuster on Earth",
+     "url": "https://fortune.com/2019/03/07/last-blockbuster-on-earth/",
+     "published": "2019-03-07",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "status": "verified",
+   "event_date": "2019-03"
+  },
+  {
+   "claim": "David Cook opened the first Blockbuster store in Dallas on October 19, 1985, with a large selection and computerized checkout; the chain grew under Wayne Huizenga through acquisitions and new stores.",
+   "beats": [
+    7,
+    8,
+    9
+   ],
+   "sources": [
+    {
+     "name": "HISTORY: First Blockbuster store opens",
+     "url": "https://www.history.com/this-day-in-history/october-19/first-blockbuster-store-opens",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "status": "verified",
+   "event_date": "1985-10-19"
+  },
+  {
+   "claim": "Viacom acquired Blockbuster in 1994 in a deal valued at $8.4 billion at announcement.",
+   "beats": [
+    10
+   ],
+   "sources": [
+    {
+     "name": "Viacom Inc., 1994 Form 8-K and S-4 (merger with Blockbuster)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000813828/000095011294000048/0000950112-94-000048.txt/seq-7",
+     "published": "1994",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "status": "verified",
+   "note": "Valued at $8.4 billion on January 1994 prices; later share prices put it near $8 billion.",
+   "event_date": "1994"
+  },
+  {
+   "claim": "Blockbuster had over 9,000 stores (9,042) in the US, its territories and 24 other countries at December 31, 2005.",
+   "beats": [
+    11
+   ],
+   "sources": [
+    {
+     "name": "Blockbuster Inc., Form 10-K for 2005",
+     "url": "https://www.sec.gov/Archives/edgar/data/1085734/000119312506055023/d10k.htm",
+     "published": "2006-03",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "status": "verified",
+   "event_date": "2005-12-31"
+  },
+  {
+   "claim": "Extended viewing (late) fees were about 14% of Blockbuster rental revenues in 2004; the \"no late fees\" program took effect January 1, 2005.",
+   "beats": [
+    14,
+    31,
+    66
+   ],
+   "sources": [
+    {
+     "name": "Blockbuster Inc., Form 10-K for 2005",
+     "url": "https://www.sec.gov/Archives/edgar/data/1085734/000119312506055023/d10k.htm",
+     "published": "2006-03",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "status": "verified",
+   "event_date": "2005-01-01"
+  },
+  {
+   "claim": "Blockbuster launched Blockbuster Online in mid-2004.",
+   "beats": [
+    30,
+    65
+   ],
+   "sources": [
+    {
+     "name": "Blockbuster Inc., Form 10-K for 2005",
+     "url": "https://www.sec.gov/Archives/edgar/data/1085734/000119312506055023/d10k.htm",
+     "published": "2006-03",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "status": "verified",
+   "event_date": "2004"
+  },
+  {
+   "claim": "Netflix was founded in 1997; its website launched in April 1998; streaming began in 2007.",
+   "beats": [
+    17,
+    18,
+    53
+   ],
+   "sources": [
+    {
+     "name": "Netflix: Celebrating 25 years",
+     "url": "https://www.netflix.com/tudum/articles/netflix-trivia-25th-anniversary",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "status": "verified",
+   "event_date": "1997-2007"
+  },
+  {
+   "claim": "Hastings has said a $40 late fee for Apollo 13 inspired Netflix; Randolph wrote the idea had nothing to do with late fees.",
+   "beats": [
+    19,
+    20
+   ],
+   "sources": [
+    {
+     "name": "CNBC: Netflix CEO Reed Hastings on how the company was born",
+     "url": "https://www.cnbc.com/2017/05/23/netflix-ceo-reed-hastings-on-how-the-company-was-born.html",
+     "published": "2017-05-23",
+     "accessed": "2026-12-16"
+    },
+    {
+     "name": "KUOW: The story of Netflix from one of its co-founders (excerpt of Randolph's book)",
+     "url": "https://www.kuow.org/2019-11-07/the-story-of-netflix-from-one-of-its-co-founders",
+     "published": "2019-11-07",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "status": "disputed",
+   "note": "Presented as a disputed origin story, with both accounts."
+  },
+  {
+   "claim": "Netflix subscriptions had no due dates and no late fees.",
+   "beats": [
+    21
+   ],
+   "sources": [
+    {
+     "name": "Netflix, Form 10-K for 2007",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001065280/000119312508040378/d10k.htm",
+     "published": "2008-02",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "status": "verified"
+  },
+  {
+   "claim": "Netflix had a net loss of $57.4 million in 2000.",
+   "beats": [
+    22
+   ],
+   "sources": [
+    {
+     "name": "Netflix, Form S-1/A (IPO prospectus), May 2002",
+     "url": "https://www.sec.gov/Archives/edgar/data/1065280/000101287002002403/ds1a.htm",
+     "published": "2002-05-20",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "status": "verified",
+   "event_date": "2000"
+  },
+  {
+   "claim": "Antioco wrote that launching Blockbuster Online and eliminating late fees cost about $200 million each.",
+   "beats": [
+    32
+   ],
+   "sources": [
+    {
+     "name": "J. Antioco, 'How I Did It: Blockbuster's former CEO on sparring with an activist shareholder', Harvard Business Review",
+     "url": "https://hbr.org/2011/04/how-i-did-it-blockbusters-former-ceo-on-sparring-with-an-activist-shareholder",
+     "published": "2011-04",
+     "accessed": "2026-12-16"
+    },
+    {
+     "name": "HuffPost: The fall of Blockbuster Video stores (quotes Antioco, HBR p. 42)",
+     "url": "https://www.huffpost.com/entry/the-fall-of-blockbuster-v_b_921031",
+     "published": "2011-08-10",
+     "accessed": "2026-12-16"
+    },
+    {
+     "name": "Home Media Magazine: Icahn, Antioco opine on Blockbuster fall",
+     "url": "https://www.homemediamagazine.com/blockbuster/icahn-antioco-opine-blockbuster-fall-23394",
+     "published": "2011-03-21",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "status": "qualified",
+   "note": "Antioco's own estimate in HBR (p. 42), verified through secondary quotation; attributed on screen.",
+   "event_date": "2011"
+  },
+  {
+   "claim": "Icahn bought nearly 10 million Blockbuster shares and, with two allies, was elected to the board in May 2005; he and Antioco clashed over the company's direction.",
+   "beats": [
+    34,
+    35,
+    33
+   ],
+   "sources": [
+    {
+     "name": "J. Antioco, 'How I Did It: Blockbuster's former CEO on sparring with an activist shareholder', Harvard Business Review",
+     "url": "https://hbr.org/2011/04/how-i-did-it-blockbusters-former-ceo-on-sparring-with-an-activist-shareholder",
+     "published": "2011-04",
+     "accessed": "2026-12-16"
+    },
+    {
+     "name": "NPR: Icahn shakes up Blockbuster board",
+     "url": "https://www.npr.org/2005/05/13/4651941/icahn-shakes-up-blockbuster-board",
+     "published": "2005-05-13",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "status": "verified",
+   "event_date": "2005-05-11"
+  },
+  {
+   "claim": "Blockbuster launched Total Access, integrating online rental with in-store exchanges, in late 2006.",
+   "beats": [
+    36,
+    37
+   ],
+   "sources": [
+    {
+     "name": "Netflix, Form 10-K for 2007",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001065280/000119312508040378/d10k.htm",
+     "published": "2008-02",
+     "accessed": "2026-12-16"
+    },
+    {
+     "name": "Blockbuster Inc., Form 10-K for 2007",
+     "url": "https://www.sec.gov/Archives/edgar/data/1085734/000119312508048757/d10k.htm",
+     "published": "2008-03",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "status": "verified",
+   "event_date": "2006"
+  },
+  {
+   "claim": "Netflix said Blockbuster Online grew rapidly with large operating losses in the first half of 2007, and that its own slowing growth appeared primarily the result of Blockbuster Online's growth.",
+   "beats": [
+    39,
+    42
+   ],
+   "sources": [
+    {
+     "name": "Netflix, Form 10-K for 2007",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001065280/000119312508040378/d10k.htm",
+     "published": "2008-02",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "status": "verified",
+   "event_date": "2007"
+  },
+  {
+   "claim": "Netflix subscribers fell by 55,000 in Q2 2007 (6.797m to 6.742m); Hastings cited intense competition; Netflix cut prices.",
+   "beats": [
+    40,
+    41
+   ],
+   "sources": [
+    {
+     "name": "Netflix second-quarter 2007 results (Form 8-K exhibit 99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001065280/000119312507159829/dex991.htm",
+     "published": "2007-07",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "status": "verified",
+   "event_date": "2007-06-30"
+  },
+  {
+   "claim": "Antioco: 'By early 2007, the success of Blockbuster Total Access did trigger serious M&A discussions between the two companies.'",
+   "beats": [
+    43
+   ],
+   "sources": [
+    {
+     "name": "Next TV: Blockbuster's famous Netflix rebuff? 'That didn't happen,' says former CEO",
+     "url": "https://www.nexttv.com/news/blockbusters-famous-netflix-2002-rebuff-that-didnt-happen-says-video-chains-former-ceo",
+     "published": "2022-06-03",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "status": "verified",
+   "event_date": "2007"
+  },
+  {
+   "claim": "Blockbuster estimated free in-store exchanges cost about $140 million in 2007.",
+   "beats": [
+    45
+   ],
+   "sources": [
+    {
+     "name": "Blockbuster Inc., Form 10-K for 2007",
+     "url": "https://www.sec.gov/Archives/edgar/data/1085734/000119312508048757/d10k.htm",
+     "published": "2008-03",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "status": "verified",
+   "event_date": "2007"
+  },
+  {
+   "claim": "Antioco left Blockbuster in July 2007 with a negotiated bonus and exit package after a dispute involving Icahn and his pay.",
+   "beats": [
+    46,
+    47
+   ],
+   "sources": [
+    {
+     "name": "HuffPost: The fall of Blockbuster Video stores (quotes Antioco, HBR p. 42)",
+     "url": "https://www.huffpost.com/entry/the-fall-of-blockbuster-v_b_921031",
+     "published": "2011-08-10",
+     "accessed": "2026-12-16"
+    },
+    {
+     "name": "Home Media Magazine: Icahn, Antioco opine on Blockbuster fall",
+     "url": "https://www.homemediamagazine.com/blockbuster/icahn-antioco-opine-blockbuster-fall-23394",
+     "published": "2011-03-21",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "status": "qualified",
+   "note": "Based on Antioco's HBR account as quoted; Icahn called the compensation the \"nail in the coffin\".",
+   "event_date": "2007-07"
+  },
+  {
+   "claim": "Jim Keyes, former 7-Eleven CEO, became Blockbuster chairman and CEO on July 2, 2007.",
+   "beats": [
+    48
+   ],
+   "sources": [
+    {
+     "name": "Blockbuster appoints former 7-Eleven CEO James W. Keyes chairman and CEO",
+     "url": "https://www.franchising.com/amp/news/20070702_blockbuster_appoints_former_7eleven_ceo_james_w_ke.html",
+     "published": "2007-07-02",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "status": "verified",
+   "event_date": "2007-07-02"
+  },
+  {
+   "claim": "Blockbuster modified (raised) Total Access pricing, reduced its advertising and minimized in-store promotion; many high-cost mail subscribers left; Netflix said this contributed to its own subscriber growth accelerating.",
+   "beats": [
+    49,
+    50,
+    51,
+    68
+   ],
+   "sources": [
+    {
+     "name": "Blockbuster Inc., Form 10-K for 2007",
+     "url": "https://www.sec.gov/Archives/edgar/data/1085734/000119312508048757/d10k.htm",
+     "published": "2008-03",
+     "accessed": "2026-12-16"
+    },
+    {
+     "name": "Netflix, Form 10-K for 2007",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001065280/000119312508040378/d10k.htm",
+     "published": "2008-02",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "status": "verified",
+   "event_date": "2007"
+  },
+  {
+   "claim": "Blockbuster faced competition from video on demand and vending machines (kiosks).",
+   "beats": [
+    53,
+    69
+   ],
+   "sources": [
+    {
+     "name": "Blockbuster Inc., Form 10-K for 2008",
+     "url": "https://www.sec.gov/Archives/edgar/data/1085734/000119312509073613/d10k.htm",
+     "published": "2009-04",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "status": "verified",
+   "event_date": "2008"
+  },
+  {
+   "claim": "Keyes, December 2008: 'Neither RedBox nor Netflix are even on the radar screen in terms of competition.'",
+   "beats": [
+    54,
+    55
+   ],
+   "sources": [
+    {
+     "name": "The Motley Fool: Blockbuster CEO has answers",
+     "url": "https://www.fool.com/investing/general/2008/12/10/blockbuster-ceo-has-answers.aspx",
+     "published": "2008-12-10",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "status": "verified",
+   "event_date": "2008-12"
+  },
+  {
+   "claim": "Keyes later blamed media coverage: 'When spin gets out there, it can create a run on the bank.'",
+   "beats": [
+    56
+   ],
+   "sources": [
+    {
+     "name": "Fortune: Netflix did not kill Blockbuster, says former CEO James Keyes",
+     "url": "https://fortune.com/2024/03/08/netflix-did-not-kill-blockbuster-former-ceo-james-keyes/",
+     "published": "2024-03-08",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "status": "verified",
+   "event_date": "2024-03"
+  },
+  {
+   "claim": "Blockbuster reported $780.9 million of debt under its credit facilities and senior subordinated notes at January 4, 2009.",
+   "beats": [
+    57
+   ],
+   "sources": [
+    {
+     "name": "Blockbuster Inc., Form 10-K for 2008",
+     "url": "https://www.sec.gov/Archives/edgar/data/1085734/000119312509073613/d10k.htm",
+     "published": "2009-04",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "status": "verified",
+   "event_date": "2009-01-04"
+  },
+  {
+   "claim": "Blockbuster filed for Chapter 11 on September 23, 2010, keeping about 3,300 US stores open.",
+   "beats": [
+    58,
+    59
+   ],
+   "sources": [
+    {
+     "name": "CBS News / AP: Blockbuster files for bankruptcy protection",
+     "url": "https://www.cbsnews.com/news/blockbuster-files-for-bankruptcy-protection",
+     "published": "2010-09-23",
+     "accessed": "2026-12-16"
+    },
+    {
+     "name": "CNNMoney: Blockbuster files for bankruptcy",
+     "url": "https://money.cnn.com/2010/09/23/news/companies/blockbuster_bankruptcy/index.htm",
+     "published": "2010-09-23",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "status": "verified",
+   "event_date": "2010-09-23"
+  },
+  {
+   "claim": "Dish Network won the Blockbuster auction in April 2011 with a bid valued at about $320 million.",
+   "beats": [
+    60
+   ],
+   "sources": [
+    {
+     "name": "Dish Network, Form 8-K (Blockbuster auction)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001001082/000100108211000002/exhibit99_1.htm",
+     "published": "2011-04",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "status": "verified",
+   "event_date": "2011-04-06"
+  },
+  {
+   "claim": "In November 2013 Dish announced it would close about 300 remaining company-run US stores; about 2,800 jobs were lost.",
+   "beats": [
+    61,
+    62
+   ],
+   "sources": [
+    {
+     "name": "CBS News / AP: Dish to close remaining Blockbuster stores in US",
+     "url": "https://www.cbsnews.com/texas/news/dish-to-close-remaining-blockbuster-stores-in-us",
+     "published": "2013-11-06",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "status": "verified",
+   "event_date": "2013-11-06"
+  },
+  {
+   "claim": "Netflix mailed its final DVDs on September 29, 2023.",
+   "beats": [
+    64
+   ],
+   "sources": [
+    {
+     "name": "Netflix: DVD, the final season (Ted Sarandos)",
+     "url": "https://about.netflix.com/en/news/netflix-dvd-the-final-season",
+     "published": "2023-04-18",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "status": "verified",
+   "event_date": "2023-09-29"
+  },
+  {
+   "claim": "Icahn: 'To this day I don't know what would have happened if we'd avoided the big blowup over Antioco's bonus and he'd continued growing Total Access.'",
+   "beats": [
+    70
+   ],
+   "sources": [
+    {
+     "name": "Home Media Magazine: Icahn, Antioco opine on Blockbuster fall",
+     "url": "https://www.homemediamagazine.com/blockbuster/icahn-antioco-opine-blockbuster-fall-23394",
+     "published": "2011-03-21",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "status": "qualified",
+   "note": "Icahn's HBR response as quoted by Home Media Magazine.",
+   "event_date": "2011"
+  },
+  {
+   "claim": "Thesis: Blockbuster's failure was a failure to keep funding its counterattack, not a failure of vision.",
+   "beats": [
+    67,
+    68,
+    71
+   ],
+   "sources": [
+    {
+     "name": "Blockbuster Inc., Form 10-K for 2007",
+     "url": "https://www.sec.gov/Archives/edgar/data/1085734/000119312508048757/d10k.htm",
+     "published": "2008-03",
+     "accessed": "2026-12-16"
+    },
+    {
+     "name": "Netflix, Form 10-K for 2007",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001065280/000119312508040378/d10k.htm",
+     "published": "2008-02",
+     "accessed": "2026-12-16"
+    },
+    {
+     "name": "J. Antioco, 'How I Did It: Blockbuster's former CEO on sparring with an activist shareholder', Harvard Business Review",
+     "url": "https://hbr.org/2011/04/how-i-did-it-blockbusters-former-ceo-on-sparring-with-an-activist-shareholder",
+     "published": "2011-04",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "status": "qualified",
+   "note": "Editorial analysis drawn from the filings above; presented as interpretation."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Dallas, 2000",
+   "card": false,
+   "beats": [
+    {
+     "text": "In 2000, three men from a small, money-losing internet company flew to Dallas to meet the king of home video.",
+     "pause": 0.3,
+     "visual": {
+      "pixabay": [
+       "video:32945"
+      ],
+      "classification": "illustrative_stock_footage",
+      "description": "An airliner landing at dusk; modern stock footage used as atmosphere, not a record of the narrated event."
+     }
+    },
+    {
+     "text": "They had come to sell their company. The price, as they tell it, was fifty million dollars.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "scene",
+       "preset": "meeting",
+       "kicker": "DALLAS, 2000",
+       "caption": "As Netflix's founders tell it",
+       "left_label": "NETFLIX",
+       "right_label": "BLOCKBUSTER",
+       "left_count": 3,
+       "right_count": 2,
+       "prop": "$50 MILLION",
+       "sync": [
+        "fifty"
+       ],
+       "seed": 100
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original illustrated reconstruction (cartoon); generic figures, not likenesses; not archival footage."
+     }
+    },
+    {
+     "text": "Blockbuster said no.",
+     "pause": 0.3,
+     "visual": {
+      "pixabay": [
+       "video:243119"
+      ],
+      "classification": "illustrative_stock_footage",
+      "description": "Dallas at night from the air; modern stock footage used as atmosphere, not a record of the narrated event."
+     }
+    },
+    {
+     "text": "Today, Netflix has more than three hundred million paid memberships. Blockbuster has one store left, in Bend, Oregon.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "counter",
+       "to": 301.6,
+       "decimals": 1,
+       "suffix": " MILLION",
+       "color": "gold",
+       "kicker": "NETFLIX",
+       "label": "Paid memberships, end of 2024 | Netflix Q4 2024 shareholder letter",
+       "sync": [
+        "three"
+       ]
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original explanatory motion graphic; not archival footage.",
+      "cuts": [
+       {
+        "commons": [
+         "File:The Last Blockbuster storefront.jpg"
+        ],
+        "motion": "zoom_in",
+        "classification": "illustrative_photograph",
+        "description": "The last Blockbuster, Bend, Oregon; dated photograph",
+        "at": "store"
+       }
+      ]
+     }
+    },
+    {
+     "text": "It is usually told as a parable: the giant that laughed at the internet and ignored the future.",
+     "pause": 0.3,
+     "visual": {
+      "pixabay": [
+       "video:253664"
+      ],
+      "classification": "illustrative_stock_footage",
+      "description": "A retro television and videocassette; modern stock footage used as atmosphere, not a record of the narrated event.",
+      "cuts": [
+       {
+        "graphic": {
+         "type": "scene",
+         "preset": "boardroom",
+         "kicker": "THE PARABLE",
+         "caption": "How the story is usually told",
+         "zoom": -0.06
+        },
+        "classification": "original_editorial_animation",
+        "description": "Original illustrated reconstruction (cartoon); generic figures, not likenesses; not archival footage.",
+        "at": "giant"
+       }
+      ]
+     }
+    },
+    {
+     "text": "But the record tells a stranger story. Blockbuster did fight back. And for a few months in 2007, it was winning.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "statement",
+       "lines": [
+        "IT FOUGHT BACK",
+        "And for a few months in 2007, it was winning"
+       ],
+       "big": 0,
+       "sync": [
+        "fight",
+        "winning"
+       ]
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original explanatory motion graphic; not archival footage."
+     }
+    },
+    {
+     "text": "So how does a company see the threat, attack it, and still lose everything?",
+     "pause": 0.3,
+     "visual": {
+      "commons": [
+       "File:Blockbuster Store Closing, Ypsilanti Township, Michigan.JPG"
+      ],
+      "motion": "zoom_in",
+      "classification": "illustrative_photograph",
+      "description": "Blockbuster store closing, Ypsilanti Township, Michigan, November 2013"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Friday Night",
+   "card": true,
+   "beats": [
+    {
+     "text": "On October 19, 1985, David Cook opened the first Blockbuster store, in Dallas.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "date",
+       "kicker": "DALLAS, TEXAS",
+       "text": "OCTOBER 19, 1985",
+       "sub": "The first Blockbuster store opens"
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original explanatory motion graphic; not archival footage."
+     }
+    },
+    {
+     "text": "Video shops of the era were often small, local businesses. Cook's store offered a far larger selection, and a computerized checkout to keep track of it.",
+     "pause": 0.3,
+     "visual": {
+      "commons": [
+       "File:Video rental shop - The News Tribune (1985).jpg"
+      ],
+      "motion": "pan_right",
+      "classification": "documented_photograph",
+      "description": "A video rental shop in 1985 (not Blockbuster); dated newspaper photograph",
+      "people": true
+     }
+    },
+    {
+     "text": "Under the businessman Wayne Huizenga, Blockbuster grew at speed, through acquisitions and new stores.",
+     "pause": 0.3,
+     "visual": {
+      "commons": [
+       "File:Blockbuster Video, Addison Illinois, April 2009.jpg"
+      ],
+      "motion": "pan_left",
+      "classification": "illustrative_photograph",
+      "description": "Blockbuster store, Addison, Illinois, April 2009; later illustrative photograph"
+     }
+    },
+    {
+     "text": "In 1994, the media giant Viacom bought Blockbuster, in a deal valued at eight point four billion dollars.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "counter",
+       "to": 8.4,
+       "decimals": 1,
+       "prefix": "$",
+       "suffix": " BILLION",
+       "color": "gold",
+       "kicker": "1994",
+       "label": "Viacom-Blockbuster merger, as valued at announcement | Viacom SEC filing",
+       "sync": [
+        "eight"
+       ]
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original explanatory motion graphic; not archival footage."
+     }
+    },
+    {
+     "text": "By the end of 2005, there were more than nine thousand Blockbuster stores, across the United States and two dozen other countries.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "counter",
+       "to": 9042,
+       "suffix": " STORES",
+       "color": "gold",
+       "kicker": "DECEMBER 31, 2005",
+       "label": "Blockbuster stores worldwide | Blockbuster 2005 Form 10-K",
+       "sync": [
+        "nine"
+       ]
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original explanatory motion graphic; not archival footage."
+     }
+    },
+    {
+     "text": "For millions of families, the Friday-night trip to the new-release wall became a ritual.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "scene",
+       "preset": "store",
+       "kicker": "FRIDAY NIGHT",
+       "sign": "NEW RELEASES"
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original illustrated reconstruction (cartoon); generic figures, not likenesses; not archival footage."
+     }
+    },
+    {
+     "text": "But that ritual had a hidden engine, and plenty of customers resented it: the late fee.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "scene",
+       "preset": "counter",
+       "receipt": "RETURNED LATE\nEXTENDED VIEWING FEE",
+       "sync": [
+        "late"
+       ]
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original illustrated reconstruction (cartoon); generic figures, not likenesses; not archival footage."
+     }
+    },
+    {
+     "text": "Blockbuster's own filings show that in 2004, late fees made up about fourteen percent of its rental revenue.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "counter",
+       "to": 14,
+       "suffix": "%",
+       "color": "red",
+       "kicker": "2004",
+       "label": "Extended viewing fees, share of rental revenue | Blockbuster 2005 Form 10-K",
+       "sync": [
+        "fourteen"
+       ]
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original explanatory motion graphic; not archival footage."
+     }
+    },
+    {
+     "text": "A business that profits when its customers slip up is exposed to anyone who promises to stop punishing them.",
+     "pause": 0.3,
+     "visual": {
+      "pixabay": [
+       "video:109146"
+      ],
+      "classification": "illustrative_stock_footage",
+      "description": "Hands counting banknotes; modern stock footage used as atmosphere, not a record of the narrated event."
+     }
+    }
+   ]
+  },
+  {
+   "title": "The Red Envelope",
+   "card": true,
+   "beats": [
+    {
+     "text": "That promise came from California.",
+     "pause": 0.3,
+     "visual": {
+      "pixabay": [
+       "video:41211"
+      ],
+      "classification": "illustrative_stock_footage",
+      "description": "A red mailbox in a garden; modern stock footage used as atmosphere, not a record of the narrated event."
+     }
+    },
+    {
+     "text": "Reed Hastings and Marc Randolph founded Netflix in 1997.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "portrait",
+       "backdrop": "File:Reed Hastings (50184909).jpg",
+       "name": "REED HASTINGS",
+       "role": "Co-founder of Netflix",
+       "caption": "Pictured in 2005",
+       "side": "left"
+      },
+      "classification": "documented_photograph",
+      "description": "Original explanatory motion graphic; not archival footage.",
+      "cuts": [
+       {
+        "graphic": {
+         "type": "portrait",
+         "backdrop": "File:Marc Randolph (14342480277).jpg",
+         "name": "MARC RANDOLPH",
+         "role": "Co-founder of Netflix",
+         "caption": "Pictured in 2014",
+         "side": "right"
+        },
+        "classification": "documented_photograph",
+        "description": "Original explanatory motion graphic; not archival footage.",
+        "at": "Randolph"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Its website opened in April 1998, renting DVDs that arrived in the mail.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "scene",
+       "preset": "mail",
+       "kicker": "APRIL 1998",
+       "from": "NETFLIX",
+       "to": "SUBSCRIBER"
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original illustrated reconstruction (cartoon); generic figures, not likenesses; not archival footage."
+     }
+    },
+    {
+     "text": "Netflix has a famous origin story. Reed Hastings has said the spark was a forty dollar late fee, for a copy of Apollo 13.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "verdict",
+       "kicker": "THE ORIGIN STORY",
+       "claim": "Netflix began with a $40 late fee for Apollo 13.",
+       "verdict": "DISPUTED",
+       "color": "gold",
+       "note": "Hastings has told it. His co-founder says otherwise.",
+       "sync": [
+        "famous",
+        "Apollo"
+       ]
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original explanatory motion graphic; not archival footage."
+     }
+    },
+    {
+     "text": "His co-founder disagrees. Randolph wrote: yes, there was an overdue copy of Apollo 13 involved, but the idea for Netflix had nothing to do with late fees.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "quote",
+       "text": "Yes, there was an overdue copy of Apollo 13 involved, but the idea for Netflix had nothing to do with late fees.",
+       "who": "Marc Randolph",
+       "when": "That Will Never Work, 2019"
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original explanatory motion graphic; not archival footage."
+     }
+    },
+    {
+     "text": "What Netflix did build was a monthly subscription, with no due dates and no late fees.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "scene",
+       "preset": "couch",
+       "people": 3,
+       "screen": "NO DUE DATES\nNo late fees"
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original illustrated reconstruction (cartoon); generic figures, not likenesses; not archival footage."
+     }
+    },
+    {
+     "text": "It was a better deal for customers. It was not yet a good business. In 2000, Netflix lost fifty-seven million dollars, just as the dot-com bubble burst.",
+     "pause": 0.3,
+     "visual": {
+      "pixabay": [
+       "video:33805"
+      ],
+      "classification": "illustrative_stock_footage",
+      "description": "A falling market chart; modern stock footage used as atmosphere, not a record of the narrated event.",
+      "cuts": [
+       {
+        "graphic": {
+         "type": "counter",
+         "to": 57.4,
+         "decimals": 1,
+         "prefix": "$",
+         "suffix": " MILLION",
+         "color": "red",
+         "kicker": "NETFLIX NET LOSS, 2000",
+         "label": "Netflix 2002 IPO prospectus",
+         "sync": [
+          "fifty-seven"
+         ]
+        },
+        "classification": "original_editorial_animation",
+        "description": "Original explanatory motion graphic; not archival footage.",
+        "at": "fifty-seven"
+       }
+      ]
+     }
+    },
+    {
+     "text": "So the founders flew to Dallas, to Blockbuster's headquarters, and offered to sell.",
+     "pause": 0.3,
+     "visual": {
+      "pixabay": [
+       "video:243119"
+      ],
+      "classification": "illustrative_stock_footage",
+      "description": "Dallas at night from the air; modern stock footage used as atmosphere, not a record of the narrated event.",
+      "reuse": true
+     }
+    },
+    {
+     "text": "Netflix co-founder Marc Randolph recalls that the price was fifty million dollars, and that Blockbuster's chief executive, John Antioco, was struggling not to laugh.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "scene",
+       "preset": "meeting",
+       "kicker": "DALLAS, 2000",
+       "caption": "Marc Randolph's account",
+       "left_label": "NETFLIX",
+       "right_label": "BLOCKBUSTER",
+       "left_count": 3,
+       "right_count": 2,
+       "prop": "$50 MILLION",
+       "sync": [
+        "fifty"
+       ],
+       "seed": 140
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original illustrated reconstruction (cartoon); generic figures, not likenesses; not archival footage."
+     }
+    },
+    {
+     "text": "In Randolph's account, Antioco told them: the dot-com hysteria is completely overblown.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "quote",
+       "text": "The dot-com hysteria is completely overblown.",
+       "who": "John Antioco, as recalled by Marc Randolph",
+       "when": "That Will Never Work, 2019"
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original explanatory motion graphic; not archival footage."
+     }
+    },
+    {
+     "text": "Antioco remembers it differently. In 2022, he wrote: that didn't happen.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "quote",
+       "text": "That didn't happen.",
+       "who": "John Antioco, former Blockbuster CEO",
+       "when": "LinkedIn post, 2022, as reported by Next TV"
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original explanatory motion graphic; not archival footage."
+     }
+    },
+    {
+     "text": "He says Netflix had come to pitch a licensing deal, made an off-the-cuff offer to sell, and that there were no serious conversations about buying it.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "verdict",
+       "kicker": "THE FAMOUS MEETING",
+       "claim": "Blockbuster laughed Netflix out of the room.",
+       "verdict": "DISPUTED",
+       "color": "gold",
+       "note": "Netflix's founders tell it that way. Antioco says no serious talks took place.",
+       "sync": [
+        "pitch",
+        "serious"
+       ]
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original explanatory motion graphic; not archival footage."
+     }
+    },
+    {
+     "text": "Either way, in 2000, turning down a loss-making mail-order startup in the middle of a market crash looked perfectly sensible.",
+     "pause": 0.3,
+     "visual": {
+      "pixabay": [
+       "video:19600"
+      ],
+      "classification": "illustrative_stock_footage",
+      "description": "A hand moving a chess piece; modern stock footage used as atmosphere, not a record of the narrated event."
+     }
+    },
+    {
+     "text": "The real test came later, once Blockbuster understood exactly what Netflix was.",
+     "pause": 0.3,
+     "visual": {
+      "pixabay": [
+       "video:268230"
+      ],
+      "classification": "illustrative_stock_footage",
+      "description": "Executives studying a chart; modern stock footage used as atmosphere, not a record of the narrated event."
+     }
+    }
+   ]
+  },
+  {
+   "title": "The Counterattack",
+   "card": true,
+   "beats": [
+    {
+     "text": "Blockbuster did not ignore Netflix. In mid-2004, its chief executive, John Antioco, launched an online rental service of its own.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "scene",
+       "preset": "mail",
+       "kicker": "MID-2004",
+       "from": "BLOCKBUSTER ONLINE",
+       "to": "SUBSCRIBER"
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original illustrated reconstruction (cartoon); generic figures, not likenesses; not archival footage."
+     }
+    },
+    {
+     "text": "Then, on January 1, 2005, Blockbuster did something that cut straight into its own revenue. It abolished late fees.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "date",
+       "kicker": "BLOCKBUSTER",
+       "text": "JANUARY 1, 2005",
+       "sub": "The \"no late fees\" program begins"
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original explanatory motion graphic; not archival footage.",
+      "cuts": [
+       {
+        "graphic": {
+         "type": "scene",
+         "preset": "counter",
+         "receipt": "RETURNED LATE\nNO LATE FEE",
+         "sync": [
+          "abolished"
+         ]
+        },
+        "classification": "original_editorial_animation",
+        "description": "Original illustrated reconstruction (cartoon); generic figures, not likenesses; not archival footage.",
+        "at": "abolished"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Antioco later wrote that the online launch and the end of late fees cost about two hundred million dollars each.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "bars",
+       "kicker": "ANTIOCO, HARVARD BUSINESS REVIEW, 2011",
+       "title": "The cost of fighting back, in Antioco's account",
+       "items": [
+        {
+         "label": "Launching Blockbuster Online",
+         "value": 200,
+         "display": "$200M",
+         "color": "gold"
+        },
+        {
+         "label": "Eliminating late fees",
+         "value": 200,
+         "display": "$200M",
+         "color": "red"
+        }
+       ],
+       "sync": [
+        "online",
+        "late"
+       ]
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original explanatory motion graphic; not archival footage."
+     }
+    },
+    {
+     "text": "Not everyone around the boardroom table liked spending on that scale.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "scene",
+       "preset": "boardroom",
+       "kicker": "BLOCKBUSTER, 2005",
+       "chair": "THE BOARD"
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original illustrated reconstruction (cartoon); generic figures, not likenesses; not archival footage."
+     }
+    },
+    {
+     "text": "The activist investor Carl Icahn had bought nearly ten million Blockbuster shares. In May 2005, shareholders elected him and two allies to the board.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "counter",
+       "to": 10,
+       "prefix": "~",
+       "suffix": " MILLION SHARES",
+       "color": "gold",
+       "kicker": "CARL ICAHN",
+       "label": "Icahn's stake, as described by Antioco | Harvard Business Review, 2011",
+       "sync": [
+        "ten"
+       ]
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original explanatory motion graphic; not archival footage.",
+      "cuts": [
+       {
+        "graphic": {
+         "type": "scene",
+         "preset": "boardroom",
+         "kicker": "MAY 2005",
+         "caption": "Icahn and two allies join the board",
+         "votes": 5,
+         "sync": [
+          "elected"
+         ]
+        },
+        "classification": "original_editorial_animation",
+        "description": "Original illustrated reconstruction (cartoon); generic figures, not likenesses; not archival footage.",
+        "at": "May"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Antioco and Icahn would clash over the company's direction. The chief executive pushed on anyway.",
+     "pause": 0.3,
+     "visual": {
+      "pixabay": [
+       "video:8252"
+      ],
+      "classification": "illustrative_stock_footage",
+      "description": "Silhouettes in a tense meeting; modern stock footage used as atmosphere, not a record of the narrated event."
+     }
+    },
+    {
+     "text": "In late 2006, Blockbuster launched its boldest weapon: Total Access.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "title",
+       "text": "TOTAL ACCESS",
+       "sub": "Blockbuster, late 2006"
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original explanatory motion graphic; not archival footage."
+     }
+    },
+    {
+     "text": "Subscribers rented by mail, like Netflix, but they could also return a mailed disc to a Blockbuster store and walk out with a free rental on the spot.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "scene",
+       "preset": "store",
+       "kicker": "TOTAL ACCESS",
+       "sign": "RETURN BY MAIL OR IN STORE",
+       "receipt": "TOTAL ACCESS\nIN-STORE EXCHANGE: FREE",
+       "sync": [
+        "return"
+       ]
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original illustrated reconstruction (cartoon); generic figures, not likenesses; not archival footage."
+     }
+    },
+    {
+     "text": "Netflix could not match that. Netflix had no stores.",
+     "pause": 0.3,
+     "visual": {
+      "commons": [
+       "File:Netflix envelope (2655128664).jpg"
+      ],
+      "motion": "zoom_in",
+      "classification": "illustrative_photograph",
+      "description": "A Netflix mailer envelope; dated photograph"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Netflix Blinks",
+   "card": true,
+   "beats": [
+    {
+     "text": "In 2007, Total Access hit Netflix hard. Netflix itself later said Blockbuster's online service grew rapidly in the first half of that year, while running large losses.",
+     "pause": 0.3,
+     "visual": {
+      "pixabay": [
+       "video:204306"
+      ],
+      "classification": "illustrative_stock_footage",
+      "description": "A stock ticker display; modern stock footage used as atmosphere, not a record of the narrated event."
+     }
+    },
+    {
+     "text": "In the second quarter of 2007, Netflix's subscriber count fell by fifty-five thousand.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "counter",
+       "to": 55000,
+       "prefix": "-",
+       "suffix": " SUBSCRIBERS",
+       "color": "red",
+       "kicker": "NETFLIX, Q2 2007",
+       "label": "From 6.797 million to 6.742 million | Netflix second-quarter 2007 results",
+       "sync": [
+        "fifty-five"
+       ]
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original explanatory motion graphic; not archival footage."
+     }
+    },
+    {
+     "text": "Reed Hastings said the results reflected the impact of intense competition, and Netflix cut its prices.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "portrait",
+       "backdrop": "File:Reed Hastings 2008 A.jpg",
+       "name": "REED HASTINGS",
+       "role": "Netflix chief executive",
+       "caption": "Pictured in 2008",
+       "side": "right"
+      },
+      "classification": "documented_photograph",
+      "description": "Original explanatory motion graphic; not archival footage."
+     }
+    },
+    {
+     "text": "In its annual report for 2007, Netflix told investors: our slowing growth appears primarily to be the result of the rapid growth of our direct competitor, Blockbuster Online.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "quote",
+       "text": "Our slowing growth appears primarily to be the result of the rapid growth of our direct competitor, Blockbuster Online.",
+       "who": "Netflix",
+       "when": "Form 10-K for 2007"
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original explanatory motion graphic; not archival footage."
+     }
+    },
+    {
+     "text": "Antioco later wrote: by early 2007, the success of Blockbuster Total Access did trigger serious M and A discussions between the two companies.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "quote",
+       "text": "By early 2007, the success of Blockbuster Total Access did trigger serious M&A discussions between the two companies.",
+       "who": "John Antioco",
+       "when": "LinkedIn post, 2022, as reported by Next TV"
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original explanatory motion graphic; not archival footage."
+     }
+    },
+    {
+     "text": "The upstart that had once offered itself to Blockbuster was now the company under pressure.",
+     "pause": 0.3,
+     "visual": {
+      "pixabay": [
+       "video:89985"
+      ],
+      "classification": "illustrative_stock_footage",
+      "description": "Hands playing chess; modern stock footage used as atmosphere, not a record of the narrated event."
+     }
+    },
+    {
+     "text": "But Total Access was expensive. Blockbuster estimated that its free in-store exchanges cost about one hundred and forty million dollars in 2007.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "counter",
+       "to": 140,
+       "prefix": "$",
+       "suffix": " MILLION",
+       "color": "red",
+       "kicker": "TOTAL ACCESS, 2007",
+       "label": "Estimated cost of free in-store exchanges | Blockbuster 2007 Form 10-K",
+       "sync": [
+        "hundred"
+       ]
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original explanatory motion graphic; not archival footage."
+     }
+    },
+    {
+     "text": "Inside the company, Antioco's relationship with Icahn had broken down, and his pay became the breaking point.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "scene",
+       "preset": "boardroom",
+       "kicker": "2007",
+       "chair": "THE BOARD"
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original illustrated reconstruction (cartoon); generic figures, not likenesses; not archival footage."
+     }
+    },
+    {
+     "text": "Antioco agreed to leave. In July 2007, he walked away with a negotiated bonus and an exit package.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "scene",
+       "preset": "boardroom",
+       "kicker": "JULY 2007",
+       "caption": "Antioco leaves Blockbuster",
+       "leave": true,
+       "sync": [
+        "leave"
+       ]
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original illustrated reconstruction (cartoon); generic figures, not likenesses; not archival footage."
+     }
+    }
+   ]
+  },
+  {
+   "title": "The Reversal",
+   "card": true,
+   "beats": [
+    {
+     "text": "His replacement was Jim Keyes, the former chief executive of Seven-Eleven and a career retailer.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "date",
+       "kicker": "JULY 2, 2007",
+       "text": "JIM KEYES",
+       "sub": "Former 7-Eleven chief executive becomes Blockbuster's CEO"
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original explanatory motion graphic; not archival footage."
+     }
+    },
+    {
+     "text": "Blockbuster raised Total Access prices, cut its advertising, and stopped promoting it in stores.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "statement",
+       "lines": [
+        "TOTAL ACCESS",
+        "Prices raised",
+        "Advertising cut",
+        "In-store promotion minimized"
+       ],
+       "big": 0,
+       "sync": [
+        "raised",
+        "advertising",
+        "promoting"
+       ]
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original explanatory motion graphic; not archival footage."
+     }
+    },
+    {
+     "text": "Its own annual report put it plainly: as a result of the pricing modifications, a significant number of our highest cost by-mail subscribers left the service.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "quote",
+       "text": "As a result of the pricing modifications, a significant number of our highest cost by-mail subscribers left the service.",
+       "who": "Blockbuster",
+       "when": "Form 10-K for 2007"
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original explanatory motion graphic; not archival footage."
+     }
+    },
+    {
+     "text": "Netflix noticed. It told investors that Blockbuster's retreat contributed to an acceleration in its own subscriber growth.",
+     "pause": 0.3,
+     "visual": {
+      "commons": [
+       "File:Reed Hastings 2008 outside A.jpg"
+      ],
+      "motion": "zoom_in",
+      "classification": "documented_photograph",
+      "description": "Reed Hastings, Berkeley, October 2008; dated photograph",
+      "people": true
+     }
+    },
+    {
+     "text": "Meanwhile, the ground was shifting under both companies.",
+     "pause": 0.3,
+     "visual": {
+      "pixabay": [
+       "video:107336"
+      ],
+      "classification": "illustrative_stock_footage",
+      "description": "Storm clouds gathering; modern stock footage used as atmosphere, not a record of the narrated event."
+     }
+    },
+    {
+     "text": "In 2007, Netflix had begun streaming films over the internet. And DVD rental kiosks, led by Redbox, were spreading outside supermarkets and drugstores.",
+     "pause": 0.3,
+     "visual": {
+      "pixabay": [
+       "video:124253"
+      ],
+      "classification": "illustrative_stock_footage",
+      "description": "A viewer on a sofa with a remote control; modern stock footage used as atmosphere, not a record of the narrated event.",
+      "cuts": [
+       {
+        "commons": [
+         "File:Redbox DVDs (10126408274).jpg"
+        ],
+        "motion": "pan_left",
+        "classification": "illustrative_photograph",
+        "description": "Redbox DVD rental kiosk; later illustrative photograph",
+        "at": "Redbox"
+       }
+      ]
+     }
+    },
+    {
+     "text": "In December 2008, Blockbuster's chief executive, Jim Keyes, was asked whether Netflix or Redbox was his biggest threat.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "date",
+       "kicker": "DECEMBER 2008",
+       "text": "NETFLIX OR REDBOX?",
+       "sub": "The Motley Fool asks Blockbuster's chief executive"
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original explanatory motion graphic; not archival footage."
+     }
+    },
+    {
+     "text": "His answer: neither Redbox nor Netflix are even on the radar screen in terms of competition.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "quote",
+       "text": "Neither RedBox nor Netflix are even on the radar screen in terms of competition.",
+       "who": "Jim Keyes, Blockbuster CEO",
+       "when": "The Motley Fool, December 2008"
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original explanatory motion graphic; not archival footage."
+     }
+    },
+    {
+     "text": "Keyes would later blame the media. In the credit crunch that followed, he argued, headlines predicting failure set off a run on the bank.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "quote",
+       "text": "When spin gets out there, it can create a run on the bank.",
+       "who": "Jim Keyes",
+       "when": "Fortune, March 2024"
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original explanatory motion graphic; not archival footage."
+     }
+    },
+    {
+     "text": "Whatever the cause, Blockbuster faced the crisis carrying heavy debt: seven hundred and eighty million dollars at the start of 2009.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "counter",
+       "to": 780.9,
+       "decimals": 1,
+       "prefix": "$",
+       "suffix": " MILLION",
+       "color": "red",
+       "kicker": "JANUARY 4, 2009",
+       "label": "Debt under credit facilities and senior notes | Blockbuster 2008 Form 10-K",
+       "sync": [
+        "seven"
+       ]
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original explanatory motion graphic; not archival footage."
+     }
+    },
+    {
+     "text": "On September 23, 2010, Blockbuster filed for Chapter 11 bankruptcy protection.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "date",
+       "kicker": "SEPTEMBER 23, 2010",
+       "text": "CHAPTER 11",
+       "sub": "Blockbuster files for bankruptcy protection"
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original explanatory motion graphic; not archival footage.",
+      "cuts": [
+       {
+        "pixabay": [
+         "video:162047"
+        ],
+        "classification": "illustrative_stock_footage",
+        "description": "A judge's gavel; modern stock footage used as atmosphere, not a record of the narrated event.",
+        "at": "bankruptcy"
+       }
+      ]
+     }
+    },
+    {
+     "text": "It still had about three thousand three hundred stores open in the United States.",
+     "pause": 0.3,
+     "visual": {
+      "commons": [
+       "File:Blockbuster store closing (5207565912).jpg"
+      ],
+      "motion": "pan_left",
+      "classification": "illustrative_photograph",
+      "description": "Blockbuster store closing, North Carolina, November 2010; dated photograph"
+     }
+    }
+   ]
+  },
+  {
+   "title": "The Last Store",
+   "card": true,
+   "beats": [
+    {
+     "text": "In April 2011, the satellite broadcaster Dish Network won Blockbuster at auction, with a bid valued at about three hundred and twenty million dollars.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "counter",
+       "to": 320,
+       "prefix": "$",
+       "suffix": " MILLION",
+       "color": "gold",
+       "kicker": "APRIL 2011",
+       "label": "Dish Network's winning bid for Blockbuster | Dish Network Form 8-K",
+       "sync": [
+        "three"
+       ]
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original explanatory motion graphic; not archival footage."
+     }
+    },
+    {
+     "text": "In November 2013, Dish announced that its last three hundred or so company-run stores in the United States would close.",
+     "pause": 0.3,
+     "visual": {
+      "commons": [
+       "File:Blockbuster Video store Closing, Miami Beach Florida, November 2013.jpg"
+      ],
+      "motion": "pan_right",
+      "classification": "illustrative_photograph",
+      "description": "Blockbuster store closing, Miami Beach, November 2013; dated photograph"
+     }
+    },
+    {
+     "text": "About two thousand eight hundred people lost their jobs.",
+     "pause": 0.3,
+     "visual": {
+      "commons": [
+       "File:BlockBuster-Video-Store-Closed.jpg"
+      ],
+      "motion": "zoom_in",
+      "classification": "illustrative_photograph",
+      "description": "A closed, stripped Blockbuster store, 2012; dated photograph"
+     }
+    },
+    {
+     "text": "A handful of franchised stores held on. By 2019, only one was left anywhere in the world, in Bend, Oregon.",
+     "pause": 0.3,
+     "visual": {
+      "commons": [
+       "File:The Last Blockbuster lawn.jpg"
+      ],
+      "motion": "pan_left",
+      "classification": "illustrative_photograph",
+      "description": "The last Blockbuster, Bend, Oregon; dated photograph"
+     }
+    },
+    {
+     "text": "Netflix, meanwhile, outgrew the very thing that had threatened Blockbuster. On September 29, 2023, it mailed its final DVDs.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "date",
+       "kicker": "NETFLIX",
+       "text": "SEPTEMBER 29, 2023",
+       "sub": "The last discs go out by mail"
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original explanatory motion graphic; not archival footage."
+     }
+    }
+   ]
+  },
+  {
+   "title": "What Really Happened",
+   "card": true,
+   "beats": [
+    {
+     "text": "So did Blockbuster simply ignore the internet? The record says no.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "verdict",
+       "kicker": "THE POPULAR VERDICT",
+       "claim": "Blockbuster ignored the internet.",
+       "verdict": "FALSE",
+       "note": "Online rental in 2004. No late fees in 2005. Total Access in 2006.",
+       "sync": [
+        "ignore",
+        "record"
+       ]
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original explanatory motion graphic; not archival footage."
+     }
+    },
+    {
+     "text": "It built an online service, gave up a fee worth about a seventh of its rental revenue, and launched a hybrid that Netflix's own filings treated as its main threat.",
+     "pause": 0.3,
+     "visual": {
+      "commons": [
+       "File:At a Blockbuster in Taichung 20061015.jpg"
+      ],
+      "motion": "pan_left",
+      "classification": "illustrative_photograph",
+      "description": "Inside a Blockbuster store, Taichung, October 2006; dated photograph",
+      "people": true
+     }
+    },
+    {
+     "text": "Blockbuster's failure was not a failure of vision. It was a failure to keep paying for the vision.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "statement",
+       "lines": [
+        "NOT A FAILURE OF VISION",
+        "A failure to keep paying for it"
+       ],
+       "big": 0,
+       "sync": [
+        "vision",
+        "paying"
+       ]
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original explanatory motion graphic; not archival footage."
+     }
+    },
+    {
+     "text": "Total Access won customers by spending money. After Antioco left, the new leadership decided the spending had to stop.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "scene",
+       "preset": "boardroom",
+       "kicker": "LATE 2007",
+       "chair": "NEW LEADERSHIP",
+       "votes": 6,
+       "sync": [
+        "stop"
+       ]
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original illustrated reconstruction (cartoon); generic figures, not likenesses; not archival footage."
+     }
+    },
+    {
+     "text": "The retreat came at the worst moment, as streaming, kiosks, debt and a recession closed in together.",
+     "pause": 0.3,
+     "visual": {
+      "pixabay": [
+       "video:132069"
+      ],
+      "classification": "illustrative_stock_footage",
+      "description": "A shuttered shopfront at night; modern stock footage used as atmosphere, not a record of the narrated event."
+     }
+    },
+    {
+     "text": "Could Blockbuster have won if it had kept going? Even Icahn admitted: to this day I don't know what would have happened.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "quote",
+       "text": "To this day I don't know what would have happened if we'd avoided the big blowup over Antioco's bonus and he'd continued growing Total Access.",
+       "who": "Carl Icahn",
+       "when": "Harvard Business Review, 2011, as reported by Home Media Magazine"
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original explanatory motion graphic; not archival footage."
+     }
+    },
+    {
+     "text": "But the lesson is sharper than the myth. Seeing the future is not enough. A company has to keep paying for it, while the old business is still paying the bills.",
+     "pause": 0.3,
+     "visual": {
+      "commons": [
+       "File:Blockbuster Video store - Byres Road - Glasgow circa 2011.jpg"
+      ],
+      "motion": "zoom_out",
+      "classification": "illustrative_photograph",
+      "description": "Blockbuster store, Byres Road, Glasgow, circa 2011; dated photograph"
+     }
+    },
+    {
+     "text": "In 2000, as its founders tell it, Netflix was for sale for fifty million dollars. Ten years later, Blockbuster was in bankruptcy court.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "scene",
+       "preset": "meeting",
+       "kicker": "DALLAS, 2000",
+       "caption": "Ten years before the bankruptcy",
+       "left_label": "NETFLIX",
+       "right_label": "BLOCKBUSTER",
+       "left_count": 3,
+       "right_count": 2,
+       "prop": "$50 MILLION",
+       "sync": [
+        "fifty"
+       ],
+       "seed": 180,
+       "zoom": -0.06
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original illustrated reconstruction (cartoon); generic figures, not likenesses; not archival footage."
+     }
+    },
+    {
+     "text": "And in Bend, Oregon, one blue-and-yellow sign outlived the empire that built it.",
+     "pause": 0.3,
+     "visual": {
+      "commons": [
+       "File:The Last Blockbuster storefront.jpg"
+      ],
+      "motion": "zoom_out",
+      "classification": "illustrative_photograph",
+      "description": "The last Blockbuster, Bend, Oregon; dated photograph",
+      "reuse": true
+     }
+    },
+    {
+     "text": "If you want to see another giant that saw the future first and still lost it, watch our documentary on Nokia. And subscribe to Gilded Echo for the next story.",
+     "pause": 0.3,
+     "visual": {
+      "graphic": {
+       "type": "statement",
+       "lines": [
+        "NEXT ON GILDED ECHO",
+        "How Nokia Lost Its Empire"
+       ],
+       "big": 0,
+       "sync": [
+        "Nokia"
+       ]
+      },
+      "classification": "original_editorial_animation",
+      "description": "Original explanatory motion graphic; not archival footage."
+     }
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "slug": "the-fifty-million-dollar-meeting",
+   "beats": [
+    24,
+    28
+   ],
+   "title": "The $50 Million Meeting Blockbuster Says Never Happened",
+   "headline": "NETFLIX FOR\n$50 MILLION?",
+   "description": "Netflix's founders say Blockbuster laughed at their offer. Blockbuster's former CEO says that's not what happened.",
+   "cta": "So what happened when Blockbuster finally took Netflix seriously? The full documentary is linked below.",
+   "hashtags": [
+    "#Blockbuster",
+    "#Netflix",
+    "#BusinessHistory",
+    "#Shorts"
+   ],
+   "editorial": {
+    "hook": "Randolph recalls a $50 million price and a CEO struggling not to laugh.",
+    "review_status": "automated_editorial_review"
+   }
+  },
+  {
+   "slug": "the-apollo-13-story",
+   "beats": [
+    19,
+    22
+   ],
+   "title": "Netflix's Famous Origin Story Is Disputed by Its Own Co-Founder",
+   "headline": "THE $40\nLATE FEE MYTH",
+   "description": "Did a late fee for Apollo 13 really inspire Netflix? Its two co-founders tell it differently.",
+   "cta": "And that money-losing startup would soon have Blockbuster in its sights. Watch the full story, linked below.",
+   "hashtags": [
+    "#Blockbuster",
+    "#Netflix",
+    "#BusinessHistory",
+    "#Shorts"
+   ],
+   "editorial": {
+    "hook": "Netflix has a famous origin story.",
+    "review_status": "automated_editorial_review"
+   }
+  },
+  {
+   "slug": "blockbuster-did-fight-back",
+   "beats": [
+    30,
+    32
+   ],
+   "title": "Blockbuster Did Not Ignore Netflix",
+   "headline": "BLOCKBUSTER\nFOUGHT BACK",
+   "description": "It launched online rental, abolished late fees and spent hundreds of millions doing it.",
+   "cta": "Then it launched its boldest weapon of all. The full documentary is linked below.",
+   "hashtags": [
+    "#Blockbuster",
+    "#Netflix",
+    "#BusinessHistory",
+    "#Shorts"
+   ],
+   "editorial": {
+    "hook": "Blockbuster did not ignore Netflix.",
+    "review_status": "automated_editorial_review"
+   }
+  },
+  {
+   "slug": "the-year-netflix-went-backwards",
+   "beats": [
+    39,
+    42
+   ],
+   "title": "The Year Blockbuster Had Netflix on the Ropes",
+   "headline": "NETFLIX WENT\nBACKWARDS",
+   "description": "In 2007, Blockbuster's Total Access cost Netflix subscribers, and Netflix said so in its own annual report.",
+   "cta": "So why did Blockbuster stop? The answer is in the full documentary, linked below.",
+   "hashtags": [
+    "#Blockbuster",
+    "#Netflix",
+    "#BusinessHistory",
+    "#Shorts"
+   ],
+   "editorial": {
+    "hook": "In 2007, Total Access hit Netflix hard.",
+    "review_status": "automated_editorial_review"
+   }
+  },
+  {
+   "slug": "not-even-on-the-radar",
+   "beats": [
+    54,
+    58
+   ],
+   "title": "Blockbuster CEO: Netflix Is \"Not Even on the Radar\"",
+   "headline": "NOT EVEN ON\nTHE RADAR",
+   "description": "In December 2008, Blockbuster's CEO dismissed Netflix and Redbox. Less than two years later, Blockbuster was bankrupt.",
+   "cta": "To see how it came to this, watch the full documentary linked below.",
+   "hashtags": [
+    "#Blockbuster",
+    "#Netflix",
+    "#BusinessHistory",
+    "#Shorts"
+   ],
+   "editorial": {
+    "hook": "In December 2008, Blockbuster's chief executive was asked whether Netflix or Redbox was his biggest threat.",
+    "review_status": "automated_editorial_review"
+   }
+  }
+ ]
+}

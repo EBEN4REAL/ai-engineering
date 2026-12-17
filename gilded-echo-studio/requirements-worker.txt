@@ -1,0 +1,9 @@
+# Runtime subset of the existing production lock; Torch/Kokoro are in the voice target.
+setuptools==84.2.1
+urllib3==2.8.0
+numpy==2.4.6
+pillow==13.0.0
+requests==2.34.2
+soundfile==0.14.0
+pydantic==2.14.4
+ollama==0.6.5

@@ -1,0 +1,48 @@
+# UNDEPLOYED TEMPLATE. Suspended by default. No provider account or credentials.
+# One single-authority node only; do not share SQLite WAL across unrelated nodes.
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: gilded-echo-cpu-worker
+spec:
+  suspend: true
+  backoffLimit: 0
+  activeDeadlineSeconds: 7500
+  ttlSecondsAfterFinished: 300
+  template:
+    spec:
+      restartPolicy: Never
+      automountServiceAccountToken: false
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        runAsGroup: 10001
+        fsGroup: 10001
+      containers:
+        - name: worker
+          image: YOUR_REGISTRY/gilded-echo@sha256:YOUR_VERIFIED_IMAGE_DIGEST
+          # Preserve the image init/subreaper entrypoint for child cleanup.
+          args: [python, -m, production, work, --state, /state, --environment, cloud-cpu, --max-jobs, '1', --idle-seconds, '0']
+          resources:
+            requests: {cpu: '4', memory: 8Gi}
+            limits: {cpu: '6', memory: 12Gi}
+          securityContext:
+            readOnlyRootFilesystem: true
+            allowPrivilegeEscalation: false
+            capabilities: {drop: [ALL]}
+          env:
+            - {name: GILDED_ECHO_EXECUTION_KIND, value: cloud}
+            - {name: GILDED_ECHO_FINANCE_DB, value: /state/finance/ledger.sqlite3}
+            - {name: GILDED_ECHO_PRICING_REGISTRY, value: /run/config/pricing.json}
+            - {name: GILDED_ECHO_FINANCIAL_POLICY, value: /run/config/policy.json}
+          volumeMounts:
+            - {name: state, mountPath: /state}
+            - {name: config, mountPath: /run/config, readOnly: true}
+            - {name: scratch, mountPath: /tmp}
+      volumes:
+        - name: state
+          persistentVolumeClaim: {claimName: YOUR_SINGLE_AUTHORITY_BLOCK_VOLUME}
+        - name: config
+          secret: {secretName: YOUR_PREEXISTING_OPERATOR_CONFIGURATION}
+        - name: scratch
+          emptyDir: {sizeLimit: 2Gi}

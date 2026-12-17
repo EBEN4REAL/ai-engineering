@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "assessment_date": "2026-12-14",
+  "timezone": "Africa/Lagos",
+  "problem": "Three continuation replies repeated the same existing 100-word introduction; the original four-request cap was exhausted.",
+  "resolution": "One separately bounded focused editorial-addition phase, without prior narration to copy; old counters and financial authority retained.",
+  "automated_tests": {
+    "command": ".venv/bin/python -m pytest -q",
+    "passed": 562,
+    "failed": 0,
+    "seconds": 44.86,
+    "exit_code": 0
+  },
+  "focused_tests": {
+    "command": ".venv/bin/python -m pytest -q tests/test_topic_to_video.py",
+    "passed": 32,
+    "failed": 0,
+    "exit_code": 0
+  },
+  "dependency_compatibility": {
+    "command": ".venv/bin/python -m pip check",
+    "exit_code": 0
+  },
+  "live_recovery": {
+    "scope": "Actual bounded local-model repair of the failed chapter, under the existing production budget; not a completed documentary",
+    "production_slug": "how-blockbuster-lost-everything-to-netflix-6629b76a",
+    "chapter": 2,
+    "before_words": [
+      327,
+      137,
+      0,
+      0,
+      0,
+      0
+    ],
+    "after_words": [
+      327,
+      265,
+      0,
+      0,
+      0,
+      0
+    ],
+    "minimum_chapter_words": 252,
+    "original_parts_preserved": 4,
+    "recovery": {
+      "strategy": "focused-editorial-addition-v1",
+      "attempts": 2,
+      "outcomes": [
+        {
+          "attempt": 1,
+          "new_words": 69,
+          "focus": "The Practical Trade-Offs of Netflix's DVD-by-Mail Model"
+        },
+        {
+          "attempt": 2,
+          "new_words": 59,
+          "focus": "The Trade-Off of Convenience and Control"
+        }
+      ]
+    },
+    "model_stats": {
+      "model_calls": 2,
+      "cache_hits": 0
+    },
+    "elapsed_seconds": 46.039,
+    "budget_usd": "1.00",
+    "full_documentary_generated": false,
+    "published": false,
+    "historical_facts_verified": false,
+    "after_editorial_correction_words": [
+      327,
+      270,
+      0,
+      0,
+      0,
+      0
+    ],
+    "assistant_editorial_corrections": 6,
+    "human_editorial_approval": false,
+    "resume_check": {
+      "next_requested_chapter": 3,
+      "completed_chapters_skipped": true,
+      "new_inference_calls": 0,
+      "production_checkpoint_changed": false
+    }
+  },
+  "financial_controls": {
+    "production_id": "how-blockbuster-lost-everything-to-netflix-6629b76a-d69b45d4edb0",
+    "state": "ready",
+    "budget_usd": "1.00",
+    "production_starts": 1.0,
+    "recovery_operations": 2,
+    "outstanding_operations": 0,
+    "budget_topup_performed": false
+  },
+  "current_chapter_words": [
+    327,
+    270,
+    0,
+    0,
+    0,
+    0
+  ],
+  "original_chapter_two_parts": 4,
+  "recovery_attempts_used": 2,
+  "recovery_attempts_maximum": 2,
+  "existing_draft_preserved": true,
+  "backups": [
+    ".gilded_echo/authoring_checkpoint.before-focused-recovery.json",
+    ".gilded_echo/authoring_checkpoint.before-editorial-correction.json"
+  ],
+  "assistant_editorial_revision": {
+    "changed_beats": 6,
+    "human_approval": false,
+    "reason": "Correct the generated inventory-elimination error, preserve physical rental/return obligations, and make new analysis conditional.",
+    "history": [
+      {
+        "chapter": 2,
+        "actor": "assistant",
+        "human_approval": false,
+        "reason": "Correct the false inventory-elimination claim and distinguish shifting rental obligations from eliminating them; keep supplementary analysis conditional.",
+        "basis": "Logical implications of the provided physical-disc rental premise; not independent historical verification.",
+        "changes": [
+          {
+            "before_sha256": "b5fac3639b0014aab0dbc93e86555437ef2b161d43cc8cc3355c33ccc6efd9dd",
+            "after_sha256": "88dc3c9c50cd1997e019b3d96856916c75c96f919e2e926526deb7b1baeb2887"
+          },
+          {
+            "before_sha256": "08dfb3081548b0590c7a929651d3dfa6d4eeca8cbbb169534339b0a9317294d5",
+            "after_sha256": "0e0bd6e69aa9ffc045fab57eb91da464bb9f385d7fdfb125518b86d21dcf5bf4"
+          },
+          {
+            "before_sha256": "b7e7cf735dc102341082c92d3cce36b7663b67e532d4470df83a1fc10fd9468c",
+            "after_sha256": "33dfb9200228d4e8ff8f5cf95427de77934181ccd7eac509243df06a0df4c44d"
+          },
+          {
+            "before_sha256": "68a8e9de6cb52010e66508fa2f9d163f7a22a53443a7839aaf1a000e59310efd",
+            "after_sha256": "13039d50f563ebd17d3c1afd093e297af16d7292a3629f3bb9c06fbdd8c3691b"
+          },
+          {
+            "before_sha256": "dc6dd9de9a85f37c2bee74b688e1b5793d90bd6197cac099f4148d7420b781c0",
+            "after_sha256": "4c945221366e35d8636285404773b1cdd8581547b1ac6d9e992308f448f2748a"
+          },
+          {
+            "before_sha256": "75fe873f8fc74ebd4cf037e98733365a99dce1a4f54c2206b8e25807a790ffc8",
+            "after_sha256": "71d0dc6c9a6d3f23f3935ed3cc08ece6406242c872950a24f2f73c43aa3da4a0"
+          }
+        ]
+      }
+    ]
+  },
+  "resume_verification": {
+    "next_requested_chapter": 3,
+    "completed_chapters_skipped": true,
+    "new_inference_calls": 0,
+    "production_checkpoint_changed": false
+  },
+  "next_pending_chapter": 3,
+  "full_documentary_completed": false,
+  "published": false,
+  "paid_infrastructure_provisioned": false,
+  "known_limits": [
+    "The real model needed editorial correction even after its word-count target was reached.",
+    "Generated documentary facts and final audiovisual quality remain unverified; human source/editorial review is still required.",
+    "Both recovery attempts are already used for chapter 2; resuming does not reset them. That chapter is now long enough and is skipped.",
+    "Later chapters remain pending and may still stop on inadequate content or financial/provider constraints."
+  ],
+  "files_modified": [
+    "topic_to_video.py",
+    "tests/test_topic_to_video.py",
+    "docs/TOPIC_TO_VIDEO.md"
+  ],
+  "sha256": {
+    "topic_to_video.py": "714ab3c4a77be39d2b68ca1c14ab06c8b6f6e1d4121a3e5d0262f7e9433d63a0",
+    "tests/test_topic_to_video.py": "8d89461e5a1070e102c1233068768f464e8e16a5c8d7b21fd7c491c8af0c1e71",
+    "docs/TOPIC_TO_VIDEO.md": "0dc839e2f6aeaa0eb6d3620feaebe74f432b29f8f387c7942fe80eb0689b0ab2"
+  }
+}

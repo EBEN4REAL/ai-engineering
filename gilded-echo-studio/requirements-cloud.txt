@@ -1,0 +1,2 @@
+# Optional S3 adapter. Not required by offline tests or local filesystem workers.
+boto3==1.44.22

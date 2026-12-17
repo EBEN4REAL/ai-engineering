@@ -1,0 +1,24 @@
+{
+  "slug": "studio-test",
+  "title": "Studio pipeline test",
+  "voice": "bm_george", "speed": 0.95,
+  "topic_terms": "\\brom|roman|empire|imperial|ancient|legion",
+  "music": ["assets/music/documentary.mp3"],
+  "chapters": [
+    {"title": "Cold open", "beats": [
+      {"text": "On the twenty-fourth of August, in the year 410, the unthinkable happened.",
+       "visual": {"commons": ["File:Sack of Rome by the Visigoths on 24 August 410 by JN Sylvestre 1890.jpg"], "motion": "tilt_down"}},
+      {"text": "For the first time in eight hundred years, a foreign army walked through the streets of Rome.", "hold": true},
+      {"text": "And the emperor? He was hundreds of miles away, feeding his birds.",
+       "visual": {"commons": ["File:J. W. Waterhouse - The favourites of the Emperor Honorius - Google Art ProjectFXD.jpg"]}}
+    ]},
+    {"title": "Rotten From Within", "beats": [
+      {"text": "The empire's enemies were not only at the gates. Some sat in the Senate itself.",
+       "visual": {"commons": ["File:Jean-Léon Gérôme - The Death of Caesar - Walters 37884.jpg"], "motion": "pan_left"}},
+      {"text": "By 409, the West had already lost control of much of its own territory.",
+       "visual": {"commons": ["File:Western Roman Empire 409.png"], "motion": "fit"}},
+      {"text": "Its legions, once the finest army on Earth, were stretched to breaking point.",
+       "visual": {"query": "Roman legion reenactment", "description": "Roman legionaries in armour with shields", "people": true}}
+    ]}
+  ]
+}

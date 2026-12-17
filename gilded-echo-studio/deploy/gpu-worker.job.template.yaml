@@ -1,0 +1,44 @@
+# UNDEPLOYED, SUSPENDED TEMPLATE. GPU adapter/model/licensing must be validated.
+# Uses an explicitly supplied CUDA-capable image, not the CPU-only Docker image.
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: gilded-echo-gpu-worker
+spec:
+  suspend: true
+  backoffLimit: 0
+  activeDeadlineSeconds: 3600
+  ttlSecondsAfterFinished: 300
+  template:
+    spec:
+      restartPolicy: Never
+      automountServiceAccountToken: false
+      securityContext: {runAsNonRoot: true, runAsUser: 10001, runAsGroup: 10001, fsGroup: 10001}
+      containers:
+        - name: worker
+          image: YOUR_REGISTRY/YOUR_TESTED_GPU_IMAGE@sha256:YOUR_VERIFIED_DIGEST
+          # The tested GPU image must retain an init/subreaper entrypoint.
+          args: [python, -m, production, work, --state, /state, --environment, gpu, --resources, gpu, --max-jobs, '1']
+          resources:
+            requests: {cpu: '4', memory: 16Gi}
+            limits: {cpu: '8', memory: 32Gi, nvidia.com/gpu: '1'}
+          securityContext:
+            readOnlyRootFilesystem: true
+            allowPrivilegeEscalation: false
+            capabilities: {drop: [ALL]}
+          env:
+            - {name: GILDED_ECHO_EXECUTION_KIND, value: cloud}
+            - {name: GILDED_ECHO_FINANCE_DB, value: /state/finance/ledger.sqlite3}
+            - {name: GILDED_ECHO_PRICING_REGISTRY, value: /run/config/pricing.json}
+            - {name: GILDED_ECHO_FINANCIAL_POLICY, value: /run/config/policy.json}
+          volumeMounts:
+            - {name: config, mountPath: /run/config, readOnly: true}
+            - {name: state, mountPath: /state}
+            - {name: scratch, mountPath: /tmp}
+      volumes:
+        - name: config
+          secret: {secretName: YOUR_PREEXISTING_OPERATOR_CONFIGURATION}
+        - name: state
+          persistentVolumeClaim: {claimName: YOUR_SINGLE_AUTHORITY_BLOCK_VOLUME}
+        - name: scratch
+          emptyDir: {sizeLimit: 4Gi}

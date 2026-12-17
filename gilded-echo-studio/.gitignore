@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+.env
+.vscode/
+.DS_Store
+output/
+.pytest_cache/
+.envtools/
+.security-venv/
+docs/software/licenses/
+
+# render and debug logs
+*.log
+
+# media: large files with third-party licences (YouTube Audio Library music, downloaded images)
+assets/
+
+# cloned third-party tools (ACE-Step has its own git repository)
+tools/
+
+# personal notes
+text.py

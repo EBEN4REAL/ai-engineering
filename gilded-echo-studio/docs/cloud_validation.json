@@ -1,0 +1,195 @@
+{
+  "scope": "Functional infrastructure validation on six seconds of original synthetic media, not a documentary cost/throughput benchmark",
+  "results": [
+    {
+      "environment": "native-macos",
+      "job_id": "88bcebbe14514de0b1f0e4588613f74a",
+      "state": "awaiting_approval",
+      "artifact_count": 25,
+      "streams": {
+        "size_bytes": 12134954,
+        "format_duration": 6.0,
+        "bitrate_mbps": 16.18,
+        "video_codec": "h264",
+        "profile": "High",
+        "tag": "avc1",
+        "pix_fmt": "yuv420p",
+        "width": 1920,
+        "height": 1080,
+        "frame_rate": "30/1",
+        "video_bitrate_mbps": 15.92,
+        "audio_codec": "aac",
+        "video_start": 0.0,
+        "audio_start": 0.0,
+        "video_duration": 6.0,
+        "audio_duration": 6.0,
+        "start_offset_ms": 0.0,
+        "end_offset_ms": 0.0
+      },
+      "decode": {
+        "exit_code": 0,
+        "errors": 0,
+        "first_errors": [],
+        "frames": 180,
+        "seconds": 0.8
+      },
+      "subtitle_ink_delta": 0.041291,
+      "observed_stage_usage": [
+        {
+          "step": "render",
+          "status": "ok",
+          "seconds": 48.3,
+          "cpu_seconds": 130.5,
+          "peak_rss_mb": 936,
+          "finished": "2026-12-10T22:01:36",
+          "machine": "Darwin arm64, 14 cores, 24 GB",
+          "profile": "eco",
+          "workers": 1,
+          "finance_job": "965e0c443c714e72aad11856ff8cba1e"
+        }
+      ],
+      "total_cloud_cost_verified": false
+    },
+    {
+      "environment": "linux-arm64",
+      "job_id": "b1d5b5295b204aa5ab3f43a6c8ec875e",
+      "state": "awaiting_approval",
+      "artifact_count": 25,
+      "streams": {
+        "size_bytes": 10132686,
+        "format_duration": 6.0,
+        "bitrate_mbps": 13.51,
+        "video_codec": "h264",
+        "profile": "High",
+        "tag": "avc1",
+        "pix_fmt": "yuv420p",
+        "width": 1920,
+        "height": 1080,
+        "frame_rate": "30/1",
+        "video_bitrate_mbps": 13.26,
+        "audio_codec": "aac",
+        "video_start": 0.0,
+        "audio_start": 0.0,
+        "video_duration": 6.0,
+        "audio_duration": 6.0,
+        "start_offset_ms": 0.0,
+        "end_offset_ms": 0.0
+      },
+      "decode": {
+        "exit_code": 0,
+        "errors": 0,
+        "first_errors": [],
+        "frames": 180,
+        "seconds": 0.7
+      },
+      "subtitle_ink_delta": 0.050036,
+      "observed_stage_usage": [
+        {
+          "step": "render",
+          "status": "ok",
+          "seconds": 79.8,
+          "cpu_seconds": 151.5,
+          "peak_rss_mb": 1195,
+          "finished": "2026-12-10T21:10:54",
+          "machine": "Linux aarch64, 14 cores, 8 GB",
+          "profile": "eco",
+          "workers": 1,
+          "finance_job": "4b67901c1df64e9a95af8c315eff9cf9"
+        }
+      ],
+      "total_cloud_cost_verified": false
+    },
+    {
+      "environment": "linux-amd64-emulated",
+      "job_id": "983a57d153564d788609c11ba112d942",
+      "state": "awaiting_approval",
+      "artifact_count": 25,
+      "streams": {
+        "size_bytes": 10120473,
+        "format_duration": 6.0,
+        "bitrate_mbps": 13.49,
+        "video_codec": "h264",
+        "profile": "High",
+        "tag": "avc1",
+        "pix_fmt": "yuv420p",
+        "width": 1920,
+        "height": 1080,
+        "frame_rate": "30/1",
+        "video_bitrate_mbps": 13.24,
+        "audio_codec": "aac",
+        "video_start": 0.0,
+        "audio_start": 0.0,
+        "video_duration": 6.0,
+        "audio_duration": 6.0,
+        "start_offset_ms": 0.0,
+        "end_offset_ms": 0.0
+      },
+      "decode": {
+        "exit_code": 0,
+        "errors": 0,
+        "first_errors": [],
+        "frames": 180,
+        "seconds": 0.7
+      },
+      "subtitle_ink_delta": 0.050056,
+      "observed_stage_usage": [
+        {
+          "step": "render",
+          "status": "ok",
+          "seconds": 116.3,
+          "cpu_seconds": 220.0,
+          "peak_rss_mb": 1233,
+          "finished": "2026-12-10T21:11:38",
+          "machine": "Linux x86_64, 14 cores, 8 GB",
+          "profile": "eco",
+          "workers": 1,
+          "finance_job": "9f112c56cb5e403e947a3a52f5288d27"
+        }
+      ],
+      "total_cloud_cost_verified": false
+    }
+  ],
+  "limitations": [
+    "x86-64 ran under local Docker emulation, not a measured cloud CPU.",
+    "Linux uses redistributable substitute fonts; pixel identity across platforms is not asserted.",
+    "GPU workers, real hosted inference and remote object storage were not provisioned or benchmarked.",
+    "No paid infrastructure or commercial model API was used."
+  ],
+  "validation_completed_date": "2026-12-11",
+  "validation_timezone": "Africa/Lagos",
+  "automated_tests": {
+    "command": ".venv/bin/python -m pytest -q",
+    "passed": 320,
+    "failed": 0,
+    "duration_seconds": 20.84,
+    "requires_cloud_subscription": false
+  },
+  "containers": {
+    "final_build_targets": [
+      "worker (linux/arm64)",
+      "api (linux/arm64)",
+      "core (linux/amd64)"
+    ],
+    "compose_validation_command": "docker compose -f compose.yaml -f compose.api.yaml config --quiet",
+    "compose_validation_exit_code": 0,
+    "validation_containers_running_after_checks": 0
+  },
+  "http_control_worker_integration": {
+    "scope": "Real local HTTP API with separate bounded Docker worker; no paid requests",
+    "api_container": "gilded-control-validation-28f7ec42",
+    "state_volume": "gilded-control-validation-28f7ec42-state",
+    "date": "2026-12-11",
+    "job_id": "e1fa30ae516c4df5af7344259103f2ff",
+    "worker_result": {
+      "jobs_processed": 1
+    },
+    "pre_review_state": "awaiting_approval",
+    "state": "completed",
+    "progress": 1.0,
+    "customer_artifact_count": 2,
+    "cost_report_available": true,
+    "signed_descriptor_verified": true,
+    "http_authentication_verified": true,
+    "container_state": "exited"
+  }
+}

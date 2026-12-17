@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-11",
+  "timezone": "Africa/Lagos",
+  "scope": "Commercial compliance engineering validation, not legal clearance",
+  "tests": {
+    "command": ".venv/bin/python -m pytest -q",
+    "passed": 423,
+    "failed": 0,
+    "duration_seconds": 26.04
+  },
+  "registry_entries": 41,
+  "initial_python_packages": 113,
+  "captured_license_files": 283,
+  "package_review_flags": 7,
+  "container_builds": {
+    "api": {
+      "id": "sha256:f8953573995ed0d80fa15757ec87f3e4fca065e5393cf15cb23d911b501777b1",
+      "architecture": "arm64",
+      "build_exit_code": 0
+    },
+    "core": {
+      "id": "sha256:ee1ab5f74f40984656123b8ccd9c14e937fd9e106748688b0cbd4ee015051ae5",
+      "architecture": "arm64",
+      "build_exit_code": 0
+    },
+    "worker": {
+      "id": "sha256:673441b55ac65038dd319e8995881497e43f836f2a22fe2402f3ff79a84c377d",
+      "architecture": "arm64",
+      "build_exit_code": 0
+    }
+  },
+  "native_render": {
+    "environment": "native-macos",
+    "job_id": "428e14b9fb6f43e78895574c86028eb6",
+    "state": "awaiting_approval",
+    "progress": 1.0,
+    "video": {
+      "width": 1920,
+      "height": 1080,
+      "codec": "h264",
+      "pix_fmt": "yuv420p",
+      "duration": 6.0,
+      "audio_codec": "aac",
+      "start_offset_ms": 0.0,
+      "end_offset_ms": 0.0,
+      "sha256": "f4e26ec81b02d727a071a6818341a02819ea1ae1693820ed36bdaca22a26f700",
+      "bytes": 12134954,
+      "decode_exit_code": 0
+    },
+    "compliance": {
+      "status": "BLOCKED",
+      "legal_clearance": false,
+      "unresolved": 11,
+      "reports_accessible": true,
+      "video_delivery_blocked": true,
+      "final_completion_blocked": true,
+      "report_identity_verified": true,
+      "supporting_artifact_hashes_verified": true,
+      "checkpoint_review_checkout_and_commit": "passed",
+      "media_preserved_without_reencoding": true
+    },
+    "artifact_count": 29,
+    "subscription_usage": {
+      "tenant": "smoke",
+      "credits": {
+        "premium_credits": {
+          "unexpired_balance": 0,
+          "reserved": 0,
+          "available": 0
+        },
+        "production_seconds": {
+          "unexpired_balance": 1194,
+          "reserved": 4,
+          "available": 1190
+        }
+      },
+      "generated_seconds": 6,
+      "completed_seconds": 0,
+      "generated_minutes": 0.1,
+      "completed_minutes": 0.0
+    },
+    "scope": "Original six-second functional render/compliance check, not documentary legal clearance or cost benchmark",
+    "paid_requests": 0
+  },
+  "docker_render": {
+    "environment": "linux-arm64-docker",
+    "job_id": "cfe67ea6d31548d89c6d32f79d19ad46",
+    "state": "awaiting_approval",
+    "progress": 1.0,
+    "video": {
+      "width": 1920,
+      "height": 1080,
+      "codec": "h264",
+      "pix_fmt": "yuv420p",
+      "duration": 6.0,
+      "audio_codec": "aac",
+      "start_offset_ms": 0.0,
+      "end_offset_ms": 0.0,
+      "sha256": "b9e85e6c93e255b11c2db61ebf81b6e73faf8d19bdbf58de6276d6f237f6db21",
+      "bytes": 10132686,
+      "decode_exit_code": 0
+    },
+    "compliance": {
+      "status": "BLOCKED",
+      "legal_clearance": false,
+      "unresolved": 22,
+      "reports_accessible": true,
+      "video_delivery_blocked": true,
+      "final_completion_blocked": true,
+      "report_identity_verified": true,
+      "supporting_artifact_hashes_verified": true,
+      "checkpoint_review_checkout_and_commit": "passed",
+      "media_preserved_without_reencoding": true
+    },
+    "artifact_count": 29,
+    "subscription_usage": {
+      "tenant": "smoke",
+      "credits": {
+        "premium_credits": {
+          "unexpired_balance": 0,
+          "reserved": 0,
+          "available": 0
+        },
+        "production_seconds": {
+          "unexpired_balance": 1194,
+          "reserved": 4,
+          "available": 1190
+        }
+      },
+      "generated_seconds": 6,
+      "completed_seconds": 0,
+      "generated_minutes": 0.1,
+      "completed_minutes": 0.0
+    },
+    "scope": "Original six-second functional render/compliance check, not documentary legal clearance or cost benchmark",
+    "paid_requests": 0
+  },
+  "existing_productions": {
+    "the-rise-and-fall-of-nokia": {
+      "status": "BLOCKED",
+      "unresolved": 397,
+      "assets": 131,
+      "legal_clearance": false
+    },
+    "2008-the-year-the-world-almost-went-bankrupt": {
+      "status": "BLOCKED",
+      "unresolved": 344,
+      "assets": 100,
+      "legal_clearance": false
+    }
+  },
+  "checks": {
+    "compileall_exit_code": 0,
+    "compose_configuration_exit_code": 0,
+    "commercial_clearance": false
+  },
+  "limitations": [
+    "No licence purchases, provider consents or legal opinions obtained.",
+    "Existing documentaries retain unresolved rights/research issues.",
+    "ARM64 containers tested locally; x86-64 not executed in this validation.",
+    "No paid API/model requests or cloud resources provisioned."
+  ],
+  "follow_up_validation": {
+    "report": "docs/content_validation.json",
+    "tests_passed": 465,
+    "registry_entries": 45,
+    "legal_clearance": false
+  }
+}

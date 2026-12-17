@@ -1,0 +1,348 @@
+{
+  "schema_version": 1,
+  "assessment_date": "2026-12-14",
+  "timezone": "Africa/Lagos",
+  "scope": "Background-music implementation validation; no historical documentary topic selected, no new commercial clearance",
+  "tests": {
+    "command": ".venv/bin/python -m pytest -q",
+    "passed": 530,
+    "failed": 0,
+    "seconds": 32.65,
+    "exit_code": 0,
+    "focused_command": ".venv/bin/python -m pytest -q tests/test_music.py tests/test_studio.py",
+    "focused_passed": 39,
+    "focused_seconds": 6.55
+  },
+  "dependency_compatibility": {
+    "command": ".venv/bin/python -m pip check",
+    "exit_code": 0,
+    "result": "No broken requirements found."
+  },
+  "compilation": {
+    "exit_code": 0
+  },
+  "containers": {
+    "core_build_exit_code": 0,
+    "worker_build_exit_code": 0,
+    "api_build_exit_code": 0,
+    "architecture_exercised": "linux/arm64",
+    "api_admission_without_audio_imports": "PASS",
+    "linux_real_audio_generation": "PASS"
+  },
+  "previews": {
+    "schema_version": 1,
+    "scope": "Original engineering listening previews; not a historical documentary or full production benchmark",
+    "previews": [
+      {
+        "name": "investigation",
+        "wav": "output/music-validation-20261212/investigation/score.wav",
+        "sha256": "c8a90ca2f507ca0c338ae6cf98e7e420a53594939e7aa879c7ee152b428fbbf3",
+        "seconds": 12,
+        "sample_rate": 48000,
+        "channels": 2,
+        "subtype": "PCM_24",
+        "peak_dbfs": -2.552,
+        "rms_dbfs": -18.0,
+        "elapsed_seconds": 3.36,
+        "plan": {
+          "schema_version": 1,
+          "content_sha256": "63b73d5d709e1ff7cc29c559831a798d7899343701d509fec4bd030737c907ff",
+          "seed": 2584233905579843435,
+          "requested_seed": null,
+          "variation": 0,
+          "style": "investigative",
+          "transpose_semitones": -3,
+          "tempo": 83,
+          "sections": [
+            {
+              "chapter": 0,
+              "mood": "curious",
+              "reason": "literal chapter title/narration signals",
+              "tempo": 81,
+              "energy": 0.488
+            },
+            {
+              "chapter": 1,
+              "mood": "crisis",
+              "reason": "literal chapter title/narration signals",
+              "tempo": 89,
+              "energy": 0.65
+            },
+            {
+              "chapter": 2,
+              "mood": "resolve",
+              "reason": "literal chapter title/narration signals",
+              "tempo": 83,
+              "energy": 0.552
+            }
+          ],
+          "selection_method": "deterministic editable editorial rules; no AI inference",
+          "review_required": true
+        }
+      },
+      {
+        "name": "remembrance",
+        "wav": "output/music-validation-20261212/remembrance/score.wav",
+        "sha256": "4232fb8a102cd64f0670884ec64b31747c8b67b87152741c0e8ff7f59a3fe69d",
+        "seconds": 12,
+        "sample_rate": 48000,
+        "channels": 2,
+        "subtype": "PCM_24",
+        "peak_dbfs": -2.956,
+        "rms_dbfs": -18.0,
+        "elapsed_seconds": 3.756,
+        "plan": {
+          "schema_version": 1,
+          "content_sha256": "9a832328a276ec741c56b7d6688496bede72bc96f39bb46870d6d2951f45fde9",
+          "seed": 3610905205051733905,
+          "requested_seed": null,
+          "variation": 0,
+          "style": "reflective",
+          "transpose_semitones": 5,
+          "tempo": 65,
+          "sections": [
+            {
+              "chapter": 0,
+              "mood": "somber",
+              "reason": "literal chapter title/narration signals",
+              "tempo": 56,
+              "energy": 0.358
+            },
+            {
+              "chapter": 1,
+              "mood": "somber",
+              "reason": "literal chapter title/narration signals",
+              "tempo": 56,
+              "energy": 0.358
+            },
+            {
+              "chapter": 2,
+              "mood": "somber",
+              "reason": "literal chapter title/narration signals",
+              "tempo": 56,
+              "energy": 0.358
+            }
+          ],
+          "selection_method": "deterministic editable editorial rules; no AI inference",
+          "review_required": true
+        }
+      },
+      {
+        "name": "discovery",
+        "wav": "output/music-validation-20261212/discovery/score.wav",
+        "sha256": "06af76bded27bd230b84040bfac76c824b70a2774f87bab81bfe5190054de37b",
+        "seconds": 12,
+        "sample_rate": 48000,
+        "channels": 2,
+        "subtype": "PCM_24",
+        "peak_dbfs": -2.756,
+        "rms_dbfs": -18.0,
+        "elapsed_seconds": 3.857,
+        "plan": {
+          "schema_version": 1,
+          "content_sha256": "761af0296f6e7f38cee64259f6bb7162c1141ae852d395dc4b037227dbad2cda",
+          "seed": 15001727125676255250,
+          "requested_seed": null,
+          "variation": 0,
+          "style": "uplifting",
+          "transpose_semitones": 3,
+          "tempo": 92,
+          "sections": [
+            {
+              "chapter": 0,
+              "mood": "curious",
+              "reason": "literal chapter title/narration signals",
+              "tempo": 90,
+              "energy": 0.488
+            },
+            {
+              "chapter": 1,
+              "mood": "build",
+              "reason": "literal chapter title/narration signals",
+              "tempo": 96,
+              "energy": 0.65
+            },
+            {
+              "chapter": 2,
+              "mood": "resolve",
+              "reason": "literal chapter title/narration signals",
+              "tempo": 92,
+              "energy": 0.552
+            }
+          ],
+          "selection_method": "deterministic editable editorial rules; no AI inference",
+          "review_required": true
+        }
+      }
+    ],
+    "external_provider_calls": 0,
+    "ai_inference_calls": 0,
+    "human_listening_approval": false,
+    "notice": "Technical checks do not certify musical suitability, speech balance, originality or commercial rights."
+  },
+  "integration": {
+    "job_id": "2647680c9d47460d9d1f5836cfe54590",
+    "state": "awaiting_approval",
+    "scope": "Original six-second render/package fixture with automatic procedural music; no documentary topic selected",
+    "generated_music": {
+      "frames": 288000,
+      "sample_rate": 48000,
+      "channels": 2,
+      "subtype": "PCM_24",
+      "style": "cinematic",
+      "moods": [
+        "hook"
+      ],
+      "audio_sha256": "cbc77ff55b57bd3735ce30de440f96b3d9c576b3317cd08f827c1cfe1b3718f4",
+      "runtime_receipt_matches": true
+    },
+    "composition_metering": {
+      "events": 1,
+      "usage": {
+        "generated_audio_seconds": "6.0"
+      },
+      "billing_modes": [
+        "local"
+      ]
+    },
+    "human_listening_approval": false,
+    "published": false,
+    "external_music_model_used": false
+  },
+  "fixture_technical_verification": {
+    "label": "music-enabled-native",
+    "scope": "Original six-second engineering fixture; not the third documentary or full commercial benchmark",
+    "job_id": "2647680c9d47460d9d1f5836cfe54590",
+    "state": "awaiting_approval",
+    "profile": "eco",
+    "stages": [
+      {
+        "name": "render",
+        "status": "completed",
+        "attempts": 1,
+        "usage": {
+          "seconds": 49.8,
+          "cpu_seconds": 134.1,
+          "peak_rss_mb": 908,
+          "profile": "eco"
+        }
+      },
+      {
+        "name": "package",
+        "status": "completed",
+        "attempts": 1,
+        "usage": {
+          "seconds": 0.9,
+          "cpu_seconds": 1.1,
+          "peak_rss_mb": 50,
+          "profile": "eco"
+        }
+      }
+    ],
+    "video": {
+      "width": 1920,
+      "height": 1080,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "seconds": 6.0,
+      "audio_video_start_offset_ms": 0.0,
+      "decode_exit_code": 0
+    },
+    "reports": {
+      "production_manifest.json": {
+        "available": true,
+        "sha256": "d30bac42d4ada9ced74013a962bcafc267d38a7a8cb57e0d10b2bcbc344c5fcc",
+        "status": "reports_complete"
+      },
+      "performance_report.json": {
+        "available": true,
+        "sha256": "3640f2315769ff5b8484a657d3f8faba729bf2a63871d36fc289efbf8751e313",
+        "status": "observed_stage_history"
+      },
+      "cost_report.json": {
+        "available": true,
+        "sha256": "015e47cfb3020e6907e3de9740f31bb638a117eb6d3760daa9604864379b2596",
+        "status": "ready"
+      },
+      "quality_report.json": {
+        "available": true,
+        "sha256": "f2dd6e7a2ba63bc227d009e8be10051e7eb471e905048393f61f609ea0ff9635",
+        "status": "NOT_EVALUATED"
+      },
+      "compliance_report.json": {
+        "available": true,
+        "sha256": "3e4fcb0dcc8ab659f8944a52d1c942dcccbd68bcceac4edb8af2999877d02e7a",
+        "status": "BLOCKED"
+      },
+      "publishing_manifest.json": {
+        "available": true,
+        "sha256": "2a5762cb45926a1a8b363a44ac2ce5c64b8fb52a235601ee8528aedb3cec1868",
+        "status": null
+      }
+    },
+    "cost": {
+      "total_production_cost_usd": null,
+      "coverage_complete": false,
+      "estimated_cloud_execution_usd": null
+    },
+    "critical_controls": {
+      "delivery_blocked": true,
+      "publishing_package_blocked": true,
+      "completion_blocked": true,
+      "diagnostic_reports_accessible": true
+    },
+    "model_inference_exercised": false,
+    "historical_accuracy_validated": false,
+    "human_editorial_approval": false,
+    "paid_infrastructure_provisioned": false,
+    "published": false
+  },
+  "behavior": {
+    "automatic_generation_without_manual_score_block": true,
+    "existing_imported_track_selection_preserved": true,
+    "explicit_silence_supported": true,
+    "manual_moods_tempo_style_energy_seed_variation_supported": true,
+    "retries_reuse_checksum_verified_audio": true,
+    "shorts_reuse_parent_score_segment": true,
+    "paid_music_models_added": false,
+    "existing_finished_exports_rewritten": false
+  },
+  "known_limits": [
+    "Automatic selection uses editable English keyword and narrative-position rules.",
+    "Technical checks do not replace listening to the soundtrack and its narration mix.",
+    "No automatic copyright, licensing, editorial or public-launch clearance."
+  ],
+  "files": {
+    "created": [
+      "production/music.py",
+      "tests/test_music.py",
+      "tools/validate_music.py",
+      "docs/BACKGROUND_MUSIC.md",
+      "docs/music_validation.json"
+    ],
+    "modified": [
+      "score.py",
+      "studio.py",
+      "production/contracts.py",
+      "production/preflight.py",
+      "compliance/reports.py",
+      "src/production_engine.py"
+    ],
+    "sha256": {
+      "production/music.py": "36b515d06402b81b34b5d0ca7a6febc9972f147eaaeb3618b47b665613b4ed1c",
+      "tests/test_music.py": "973ed9316eff40b64ebef298abfdc12d48be3084e6328dc29b63c26067166bbd",
+      "tools/validate_music.py": "cae3c42c452558dfeb6a1d4bfc97e4fd043d714a614f79252b7114a2e557a192",
+      "docs/BACKGROUND_MUSIC.md": "bb15c9cbb8359fb3cad8310c060c1137b7f7396917509a1df6326cb3774e8a07",
+      "score.py": "bffdfd7fb1ea00a99dc9f2e59e500d33af1d71e53c206f4fc6ae96d60890903c",
+      "studio.py": "9040a3ac17ffcfcefb3d70d65003ced3bfb21a02ec8914283e443ab919b89fb5",
+      "production/contracts.py": "a347f08e2ae410fa0d50a237ee0c6143dea6f7fb12f86a5b3ec8d882dce180ba",
+      "production/preflight.py": "8652aab35354f7279203380b2d56b26c03154e43dc7b1eb85f10b163e63480e1",
+      "compliance/reports.py": "8a9a41007b756b308852ef046ef998d273b880f84b3c6d96c11c31ea8fc42689",
+      "src/production_engine.py": "848feb01c442ad0388423a7d5794315aa0e43a929657cf2bb292f341bf7888ad"
+    }
+  },
+  "reproduce_previews": ".venv/bin/python tools/validate_music.py --out output/music-validation",
+  "published": false,
+  "paid_cloud_resources_provisioned": false,
+  "historical_readiness_snapshot_overwritten": false
+}

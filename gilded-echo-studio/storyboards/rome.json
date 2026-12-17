@@ -1,0 +1,34 @@
+
+{
+  "title": "Why the Roman Empire Really Fell",
+  "scenes": [
+    {
+      "id": 1,
+      "title": "The greatness of Rome",
+      "narration": "For centuries, Rome stood at the heart of one of the most influential empires the world had ever known. Its roads, cities, and political institutions connected vast territories across Europe, Africa, and Asia.",
+      "image": "assets/images/rome.jpg",
+      "animation": "zoom_in"
+    },
+    {
+      "id": 2,
+      "title": "An empire across continents",
+      "narration": "At its greatest territorial extent under Emperor Trajan, Rome controlled lands surrounding the Mediterranean Sea. But governing such an enormous empire presented extraordinary political, economic, and military challenges.",
+      "image": "assets/images/roman_map.jpg",
+      "animation": "pan_right"
+    },
+    {
+      "id": 3,
+      "title": "Political instability",
+      "narration": "Political instability gradually weakened the foundations of Roman power. During the third century, civil wars, economic difficulties, and external pressures placed enormous strain on imperial institutions.",
+      "image": "assets/images/roman_emperor.jpg",
+      "animation": "zoom_out"
+    },
+    {
+      "id": 4,
+      "title": "The Western Empire collapses",
+      "narration": "In the year four hundred and seventy-six, Romulus Augustulus was deposed, marking the conventional end of the Western Roman Empire. Yet the Eastern Roman Empire survived, and Rome's cultural and political legacy continued to shape the world.",
+      "image": "assets/images/roman_collapse.jpg",
+      "animation": "zoom_in"
+    }
+  ]
+}

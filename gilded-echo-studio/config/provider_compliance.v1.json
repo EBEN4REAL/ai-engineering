@@ -1,0 +1,1488 @@
+{
+  "schema_version": 1,
+  "version": "provider-scope-review-2026-12-14.1",
+  "reviewed_on": "2026-12-11",
+  "not_legal_clearance": true,
+  "providers": {
+    "programmatic": {
+      "name": "Original deterministic graphics/music/synthetic test signals",
+      "category": "original",
+      "source_url": "project://graphics.py-and-score.py",
+      "license": "Application-authored output; third-party libraries separately licensed",
+      "terms_url": null,
+      "verification_date": "2026-12-11",
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "restricted",
+      "permissions": {
+        "personal": "conditional",
+        "commercial_content": "conditional",
+        "commercial_saas": "conditional",
+        "redistribution": "conditional",
+        "customer_sublicensing": "conditional",
+        "automated_retrieval": "conditional",
+        "modification": "conditional"
+      },
+      "attribution_requirements": "Credit application authorship where agreed; no blanket third-party-free guarantee.",
+      "usage_restrictions": [
+        "No third-party samples are assumed; imported backdrops remain separate components.",
+        "Originality, underlying facts, trademarks and authorship/copyright eligibility require review."
+      ],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [
+        "Application IP ownership and customer output terms must be established; no top-level application licence/assignment record was found."
+      ],
+      "evidence": [
+        "graphics.py",
+        "score.py"
+      ]
+    },
+    "wikimedia": {
+      "name": "Wikimedia Commons",
+      "category": "media",
+      "source_url": "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia",
+      "license": "Per-file CC/PD/custom licence",
+      "terms_url": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+      "verification_date": "2026-12-14",
+      "last_review_attempt": "2026-12-14",
+      "approval_status": "restricted",
+      "permissions": {
+        "personal": "conditional",
+        "commercial_content": "conditional",
+        "commercial_saas": "conditional",
+        "redistribution": "conditional",
+        "customer_sublicensing": "conditional",
+        "automated_retrieval": "conditional",
+        "modification": "conditional"
+      },
+      "attribution_requirements": "Retain applicable notices and asset-specific credits.",
+      "usage_restrictions": [
+        "Check file page, uploader authority, original work and photograph rights, jurisdiction, attribution, modification notices and noncopyright rights.",
+        "Use identifying User-Agent/contact; obey API guidelines/maxlag/429; no bulk scraping entitlement assumed."
+      ],
+      "rate_limits": {
+        "status": "dynamic; no universal numeric rate assumed",
+        "guidance": "https://www.mediawiki.org/wiki/API:Etiquette"
+      },
+      "legal_uncertainties": [
+        "Public Domain Mark is a status assertion, not a licence.",
+        "No blanket endorsement, model/property release or worldwide public-domain guarantee."
+      ],
+      "evidence": [
+        "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia",
+        "https://foundation.wikimedia.org/wiki/Policy:User-Agent_policy",
+        "https://www.mediawiki.org/wiki/API:Etiquette"
+      ]
+    },
+    "pixabay": {
+      "name": "Pixabay images and videos",
+      "category": "media",
+      "source_url": "https://pixabay.com/api/docs/",
+      "license": "Pixabay Content License",
+      "terms_url": "https://pixabay.com/service/terms/",
+      "verification_date": "2026-12-11",
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "restricted",
+      "permissions": {
+        "personal": "conditional",
+        "commercial_content": "conditional",
+        "commercial_saas": "unknown",
+        "redistribution": "prohibited",
+        "customer_sublicensing": "unknown",
+        "automated_retrieval": "conditional",
+        "modification": "conditional"
+      },
+      "attribution_requirements": "Content licence generally does not require credit; API asks origin credit when showing search results. Preserve provenance.",
+      "usage_restrictions": [
+        "No standalone source-file resale/distribution; crops/resizing alone remain standalone.",
+        "API requests must be cached 24h; human-request orientation and mass-download restrictions require review for automated production.",
+        "Recognisable people, logos, political/sensitive uses and additional rights may restrict particular content."
+      ],
+      "rate_limits": {
+        "requests": 100,
+        "window_seconds": 60,
+        "scope": "default API key limit",
+        "cache_min_seconds": 86400,
+        "verified_on": "2026-12-11"
+      },
+      "legal_uncertainties": [
+        "Obtain provider/legal confirmation for subscription automation, cross-customer caching and downstream customer rights."
+      ],
+      "evidence": [
+        "https://pixabay.com/api/docs/"
+      ]
+    },
+    "openverse": {
+      "name": "Openverse search API",
+      "category": "media-search",
+      "source_url": "https://api.openverse.org/v1/",
+      "license": "API software MIT; each result has its own media licence",
+      "terms_url": "https://openverse.org/about",
+      "verification_date": null,
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "pending_review",
+      "permissions": {
+        "personal": "conditional",
+        "commercial_content": "conditional",
+        "commercial_saas": "unknown",
+        "redistribution": "unknown",
+        "customer_sublicensing": "unknown",
+        "automated_retrieval": "unknown",
+        "modification": "conditional"
+      },
+      "attribution_requirements": "Retain applicable notices and asset-specific credits.",
+      "usage_restrictions": [
+        "Verify original hosting page and licence; search metadata is not a rights warranty."
+      ],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [
+        "Current consumer/rate-limit documentation was not retrievable during audit; numeric quotas not asserted."
+      ],
+      "evidence": [
+        "https://api.openverse.org/v1/",
+        "https://docs.openverse.org/packages/js/api_client/index.html"
+      ]
+    },
+    "qwen3-8b": {
+      "name": "Qwen3-8B weights (qwen3:8b)",
+      "category": "text-model",
+      "source_url": "https://huggingface.co/Qwen/Qwen3-8B",
+      "license": "Apache-2.0",
+      "terms_url": "https://huggingface.co/Qwen/Qwen3-8B/blob/main/LICENSE",
+      "verification_date": "2026-12-14",
+      "last_review_attempt": "2026-12-14",
+      "approval_status": "restricted",
+      "permissions": {
+        "personal": "conditional",
+        "commercial_content": "conditional",
+        "commercial_saas": "conditional",
+        "redistribution": "conditional",
+        "customer_sublicensing": "conditional",
+        "automated_retrieval": "conditional",
+        "modification": "conditional"
+      },
+      "attribution_requirements": "Retain applicable notices and asset-specific credits.",
+      "usage_restrictions": [
+        "Retain Apache licence/NOTICE where supplied, modification notices and exact model/quantization identity.",
+        "Weights licence does not warrant generated facts or third-party output rights."
+      ],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [
+        "Ollama tag must be tied to an actual manifest/revision; no family-wide approval."
+      ],
+      "evidence": [
+        "https://huggingface.co/Qwen/Qwen3-8B"
+      ],
+      "execution_artifacts": [
+        {
+          "kind": "ollama",
+          "model": "qwen3:8b",
+          "manifest_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+          "local_only": true
+        }
+      ]
+    },
+    "qwen25vl-3b": {
+      "name": "Qwen2.5-VL-3B-Instruct (installed alternate qwen2.5vl:3b)",
+      "category": "vision-model",
+      "source_url": "https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct",
+      "license": "Qwen RESEARCH LICENSE",
+      "terms_url": "https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct/raw/main/LICENSE",
+      "verification_date": "2026-12-11",
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "prohibited",
+      "permissions": {
+        "personal": "conditional",
+        "commercial_content": "prohibited",
+        "commercial_saas": "prohibited",
+        "redistribution": "conditional",
+        "customer_sublicensing": "prohibited",
+        "automated_retrieval": "conditional",
+        "modification": "conditional"
+      },
+      "attribution_requirements": "Retain applicable notices and asset-specific credits.",
+      "usage_restrictions": [
+        "Research/evaluation-only grant; separate commercial licence required.",
+        "Do not substitute licences from other Qwen model sizes."
+      ],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [
+        "No separate commercial grant found in repository.",
+        "Observed Ollama tag embeds Apache-2.0 text while the authoritative upstream 3B repository LICENSE states research-only. Conflicting metadata is not resolved in favor of commercial use; verify exact weight lineage and obtain authoritative clarification."
+      ],
+      "evidence": [
+        "https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct"
+      ]
+    },
+    "gemma3-4b": {
+      "name": "Gemma 3 4B (gemma3:4b)",
+      "category": "vision-model",
+      "source_url": "https://ai.google.dev/gemma/docs/core/model_card_3",
+      "license": "Gemma Terms of Use",
+      "terms_url": "https://gemma.ai/resources/terms/",
+      "verification_date": "2026-12-14",
+      "last_review_attempt": "2026-12-14",
+      "approval_status": "restricted",
+      "permissions": {
+        "personal": "conditional",
+        "commercial_content": "conditional",
+        "commercial_saas": "conditional",
+        "redistribution": "conditional",
+        "customer_sublicensing": "conditional",
+        "automated_retrieval": "conditional",
+        "modification": "conditional"
+      },
+      "attribution_requirements": "Retain applicable notices and asset-specific credits.",
+      "usage_restrictions": [
+        "Hosted service falls within distribution definition; review downstream agreement/restriction/terms-copy obligations.",
+        "Follow prohibited-use policy; retain required notices for applicable distribution."
+      ],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [
+        "Customer terms and legal review of hosted use are not implemented evidence of acceptance."
+      ],
+      "evidence": [
+        "https://gemma.ai/resources/terms/",
+        "https://gemma.ai/resources/prohibited-use/"
+      ],
+      "execution_artifacts": [
+        {
+          "kind": "ollama",
+          "model": "gemma3:4b",
+          "manifest_digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+          "local_only": true
+        }
+      ]
+    },
+    "kokoro-82m": {
+      "name": "Kokoro-82M code/weights",
+      "category": "tts-model",
+      "source_url": "https://huggingface.co/hexgrad/Kokoro-82M",
+      "license": "Apache-2.0",
+      "terms_url": "https://huggingface.co/hexgrad/Kokoro-82M/blob/f3ff3571791e39611d31c381e3a41a3af07b4987/README.md",
+      "verification_date": "2026-12-14",
+      "last_review_attempt": "2026-12-14",
+      "approval_status": "restricted",
+      "permissions": {
+        "personal": "conditional",
+        "commercial_content": "conditional",
+        "commercial_saas": "conditional",
+        "redistribution": "conditional",
+        "customer_sublicensing": "conditional",
+        "automated_retrieval": "conditional",
+        "modification": "conditional"
+      },
+      "attribution_requirements": "Retain applicable notices and asset-specific credits.",
+      "usage_restrictions": [
+        "Retain Apache notices as applicable; audit G2P/native dependencies separately.",
+        "Do not infer voice consent, trademark/likeness clearance or exclusive output rights from weight licence."
+      ],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [
+        "Model card discloses CC BY training data and synthetic training audio; downstream implications require review."
+      ],
+      "evidence": [
+        "https://huggingface.co/hexgrad/Kokoro-82M/blob/f3ff3571791e39611d31c381e3a41a3af07b4987/README.md",
+        "https://github.com/hexgrad/kokoro/blob/main/LICENSE"
+      ],
+      "execution_artifacts": [
+        {
+          "kind": "huggingface",
+          "repo_id": "hexgrad/Kokoro-82M",
+          "filename": "kokoro-v1_0.pth",
+          "bytes": 327212226,
+          "sha256": "496dba118d1a58f5f3db2efc88dbdc216e0483fc89fe6e47ee1f2c53f18ad1e4"
+        }
+      ]
+    },
+    "kokoro-voice-bm_george": {
+      "name": "Kokoro bm_george voice asset",
+      "category": "voice",
+      "source_url": "https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md",
+      "license": "Apache-2.0 as declared for the upstream voice embedding; personality/consent and output rights are separate",
+      "terms_url": "https://huggingface.co/hexgrad/Kokoro-82M/blob/f3ff3571791e39611d31c381e3a41a3af07b4987/voices/bm_george.pt",
+      "verification_date": "2026-12-14",
+      "last_review_attempt": "2026-12-14",
+      "approval_status": "restricted",
+      "permissions": {
+        "personal": "conditional",
+        "commercial_content": "conditional",
+        "commercial_saas": "unknown",
+        "redistribution": "conditional",
+        "customer_sublicensing": "unknown",
+        "automated_retrieval": "conditional",
+        "modification": "conditional"
+      },
+      "attribution_requirements": "Retain applicable notices and asset-specific credits.",
+      "usage_restrictions": [
+        "Technical content-generation review is limited to the exact published bm_george embedding and ordinary non-impersonating narration.",
+        "No human/performer consent, endorsement, trademark, likeness, exclusivity or customer sublicensing rights are inferred from the copyright licence.",
+        "Keep upstream notices and artifact identity. Exact runtime/output rights, disclosure and editorial reviews remain required before publication or delivery.",
+        "Commercial SaaS/customer sublicensing remain unknown; content-provider assessment cannot authorize them."
+      ],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [
+        "Publisher-declared artifact copyright licence is not independent proof of speaker consent or noninfringement of generated output.",
+        "No identified-human imitation/endorsement is authorized. Customer SaaS/voice sublicensing have not been validated."
+      ],
+      "evidence": [
+        "https://huggingface.co/hexgrad/Kokoro-82M/blob/f3ff3571791e39611d31c381e3a41a3af07b4987/voices/bm_george.pt",
+        "https://huggingface.co/hexgrad/Kokoro-82M/blob/f3ff3571791e39611d31c381e3a41a3af07b4987/README.md",
+        "https://huggingface.co/hexgrad/Kokoro-82M/blob/f3ff3571791e39611d31c381e3a41a3af07b4987/VOICES.md"
+      ],
+      "execution_artifacts": [
+        {
+          "kind": "huggingface",
+          "repo_id": "hexgrad/Kokoro-82M",
+          "filename": "voices/bm_george.pt",
+          "bytes": 523430,
+          "sha256": "f1bc812213dc59774769e5c80004b13eeb79bd78130b11b2d7f934542dab811b"
+        }
+      ]
+    },
+    "kokoro-voice-unspecified": {
+      "name": "Other Kokoro/user-selected voices",
+      "category": "voice",
+      "source_url": "https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md",
+      "license": "Voice-specific review required",
+      "terms_url": "https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md",
+      "verification_date": "2026-12-11",
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "pending_review",
+      "permissions": {
+        "personal": "unknown",
+        "commercial_content": "unknown",
+        "commercial_saas": "unknown",
+        "redistribution": "unknown",
+        "customer_sublicensing": "unknown",
+        "automated_retrieval": "unknown",
+        "modification": "unknown"
+      },
+      "attribution_requirements": "Retain applicable notices and asset-specific credits.",
+      "usage_restrictions": [
+        "Do not approve an unreviewed voice from its model family name."
+      ],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [
+        "Japanese/French training-data attribution examples appear in model documentation."
+      ],
+      "evidence": [
+        "https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md"
+      ]
+    },
+    "ollama": {
+      "name": "Ollama runtime/Python SDK",
+      "category": "software",
+      "source_url": "https://github.com/ollama/ollama/blob/main/LICENSE",
+      "license": "MIT",
+      "terms_url": "https://github.com/ollama/ollama/blob/main/LICENSE",
+      "verification_date": "2026-12-11",
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "approved",
+      "permissions": {
+        "personal": "permitted",
+        "commercial_content": "permitted",
+        "commercial_saas": "permitted",
+        "redistribution": "permitted",
+        "customer_sublicensing": "permitted",
+        "automated_retrieval": "permitted",
+        "modification": "permitted"
+      },
+      "attribution_requirements": "Include MIT copyright and permission notice with redistributed software.",
+      "usage_restrictions": [
+        "MIT code licence does not relicense downloaded models or hosted offerings."
+      ],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [],
+      "evidence": [
+        "https://github.com/ollama/ollama/blob/main/LICENSE"
+      ]
+    },
+    "huggingface-hub": {
+      "name": "Hugging Face hosting/download service",
+      "category": "service",
+      "source_url": "https://huggingface.co/terms-of-service",
+      "license": "Service terms plus repository-specific licence",
+      "terms_url": "https://huggingface.co/terms-of-service",
+      "verification_date": "2026-12-11",
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "restricted",
+      "permissions": {
+        "personal": "conditional",
+        "commercial_content": "conditional",
+        "commercial_saas": "conditional",
+        "redistribution": "conditional",
+        "customer_sublicensing": "conditional",
+        "automated_retrieval": "conditional",
+        "modification": "conditional"
+      },
+      "attribution_requirements": "Retain applicable notices and asset-specific credits.",
+      "usage_restrictions": [
+        "Respect gated-model acceptance, repository licences, service/API quotas and account terms."
+      ],
+      "rate_limits": {
+        "status": "account/service-specific; inspect current headers and agreement"
+      },
+      "legal_uncertainties": [
+        "SDK Apache licence does not authorize every hosted model or paid inference service."
+      ],
+      "evidence": [
+        "https://huggingface.co/terms-of-service"
+      ]
+    },
+    "phonemizer": {
+      "name": "phonemizer-fork / phonemizer",
+      "category": "software",
+      "source_url": "https://github.com/bootphon/phonemizer/blob/master/LICENSE",
+      "license": "GPL-3.0",
+      "terms_url": "https://www.gnu.org/licenses/gpl-3.0.html",
+      "verification_date": "2026-12-11",
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "restricted",
+      "permissions": {
+        "personal": "conditional",
+        "commercial_content": "conditional",
+        "commercial_saas": "conditional",
+        "redistribution": "conditional",
+        "customer_sublicensing": "conditional",
+        "automated_retrieval": "conditional",
+        "modification": "conditional"
+      },
+      "attribution_requirements": "Retain applicable notices and asset-specific credits.",
+      "usage_restrictions": [
+        "Review in-process combination and any customer/container distribution; retain notices/corresponding source as applicable."
+      ],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [
+        "Proprietary application/worker conveying and fork-specific provenance require legal review."
+      ],
+      "evidence": [
+        "https://github.com/bootphon/phonemizer/blob/master/LICENSE"
+      ]
+    },
+    "espeak-ng": {
+      "name": "eSpeak NG and bundled loaders/data",
+      "category": "native-software",
+      "source_url": "https://github.com/espeak-ng/espeak-ng/blob/master/COPYING",
+      "license": "GPL-3.0; loader/package variants must be checked",
+      "terms_url": "https://github.com/espeak-ng/espeak-ng/blob/master/COPYING",
+      "verification_date": "2026-12-11",
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "restricted",
+      "permissions": {
+        "personal": "conditional",
+        "commercial_content": "conditional",
+        "commercial_saas": "conditional",
+        "redistribution": "conditional",
+        "customer_sublicensing": "conditional",
+        "automated_retrieval": "conditional",
+        "modification": "conditional"
+      },
+      "attribution_requirements": "Retain applicable notices and asset-specific credits.",
+      "usage_restrictions": [
+        "Native libraries, voice data and binary distribution obligations remain separate from Kokoro weights."
+      ],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [
+        "espeakng-loader metadata lacks a clear top-level licence; audit embedded files/source correspondence."
+      ],
+      "evidence": [
+        "https://github.com/espeak-ng/espeak-ng/blob/master/COPYING"
+      ]
+    },
+    "ace-step15": {
+      "name": "ACE-Step 1.5 optional clone and weights",
+      "category": "music-model",
+      "source_url": "https://github.com/ACE-Music/ACE-Step-1.5",
+      "license": "MIT code; MIT-labelled Ace-Step1.5 weights",
+      "terms_url": "https://huggingface.co/ACE-Music/Ace-Step1.5",
+      "verification_date": "2026-12-11",
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "restricted",
+      "permissions": {
+        "personal": "conditional",
+        "commercial_content": "conditional",
+        "commercial_saas": "conditional",
+        "redistribution": "conditional",
+        "customer_sublicensing": "conditional",
+        "automated_retrieval": "conditional",
+        "modification": "conditional"
+      },
+      "attribution_requirements": "Retain applicable notices and asset-specific credits.",
+      "usage_restrictions": [
+        "Not the active score.py path; verify every actual checkpoint and bundled model licence.",
+        "Review output similarity, reference-audio rights and voice/style use before delivery."
+      ],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [
+        "MIT labels do not guarantee noninfringing music or clear every component in this optional environment."
+      ],
+      "evidence": [
+        "https://github.com/ACE-Music/ACE-Step-1.5"
+      ]
+    },
+    "ffmpeg": {
+      "name": "FFmpeg actual build",
+      "category": "native-software",
+      "source_url": "https://ffmpeg.org/legal.html",
+      "license": "LGPL/GPL depending on build; observed native build GPL + version3",
+      "terms_url": "https://ffmpeg.org/legal.html",
+      "verification_date": "2026-12-11",
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "restricted",
+      "permissions": {
+        "personal": "conditional",
+        "commercial_content": "conditional",
+        "commercial_saas": "conditional",
+        "redistribution": "conditional",
+        "customer_sublicensing": "conditional",
+        "automated_retrieval": "conditional",
+        "modification": "conditional"
+      },
+      "attribution_requirements": "Retain applicable notices and asset-specific credits.",
+      "usage_restrictions": [
+        "Record -version/-buildconf and enabled libraries for each image.",
+        "Do not distribute nonfree builds. GPL/LGPL source/notices obligations apply to conveying binaries.",
+        "Codec patent/royalty obligations depend on jurisdictions/use; no automatic patent clearance."
+      ],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [
+        "Customer-facing image redistribution/corresponding source and proprietary combination require review."
+      ],
+      "evidence": [
+        "https://ffmpeg.org/legal.html"
+      ]
+    },
+    "codec-h264-hevc": {
+      "name": "H.264 / HEVC / AAC encoders and hardware frameworks",
+      "category": "codec",
+      "source_url": "https://ffmpeg.org/legal.html",
+      "license": "Codec implementation licence and separate patent terms",
+      "terms_url": "https://www.videolan.org/developers/x264.html",
+      "verification_date": "2026-12-11",
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "restricted",
+      "permissions": {
+        "personal": "conditional",
+        "commercial_content": "conditional",
+        "commercial_saas": "conditional",
+        "redistribution": "conditional",
+        "customer_sublicensing": "conditional",
+        "automated_retrieval": "conditional",
+        "modification": "conditional"
+      },
+      "attribution_requirements": "Retain applicable notices and asset-specific credits.",
+      "usage_restrictions": [
+        "x264/x265 builds have GPL/commercial licensing considerations; VideoToolbox does not establish SaaS patent clearance."
+      ],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [
+        "Obtain jurisdiction/use/volume-specific codec patent advice; no claim hardware encoding eliminates royalties."
+      ],
+      "evidence": [
+        "https://ffmpeg.org/legal.html"
+      ]
+    },
+    "fonts-apple": {
+      "name": "macOS system fonts (Avenir/Optima/Arial/Baskerville/Impact)",
+      "category": "font",
+      "source_url": "https://www.apple.com/legal/sla/",
+      "license": "Applicable macOS/font licence",
+      "terms_url": "https://www.apple.com/legal/sla/docs/macOSSequoia.pdf",
+      "verification_date": "2026-12-11",
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "restricted",
+      "permissions": {
+        "personal": "conditional",
+        "commercial_content": "conditional",
+        "commercial_saas": "unknown",
+        "redistribution": "prohibited",
+        "customer_sublicensing": "prohibited",
+        "automated_retrieval": "conditional",
+        "modification": "conditional"
+      },
+      "attribution_requirements": "Retain applicable notices and asset-specific credits.",
+      "usage_restrictions": [
+        "Use on licensed Apple systems only as permitted; inspect embedding flags and the actual installed OS agreement.",
+        "Never copy proprietary system fonts into Linux images or customer font packages."
+      ],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [
+        "Audit actual OS/font version and hosted-rendering use; cited OS agreement is an example, not a detected-machine acceptance record."
+      ],
+      "evidence": [
+        "https://www.apple.com/legal/sla/"
+      ]
+    },
+    "fonts-dejavu": {
+      "name": "DejaVu fonts",
+      "category": "font",
+      "source_url": "https://dejavu-fonts.github.io/License.html",
+      "license": "Bitstream Vera / Arev notices; DejaVu changes public domain",
+      "terms_url": "https://dejavu-fonts.github.io/License.html",
+      "verification_date": "2026-12-11",
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "approved",
+      "permissions": {
+        "personal": "permitted",
+        "commercial_content": "permitted",
+        "commercial_saas": "permitted",
+        "redistribution": "permitted",
+        "customer_sublicensing": "permitted",
+        "automated_retrieval": "permitted",
+        "modification": "permitted"
+      },
+      "attribution_requirements": "Bundle complete applicable Bitstream/Arev/DejaVu licence notices.",
+      "usage_restrictions": [
+        "Preserve copyright/permission notices; modified fonts must respect naming constraints; no standalone font sale."
+      ],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [],
+      "evidence": [
+        "https://dejavu-fonts.github.io/License.html"
+      ]
+    },
+    "fonts-liberation": {
+      "name": "Liberation 2 fonts (new Linux image)",
+      "category": "font",
+      "source_url": "https://github.com/liberationfonts/liberation-fonts/blob/main/LICENSE",
+      "license": "SIL Open Font License 1.1",
+      "terms_url": "https://github.com/liberationfonts/liberation-fonts/blob/main/LICENSE",
+      "verification_date": "2026-12-11",
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "approved",
+      "permissions": {
+        "personal": "permitted",
+        "commercial_content": "permitted",
+        "commercial_saas": "permitted",
+        "redistribution": "permitted",
+        "customer_sublicensing": "permitted",
+        "automated_retrieval": "permitted",
+        "modification": "permitted"
+      },
+      "attribution_requirements": "Include OFL/copyright notices with redistributed fonts.",
+      "usage_restrictions": [
+        "Preserve OFL text/copyright/reserved-name conditions; fonts cannot be sold by themselves."
+      ],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [],
+      "evidence": [
+        "https://github.com/liberationfonts/liberation-fonts/blob/main/LICENSE",
+        "https://packages.debian.org/bookworm/fonts-liberation2"
+      ]
+    },
+    "score-programmatic": {
+      "name": "score.py procedural music and effects",
+      "category": "music",
+      "source_url": "https://github.com/numpy/numpy/blob/main/LICENSE.txt",
+      "license": "Application-generated signals; NumPy BSD-3-Clause separately",
+      "terms_url": "https://github.com/numpy/numpy/blob/main/LICENSE.txt",
+      "verification_date": "2026-12-11",
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "approved",
+      "permissions": {
+        "personal": "permitted",
+        "commercial_content": "permitted",
+        "commercial_saas": "permitted",
+        "redistribution": "permitted",
+        "customer_sublicensing": "permitted",
+        "automated_retrieval": "permitted",
+        "modification": "permitted"
+      },
+      "attribution_requirements": "Record generating code revision/configuration and authorship terms.",
+      "usage_restrictions": [
+        "No imported samples observed; authorship/originality and output similarity are not guaranteed by automation."
+      ],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [],
+      "evidence": [
+        "https://github.com/numpy/numpy/blob/main/LICENSE.txt"
+      ]
+    },
+    "youtube-audio-library": {
+      "name": "YouTube Audio Library / sound effects",
+      "category": "music",
+      "source_url": "https://support.google.com/youtube/answer/3376882",
+      "license": "Per-track Audio Library terms or CC licence",
+      "terms_url": "https://support.google.com/youtube/answer/3376882",
+      "verification_date": "2026-12-11",
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "restricted",
+      "permissions": {
+        "personal": "conditional",
+        "commercial_content": "conditional",
+        "commercial_saas": "unknown",
+        "redistribution": "prohibited",
+        "customer_sublicensing": "unknown",
+        "automated_retrieval": "unknown",
+        "modification": "conditional"
+      },
+      "attribution_requirements": "Retain applicable notices and asset-specific credits.",
+      "usage_restrictions": [
+        "Keep track/download licence receipt and required attribution; verify destination/customer rights.",
+        "Do not assume a founder-channel download authorizes SaaS library redistribution or all platforms."
+      ],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [
+        "assets/music/documentary.mp3 has no local track licence/creator receipt."
+      ],
+      "evidence": [
+        "https://support.google.com/youtube/answer/3376882"
+      ]
+    },
+    "music-imports": {
+      "name": "Imported music/sound effects without receipts",
+      "category": "music",
+      "source_url": null,
+      "license": "UNKNOWN",
+      "terms_url": null,
+      "verification_date": null,
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "pending_review",
+      "permissions": {
+        "personal": "unknown",
+        "commercial_content": "unknown",
+        "commercial_saas": "unknown",
+        "redistribution": "unknown",
+        "customer_sublicensing": "unknown",
+        "automated_retrieval": "unknown",
+        "modification": "unknown"
+      },
+      "attribution_requirements": "Retain applicable notices and asset-specific credits.",
+      "usage_restrictions": [],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [
+        "Require title, composer/recording rights, licence, source, permitted customer/destination use and evidence."
+      ],
+      "evidence": []
+    },
+    "user-supplied": {
+      "name": "Customer-supplied assets/recordings",
+      "category": "media",
+      "source_url": null,
+      "license": "Per-asset ownership or written permission",
+      "terms_url": null,
+      "verification_date": null,
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "restricted",
+      "permissions": {
+        "personal": "conditional",
+        "commercial_content": "conditional",
+        "commercial_saas": "conditional",
+        "redistribution": "conditional",
+        "customer_sublicensing": "conditional",
+        "automated_retrieval": "conditional",
+        "modification": "conditional"
+      },
+      "attribution_requirements": "Retain applicable notices and asset-specific credits.",
+      "usage_restrictions": [],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [
+        "Upload ownership assertions do not establish rights; obtain scoped evidence."
+      ],
+      "evidence": []
+    },
+    "met-open-access": {
+      "name": "The Met Open Access (optional alternative)",
+      "category": "museum",
+      "source_url": "https://www.metmuseum.org/hubs/open-access",
+      "license": "CC0-designated assets only",
+      "terms_url": "https://www.metmuseum.org/hubs/open-access",
+      "verification_date": "2026-12-11",
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "restricted",
+      "permissions": {
+        "personal": "conditional",
+        "commercial_content": "conditional",
+        "commercial_saas": "conditional",
+        "redistribution": "conditional",
+        "customer_sublicensing": "conditional",
+        "automated_retrieval": "conditional",
+        "modification": "conditional"
+      },
+      "attribution_requirements": "Retain applicable notices and asset-specific credits.",
+      "usage_restrictions": [
+        "Check item Open Access designation and separate rights; direct adapter not configured."
+      ],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [
+        "Not every museum item/website text has the same status."
+      ],
+      "evidence": [
+        "https://www.metmuseum.org/hubs/open-access"
+      ]
+    },
+    "smithsonian-open-access": {
+      "name": "Smithsonian Open Access (optional alternative)",
+      "category": "museum",
+      "source_url": "https://www.si.edu/openaccess/faq",
+      "license": "CC0-designated assets only",
+      "terms_url": "https://www.si.edu/termsofuse",
+      "verification_date": "2026-12-11",
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "restricted",
+      "permissions": {
+        "personal": "conditional",
+        "commercial_content": "conditional",
+        "commercial_saas": "conditional",
+        "redistribution": "conditional",
+        "customer_sublicensing": "conditional",
+        "automated_retrieval": "conditional",
+        "modification": "conditional"
+      },
+      "attribution_requirements": "Retain applicable notices and asset-specific credits.",
+      "usage_restrictions": [
+        "Verify item CC0 designation; trademarks, privacy/publicity and other third-party rights may remain."
+      ],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [
+        "Not every Smithsonian archive item is CC0."
+      ],
+      "evidence": [
+        "https://www.si.edu/openaccess/faq"
+      ]
+    },
+    "research-sources": {
+      "name": "Publisher/government/museum research citations",
+      "category": "research",
+      "source_url": null,
+      "license": "Per-source copyright/terms; facts distinct from protected expression",
+      "terms_url": null,
+      "verification_date": null,
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "pending_review",
+      "permissions": {
+        "personal": "unknown",
+        "commercial_content": "unknown",
+        "commercial_saas": "unknown",
+        "redistribution": "unknown",
+        "customer_sublicensing": "unknown",
+        "automated_retrieval": "unknown",
+        "modification": "unknown"
+      },
+      "attribution_requirements": "Retain applicable notices and asset-specific credits.",
+      "usage_restrictions": [
+        "No fabricated citations or invented verification; quote only within reviewed permissions/exceptions.",
+        "Do not bulk copy articles/images or bypass access controls; check third-party content in government collections."
+      ],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [
+        "Source URL/status supplied in a script is not independent factual or rights verification."
+      ],
+      "evidence": []
+    },
+    "youtube-disclosure": {
+      "name": "YouTube destination disclosure policy",
+      "category": "platform",
+      "source_url": "https://support.google.com/youtube/answer/14328491",
+      "license": "Destination platform policy",
+      "terms_url": "https://support.google.com/youtube/answer/14328491",
+      "verification_date": "2026-12-11",
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "restricted",
+      "permissions": {
+        "personal": "conditional",
+        "commercial_content": "conditional",
+        "commercial_saas": "conditional",
+        "redistribution": "conditional",
+        "customer_sublicensing": "conditional",
+        "automated_retrieval": "conditional",
+        "modification": "conditional"
+      },
+      "attribution_requirements": "Retain applicable notices and asset-specific credits.",
+      "usage_restrictions": [
+        "Review realistic altered/synthetic scenes, real-person impersonation and relevant synthetic music; upload disclosure is separate from description text."
+      ],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [
+        "Human selection of the current upload setting and policy review remain required."
+      ],
+      "evidence": [
+        "https://support.google.com/youtube/answer/14328491"
+      ]
+    },
+    "transcription-unconfigured": {
+      "name": "transcription model",
+      "category": "unconfigured",
+      "source_url": null,
+      "license": "UNCONFIGURED",
+      "terms_url": null,
+      "verification_date": null,
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "pending_review",
+      "permissions": {
+        "personal": "unknown",
+        "commercial_content": "unknown",
+        "commercial_saas": "unknown",
+        "redistribution": "unknown",
+        "customer_sublicensing": "unknown",
+        "automated_retrieval": "unknown",
+        "modification": "unknown"
+      },
+      "attribution_requirements": "Retain applicable notices and asset-specific credits.",
+      "usage_restrictions": [],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [
+        "No actual model/vendor/agreement selected. Disabled until exact artefacts, terms, automated use and downstream rights are reviewed."
+      ],
+      "evidence": []
+    },
+    "image-generation-unconfigured": {
+      "name": "image generation model",
+      "category": "unconfigured",
+      "source_url": null,
+      "license": "UNCONFIGURED",
+      "terms_url": null,
+      "verification_date": null,
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "pending_review",
+      "permissions": {
+        "personal": "unknown",
+        "commercial_content": "unknown",
+        "commercial_saas": "unknown",
+        "redistribution": "unknown",
+        "customer_sublicensing": "unknown",
+        "automated_retrieval": "unknown",
+        "modification": "unknown"
+      },
+      "attribution_requirements": "Retain applicable notices and asset-specific credits.",
+      "usage_restrictions": [],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [
+        "No actual model/vendor/agreement selected. Disabled until exact artefacts, terms, automated use and downstream rights are reviewed."
+      ],
+      "evidence": []
+    },
+    "video-generation-unconfigured": {
+      "name": "video generation model",
+      "category": "unconfigured",
+      "source_url": null,
+      "license": "UNCONFIGURED",
+      "terms_url": null,
+      "verification_date": null,
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "pending_review",
+      "permissions": {
+        "personal": "unknown",
+        "commercial_content": "unknown",
+        "commercial_saas": "unknown",
+        "redistribution": "unknown",
+        "customer_sublicensing": "unknown",
+        "automated_retrieval": "unknown",
+        "modification": "unknown"
+      },
+      "attribution_requirements": "Retain applicable notices and asset-specific credits.",
+      "usage_restrictions": [],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [
+        "No actual model/vendor/agreement selected. Disabled until exact artefacts, terms, automated use and downstream rights are reviewed."
+      ],
+      "evidence": []
+    },
+    "hosted-inference-unconfigured": {
+      "name": "hosted inference/API vendor",
+      "category": "unconfigured",
+      "source_url": null,
+      "license": "UNCONFIGURED",
+      "terms_url": null,
+      "verification_date": null,
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "pending_review",
+      "permissions": {
+        "personal": "unknown",
+        "commercial_content": "unknown",
+        "commercial_saas": "unknown",
+        "redistribution": "unknown",
+        "customer_sublicensing": "unknown",
+        "automated_retrieval": "unknown",
+        "modification": "unknown"
+      },
+      "attribution_requirements": "Retain applicable notices and asset-specific credits.",
+      "usage_restrictions": [],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [
+        "No actual model/vendor/agreement selected. Disabled until exact artefacts, terms, automated use and downstream rights are reviewed."
+      ],
+      "evidence": []
+    },
+    "stock-unconfigured": {
+      "name": "other stock footage/image provider",
+      "category": "unconfigured",
+      "source_url": null,
+      "license": "UNCONFIGURED",
+      "terms_url": null,
+      "verification_date": null,
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "pending_review",
+      "permissions": {
+        "personal": "unknown",
+        "commercial_content": "unknown",
+        "commercial_saas": "unknown",
+        "redistribution": "unknown",
+        "customer_sublicensing": "unknown",
+        "automated_retrieval": "unknown",
+        "modification": "unknown"
+      },
+      "attribution_requirements": "Retain applicable notices and asset-specific credits.",
+      "usage_restrictions": [],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [
+        "No actual model/vendor/agreement selected. Disabled until exact artefacts, terms, automated use and downstream rights are reviewed."
+      ],
+      "evidence": []
+    },
+    "python-packages": {
+      "name": "Installed Python component bundle",
+      "category": "software",
+      "source_url": "project://docs/software/software_inventory.json",
+      "license": "Per-distribution licences; see captured SBOM/notices",
+      "terms_url": null,
+      "verification_date": "2026-12-11",
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "restricted",
+      "permissions": {
+        "personal": "conditional",
+        "commercial_content": "conditional",
+        "commercial_saas": "conditional",
+        "redistribution": "conditional",
+        "customer_sublicensing": "conditional",
+        "automated_retrieval": "conditional",
+        "modification": "conditional"
+      },
+      "attribution_requirements": "Retain applicable notices and asset-specific credits.",
+      "usage_restrictions": [
+        "Review exact installed versions and bundled notices; image conveying is separate from video delivery."
+      ],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [
+        "Metadata declarations do not independently clear binary/source correspondence, embedded components or GPL combination obligations."
+      ],
+      "evidence": [
+        "docs/software/software_inventory.json"
+      ]
+    },
+    "fonts-liberation-v1": {
+      "name": "Liberation 1.x fonts (prior image)",
+      "category": "font",
+      "source_url": "https://packages.debian.org/bookworm/fonts-liberation",
+      "license": "GPL-2.0 with font embedding/distribution exceptions",
+      "terms_url": "https://github.com/liberationfonts/liberation-fonts/blob/main/LICENSE",
+      "verification_date": "2026-12-11",
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "restricted",
+      "permissions": {
+        "personal": "conditional",
+        "commercial_content": "conditional",
+        "commercial_saas": "conditional",
+        "redistribution": "conditional",
+        "customer_sublicensing": "conditional",
+        "automated_retrieval": "conditional",
+        "modification": "conditional"
+      },
+      "attribution_requirements": "Include OFL/copyright notices with redistributed fonts.",
+      "usage_restrictions": [
+        "Do not mislabel the old Debian fonts-liberation 1.07.4 package as OFL. Retain its actual GPL/exception notices when conveying prior images."
+      ],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [],
+      "evidence": [
+        "Observed prior container /usr/share/doc/fonts-liberation/copyright"
+      ]
+    },
+    "apple-system-voices": {
+      "name": "Apple System Voices / Personal Voice (not active)",
+      "category": "voice",
+      "source_url": "https://www.apple.com/legal/sla/",
+      "license": "macOS Sequoia licence, personal/non-commercial restrictions",
+      "terms_url": "https://www.apple.com/legal/sla/docs/macOSSequoia.pdf",
+      "verification_date": "2026-12-11",
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "prohibited",
+      "permissions": {
+        "personal": "conditional",
+        "commercial_content": "prohibited",
+        "commercial_saas": "prohibited",
+        "redistribution": "prohibited",
+        "customer_sublicensing": "prohibited",
+        "automated_retrieval": "prohibited",
+        "modification": "prohibited"
+      },
+      "attribution_requirements": "Retain applicable notices and asset-specific credits.",
+      "usage_restrictions": [
+        "Do not replace commercial narration with macOS system or Personal Voice output under this agreement."
+      ],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [
+        "No separate commercial grant found; current engine uses Kokoro instead."
+      ],
+      "evidence": [
+        "https://www.apple.com/legal/sla/"
+      ]
+    },
+    "whisper-small-en": {
+      "name": "Whisper small.en / faster-whisper legacy helper",
+      "category": "transcription-model",
+      "source_url": "https://huggingface.co/Systran/faster-whisper-small.en",
+      "license": "MIT-labelled exact converted model; faster-whisper and Whisper code MIT",
+      "terms_url": "https://huggingface.co/Systran/faster-whisper-small.en",
+      "verification_date": "2026-12-11",
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "restricted",
+      "permissions": {
+        "personal": "conditional",
+        "commercial_content": "conditional",
+        "commercial_saas": "conditional",
+        "redistribution": "conditional",
+        "customer_sublicensing": "conditional",
+        "automated_retrieval": "conditional",
+        "modification": "conditional"
+      },
+      "attribution_requirements": "Retain applicable notices and asset-specific credits.",
+      "usage_restrictions": [
+        "Audit exact converted checkpoint/revision and runtime native dependencies.",
+        "Transcription in src/subtitles.py is a legacy helper; the studio pipeline uses narration alignment instead."
+      ],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [
+        "No transcript factual accuracy, recording consent, privacy or general model-family rights are established."
+      ],
+      "evidence": [
+        "https://huggingface.co/Systran/faster-whisper-small.en",
+        "https://github.com/SYSTRAN/faster-whisper/blob/master/LICENSE",
+        "https://github.com/openai/whisper/blob/main/LICENSE"
+      ]
+    },
+    "qwen25vl-7b": {
+      "name": "Qwen2.5-VL-7B-Instruct (optional alternative)",
+      "category": "vision-model",
+      "source_url": "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct",
+      "license": "Apache-2.0",
+      "terms_url": "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct",
+      "verification_date": "2026-12-11",
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "restricted",
+      "permissions": {
+        "personal": "conditional",
+        "commercial_content": "conditional",
+        "commercial_saas": "conditional",
+        "redistribution": "conditional",
+        "customer_sublicensing": "conditional",
+        "automated_retrieval": "conditional",
+        "modification": "conditional"
+      },
+      "attribution_requirements": "Retain applicable notices and asset-specific credits.",
+      "usage_restrictions": [
+        "Candidate only; not installed/benchmarked by this audit. Verify exact weight/quantization lineage and notices."
+      ],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [
+        "Model-card Apache label is not a quality, memory, voice, output or broader family clearance."
+      ],
+      "evidence": [
+        "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct"
+      ]
+    },
+    "bls-data": {
+      "name": "U.S. Bureau of Labor Statistics data API",
+      "category": "research-data",
+      "source_url": "https://www.bls.gov/developers/",
+      "license": "Federal statistical data; public-domain statements subject to API, attribution and trademark conditions",
+      "terms_url": "https://www.bls.gov/developers/termsOfService.htm",
+      "verification_date": "2026-12-11",
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "restricted",
+      "permissions": {
+        "personal": "conditional",
+        "commercial_content": "conditional",
+        "commercial_saas": "conditional",
+        "redistribution": "conditional",
+        "customer_sublicensing": "conditional",
+        "automated_retrieval": "conditional",
+        "modification": "conditional"
+      },
+      "attribution_requirements": "Cite BLS and actual access date. Required API notice: BLS.gov cannot vouch for the data or analyses derived from these data after the data have been retrieved from BLS.gov.",
+      "usage_restrictions": [
+        "Do not falsely represent modified data as original BLS content. Do not imply endorsement or use its logo on non-BLS products.",
+        "Previously copyrighted photographs/illustrations are excluded from the public-domain statement.",
+        "Respect API limits; this helper uses the unregistered endpoint."
+      ],
+      "rate_limits": {
+        "unregistered_requests_per_day": 25,
+        "unregistered_series_per_request": 25,
+        "unregistered_years_per_request": 10,
+        "requests_per_10_seconds": 50,
+        "registered_requests_per_day": 500,
+        "registered_series_per_request": 50,
+        "registered_years_per_request": 20,
+        "scope": "public documented defaults; not a private per-worker allowance"
+      },
+      "legal_uncertainties": [
+        "Verify exact dataset, extraction correctness, revisions, worldwide treatment and intended client use. No government endorsement or rights to protected logos/third-party content are implied."
+      ],
+      "evidence": [
+        "https://www.bls.gov/bls/linksite.htm",
+        "https://www.bls.gov/developers/termsOfService.htm",
+        "https://www.bls.gov/developers/api_faqs.htm"
+      ]
+    },
+    "fhfa-hpi": {
+      "name": "FHFA House Price Index data",
+      "category": "research-data",
+      "source_url": "https://www.fhfa.gov/house-price-index",
+      "license": "Federal statistical data; public-domain statements subject to API, attribution and trademark conditions",
+      "terms_url": "https://www.fhfa.gov/about/fhfa-policies/website-privacy-policy",
+      "verification_date": "2026-12-11",
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "restricted",
+      "permissions": {
+        "personal": "conditional",
+        "commercial_content": "conditional",
+        "commercial_saas": "conditional",
+        "redistribution": "conditional",
+        "customer_sublicensing": "conditional",
+        "automated_retrieval": "conditional",
+        "modification": "conditional"
+      },
+      "attribution_requirements": "Attribute FHFA House Price Index; identify purchase-only, seasonally adjusted, nominal series and any rebasing. Review applicable registered-mark citation guidance.",
+      "usage_restrictions": [
+        "Verify exact series and revision date; preserve methodology and explain transformations.",
+        "Data availability does not grant FHFA seal/endorsement or third-party marks/content rights."
+      ],
+      "rate_limits": {
+        "status": "No numeric automation quota verified; bounded infrequent requests, caching and response/backoff rules required."
+      },
+      "legal_uncertainties": [
+        "Verify exact dataset, extraction correctness, revisions, worldwide treatment and intended client use. No government endorsement or rights to protected logos/third-party content are implied."
+      ],
+      "evidence": [
+        "https://www.fhfa.gov/faqs/hpi",
+        "https://www.fhfa.gov/about/fhfa-policies/website-privacy-policy"
+      ]
+    },
+    "research-data-imports": {
+      "name": "Bundled/imported chart data without source receipts",
+      "category": "research-data",
+      "source_url": null,
+      "license": "UNKNOWN",
+      "terms_url": null,
+      "verification_date": null,
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "pending_review",
+      "permissions": {
+        "personal": "unknown",
+        "commercial_content": "unknown",
+        "commercial_saas": "unknown",
+        "redistribution": "unknown",
+        "customer_sublicensing": "unknown",
+        "automated_retrieval": "unknown",
+        "modification": "unknown"
+      },
+      "attribution_requirements": "Retain applicable notices and asset-specific credits.",
+      "usage_restrictions": [],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [
+        "Existing CSV filenames and chart labels do not establish original retrieval, licence or data accuracy."
+      ],
+      "evidence": []
+    },
+    "youtube-publishing": {
+      "name": "Youtube official publishing API (unconfigured)",
+      "category": "publishing-api",
+      "source_url": "https://developers.google.com/youtube/data/reference/rest/v3/videos/insert",
+      "license": "Unresolved service/API terms and account grants",
+      "terms_url": null,
+      "verification_date": null,
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "pending_review",
+      "permissions": {
+        "personal": "unknown",
+        "commercial_content": "unknown",
+        "commercial_saas": "unknown",
+        "redistribution": "unknown",
+        "customer_sublicensing": "unknown",
+        "automated_retrieval": "unknown",
+        "modification": "unknown"
+      },
+      "attribution_requirements": "Retain source-media attribution and required platform disclosures.",
+      "usage_restrictions": [
+        "No live adapter/account connection enabled. Official app/account eligibility, scopes, quotas, content and developer terms must be reviewed before activation."
+      ],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [
+        "Current API capability documentation was inspected; it is not a grant of account eligibility or commercial API terms clearance."
+      ],
+      "evidence": [
+        "https://developers.google.com/youtube/data/reference/rest/v3/videos/insert"
+      ]
+    },
+    "facebook-publishing": {
+      "name": "Facebook official publishing API (unconfigured)",
+      "category": "publishing-api",
+      "source_url": "https://developers.facebook.com/documentation/video-api/guides/reels-publishing",
+      "license": "Unresolved service/API terms and account grants",
+      "terms_url": null,
+      "verification_date": null,
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "pending_review",
+      "permissions": {
+        "personal": "unknown",
+        "commercial_content": "unknown",
+        "commercial_saas": "unknown",
+        "redistribution": "unknown",
+        "customer_sublicensing": "unknown",
+        "automated_retrieval": "unknown",
+        "modification": "unknown"
+      },
+      "attribution_requirements": "Retain source-media attribution and required platform disclosures.",
+      "usage_restrictions": [
+        "No live adapter/account connection enabled. Official app/account eligibility, scopes, quotas, content and developer terms must be reviewed before activation."
+      ],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [
+        "Current API capability documentation was inspected; it is not a grant of account eligibility or commercial API terms clearance."
+      ],
+      "evidence": [
+        "https://developers.facebook.com/documentation/video-api/guides/reels-publishing"
+      ]
+    },
+    "instagram-publishing": {
+      "name": "Instagram official publishing API (unconfigured)",
+      "category": "publishing-api",
+      "source_url": "https://developers.facebook.com/documentation/instagram-platform/content-publishing",
+      "license": "Unresolved service/API terms and account grants",
+      "terms_url": null,
+      "verification_date": null,
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "pending_review",
+      "permissions": {
+        "personal": "unknown",
+        "commercial_content": "unknown",
+        "commercial_saas": "unknown",
+        "redistribution": "unknown",
+        "customer_sublicensing": "unknown",
+        "automated_retrieval": "unknown",
+        "modification": "unknown"
+      },
+      "attribution_requirements": "Retain source-media attribution and required platform disclosures.",
+      "usage_restrictions": [
+        "No live adapter/account connection enabled. Official app/account eligibility, scopes, quotas, content and developer terms must be reviewed before activation."
+      ],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [
+        "Current API capability documentation was inspected; it is not a grant of account eligibility or commercial API terms clearance."
+      ],
+      "evidence": [
+        "https://developers.facebook.com/documentation/instagram-platform/content-publishing"
+      ]
+    },
+    "tiktok-publishing": {
+      "name": "Tiktok official publishing API (unconfigured)",
+      "category": "publishing-api",
+      "source_url": "https://developers.tiktok.com/docs/en/content-posting-api-get-started",
+      "license": "Unresolved service/API terms and account grants",
+      "terms_url": null,
+      "verification_date": null,
+      "last_review_attempt": "2026-12-11",
+      "approval_status": "pending_review",
+      "permissions": {
+        "personal": "unknown",
+        "commercial_content": "unknown",
+        "commercial_saas": "unknown",
+        "redistribution": "unknown",
+        "customer_sublicensing": "unknown",
+        "automated_retrieval": "unknown",
+        "modification": "unknown"
+      },
+      "attribution_requirements": "Retain source-media attribution and required platform disclosures.",
+      "usage_restrictions": [
+        "No live adapter/account connection enabled. Official app/account eligibility, scopes, quotas, content and developer terms must be reviewed before activation."
+      ],
+      "rate_limits": {
+        "status": "not established; respect provider response headers and agreement"
+      },
+      "legal_uncertainties": [
+        "Current API capability documentation was inspected; it is not a grant of account eligibility or commercial API terms clearance."
+      ],
+      "evidence": [
+        "https://developers.tiktok.com/docs/en/content-posting-api-get-started"
+      ]
+    }
+  }
+}

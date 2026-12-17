@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "name": "Gilded Echo internal example",
+  "timezone": "Africa/Lagos",
+  "targets": {"documentaries_per_week": 5, "shorts_per_documentary": 5},
+  "profiles": [
+    {"name": "Gilded Echo YouTube", "platform": "youtube", "timezone": "Africa/Lagos", "account_reference": null,
+     "rules": {"long_form": {"days": [0,2,4,5,6], "times": ["21:00"], "daily_max": 1, "weekly_max": 5},
+               "short": {"days": [0,1,2,3,4,5,6], "times": ["12:00","16:00"], "daily_max": 2, "weekly_max": 14}},
+     "evergreen_boost": 5, "evergreen_after_days": 30, "max_siblings_per_day": 1, "enabled": true},
+    {"name": "Gilded Echo Facebook Page", "platform": "facebook", "timezone": "Africa/Lagos", "account_reference": null, "rules": {}, "enabled": true},
+    {"name": "Gilded Echo Instagram professional", "platform": "instagram", "timezone": "Africa/Lagos", "account_reference": null, "rules": {}, "enabled": true},
+    {"name": "Gilded Echo TikTok", "platform": "tiktok", "timezone": "Africa/Lagos", "account_reference": null, "rules": {}, "enabled": true}
+  ],
+  "notes": ["Examples only; no engagement guarantee or live account connection.", "25 generated Shorts exceed the 14 YouTube slots: retain excess in the backlog or configure another schedule."]
+}

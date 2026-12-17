@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-11",
+  "timezone": "Africa/Lagos",
+  "scope": "Local content inventory, packaging, calendars and official-platform interfaces; no live publication or legal clearance",
+  "tests": {
+    "command": ".venv/bin/python -m pytest -q",
+    "passed": 465,
+    "failed": 0,
+    "duration_seconds": 24.27,
+    "offline_fake_platform_adapters_only": true
+  },
+  "checks": {
+    "compileall_exit_code": 0,
+    "compose_configuration_exit_code": 0,
+    "registry_entries": 45,
+    "scheduled_dispatch_time_enforced": true,
+    "working_overlay_access_denied": true,
+    "existing_overlay_classification_migrated_without_reupload": true,
+    "review_commit_nested_writer_regression": "passed"
+  },
+  "example_inventory": {
+    "production_id": "fcdfc8898a8148ab9fb114f70c824c79",
+    "documentaries": 1,
+    "shorts": 5,
+    "statuses": [
+      "draft"
+    ],
+    "exact_duplicates": [],
+    "rights_approved": false,
+    "short_srt_sidecars": 5,
+    "short_vtt_sidecars": 5,
+    "legacy_package_reused_existing_masters": true,
+    "compliance_status": "BLOCKED"
+  },
+  "calendar_previews": {
+    "week": {
+      "period_start": "2026-12-14",
+      "period_end_exclusive": "2026-12-21",
+      "proposed_items": 6,
+      "committed_slots": 0,
+      "timezone": "Africa/Lagos",
+      "files": [
+        "output/content-validation-calendars/week/calendar.json",
+        "output/content-validation-calendars/week/calendar.md",
+        "output/content-validation-calendars/week/calendar.ics"
+      ]
+    },
+    "month": {
+      "period_start": "2027-01-01",
+      "period_end_exclusive": "2027-02-01",
+      "proposed_items": 6,
+      "committed_slots": 0,
+      "timezone": "Africa/Lagos",
+      "files": [
+        "output/content-validation-calendars/month/calendar.json",
+        "output/content-validation-calendars/month/calendar.md",
+        "output/content-validation-calendars/month/calendar.ics"
+      ]
+    }
+  },
+  "capacity_test": {
+    "scope": "Automated synthetic capacity scenario, not actual published content",
+    "input_documentaries": 5,
+    "input_shorts": 25,
+    "asserted_documentary_slots": 5,
+    "asserted_short_slots": 14,
+    "asserted_backlog": 11,
+    "test": "tests/test_content.py::test_25_shorts_keep_11_in_backlog_instead_of_overbooking_youtube"
+  },
+  "native_render_and_gates": {
+    "environment": "native-macos-content-package",
+    "job_id": "be9b3d78177249e099bae811ec7a21bc",
+    "state": "awaiting_approval",
+    "progress": 1.0,
+    "video": {
+      "width": 1920,
+      "height": 1080,
+      "codec": "h264",
+      "pix_fmt": "yuv420p",
+      "duration": 6.0,
+      "audio_codec": "aac",
+      "start_offset_ms": 0.0,
+      "end_offset_ms": 0.0,
+      "sha256": "f4e26ec81b02d727a071a6818341a02819ea1ae1693820ed36bdaca22a26f700",
+      "bytes": 12134954,
+      "decode_exit_code": 0
+    },
+    "compliance": {
+      "status": "BLOCKED",
+      "legal_clearance": false,
+      "unresolved": 26,
+      "reports_accessible": true,
+      "video_delivery_blocked": true,
+      "final_completion_blocked": true,
+      "report_identity_verified": true,
+      "supporting_artifact_hashes_verified": true,
+      "checkpoint_review_checkout_and_commit": "passed",
+      "media_preserved_without_reencoding": true
+    },
+    "artifact_count": 37,
+    "subscription_usage": {
+      "tenant": "smoke",
+      "credits": {
+        "premium_credits": {
+          "unexpired_balance": 0,
+          "reserved": 0,
+          "available": 0
+        },
+        "production_seconds": {
+          "unexpired_balance": 1194,
+          "reserved": 4,
+          "available": 1190
+        }
+      },
+      "generated_seconds": 6,
+      "completed_seconds": 0,
+      "generated_minutes": 0.1,
+      "completed_minutes": 0.0
+    },
+    "scope": "Original six-second functional render/compliance check, not documentary legal clearance or cost benchmark",
+    "paid_requests": 0
+  },
+  "linux_arm64_render_and_gates": {
+    "environment": "linux-arm64-content-package",
+    "job_id": "20d4fc02d2724dbfa5de752bf10ba5d4",
+    "state": "awaiting_approval",
+    "progress": 1.0,
+    "video": {
+      "width": 1920,
+      "height": 1080,
+      "codec": "h264",
+      "pix_fmt": "yuv420p",
+      "duration": 6.0,
+      "audio_codec": "aac",
+      "start_offset_ms": 0.0,
+      "end_offset_ms": 0.0,
+      "sha256": "b9e85e6c93e255b11c2db61ebf81b6e73faf8d19bdbf58de6276d6f237f6db21",
+      "bytes": 10132686,
+      "decode_exit_code": 0
+    },
+    "compliance": {
+      "status": "BLOCKED",
+      "legal_clearance": false,
+      "unresolved": 37,
+      "reports_accessible": true,
+      "video_delivery_blocked": true,
+      "final_completion_blocked": true,
+      "report_identity_verified": true,
+      "supporting_artifact_hashes_verified": true,
+      "checkpoint_review_checkout_and_commit": "passed",
+      "media_preserved_without_reencoding": true
+    },
+    "artifact_count": 37,
+    "subscription_usage": {
+      "tenant": "smoke",
+      "credits": {
+        "premium_credits": {
+          "unexpired_balance": 0,
+          "reserved": 0,
+          "available": 0
+        },
+        "production_seconds": {
+          "unexpired_balance": 1194,
+          "reserved": 4,
+          "available": 1190
+        }
+      },
+      "generated_seconds": 6,
+      "completed_seconds": 0,
+      "generated_minutes": 0.1,
+      "completed_minutes": 0.0
+    },
+    "scope": "Original six-second functional render/compliance check, not documentary legal clearance or cost benchmark",
+    "paid_requests": 0
+  },
+  "new_cover_provenance": {
+    "source_master_sha256": "f4e26ec81b02d727a071a6818341a02819ea1ae1693820ed36bdaca22a26f700",
+    "generated_covers": 2,
+    "source_output_hashes_verified": true,
+    "creation_receipts_verified": true,
+    "master_unchanged": true,
+    "new_video_encodes": 0,
+    "ai_calls": 0,
+    "scope": "New image derivatives from original six-second master; not rights clearance"
+  },
+  "container_builds": {
+    "core": {
+      "id": "sha256:44c80b45d0be14e1044e020dd2aa6005af8b875ff3d518a5ffc5a075aa33536d",
+      "architecture": "arm64",
+      "build_exit_code": 0
+    },
+    "worker": {
+      "id": "sha256:864f131386bcd666d9295ca2c262552e7d919bbfccb15ba3e20a6ed72008c8a4",
+      "architecture": "arm64",
+      "build_exit_code": 0
+    },
+    "api": {
+      "id": "sha256:0bf45a144e136ad175a80974bf351d4a25acc617a1ca989ae739217d9f7a2689",
+      "architecture": "arm64",
+      "build_exit_code": 0
+    }
+  },
+  "http_regression": {
+    "scope": "Real local HTTP API with separate bounded Docker worker; no paid requests",
+    "api_container": "gilded-control-validation-2f5dbd73",
+    "state_volume": "gilded-control-validation-2f5dbd73-state",
+    "date": "2026-12-11",
+    "job_id": "135d912e254c4cf2b1da4882d6779b12",
+    "worker_result": {
+      "jobs_processed": 1
+    },
+    "pre_review_state": "awaiting_approval",
+    "state": "completed",
+    "progress": 1.0,
+    "customer_artifact_count": 5,
+    "cost_report_available": true,
+    "signed_descriptor_verified": true,
+    "http_authentication_verified": true,
+    "container_state": "exited"
+  },
+  "live_publishing_enabled": false,
+  "accounts_connected": 0,
+  "verified_publications": 0,
+  "analytics_observations": null,
+  "paid_cloud_resources_provisioned": false,
+  "source_sha256": {
+    "content/service.py": "304445996274b432d55b51b618b262aa28d89d28f42adba773b919546e6b9989",
+    "content/platforms.py": "026fbbf811626a6ef2ab0eadb33fe10ca56d9cdd6e0d7f8efb86efbf33f950c0",
+    "content/__init__.py": "eaed51e51a0b2cbac03dc7de07735671b604a4575a33c1a1e992fd0663711984",
+    "content/packages.py": "884c7251382568c433c912a7c7996e859b604fb7ba80aba462c2adb68837119e",
+    "content/calendar.py": "c400a7f18941d8bbaef6d43d6c93dd808b32f9893c035d28d7b14732e53aed7b",
+    "content/__main__.py": "cf8bd8831c7e26cdc111f49663b7005ac7f4b65684c3d0e8ba59d2c48dba13a0",
+    "config/channel_profiles.v1.json": "4c785e641399d68ae141fb79529ad98f4112a105616f733b9ccb21f023826aa6",
+    "config/provider_compliance.v1.json": "8a5648aa0451f8f790e5729958dea7c3ece2c8bcb6f56b467b16667c6282dd7a",
+    "production/worker.py": "184333b4fb886fe80147ea891d0f2b7a05e61bf704ec5de17ae6d8cfae45afd6",
+    "production/storage.py": "8faaf60381d64ce65786943af380076e5831280f9a3c4778f394959c06f1ec51",
+    "compliance/reports.py": "d4b6ed33ef0dc89642a0e660e3a863af9fd7ce08f03e054cb6b20faaeeefe55e",
+    "compliance/provenance.py": "641be073a587efe37b1404b78835e72b2256dfa7ad53d403749975bdb3c81ad5"
+  },
+  "limitations": [
+    "Short narrative quality and watermark/rights reviews require actual human evaluation.",
+    "Production examples remain unapproved where licensing/source evidence is unresolved.",
+    "No real OAuth or platform publishing/analytics endpoint was invoked.",
+    "Only local macOS and Docker Linux ARM64 were executed."
+  ]
+}
